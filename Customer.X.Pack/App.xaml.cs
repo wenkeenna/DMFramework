@@ -48,6 +48,8 @@ namespace Customer.X.Pack
 
             r.RegisterSingleton<IMotionProfile, XMotionProfile>();
             r.RegisterInstance(XLeadshine.Create());
+
+            r.RegisterSingleton<DM.Motion.Manual.IManualLayout, XManualLayout>();
         }
 
      

@@ -84,10 +84,19 @@
   <ItemGroup>
     <Compile Include="Commands\MotionCommands.cs" />
     <Compile Include="Manual\ManualLayout.cs" />
+    <Compile Include="Manual\ViewModels\IOBoardMonitorViewModel.cs" />
     <Compile Include="Manual\ViewModels\ManualMotionViewModel.cs" />
+    <Compile Include="Manual\Views\AxisIoMonitorView.xaml.cs">
+      <DependentUpon>AxisIoMonitorView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Manual\Views\IOBoardMonitorView.xaml.cs">
+      <DependentUpon>IOBoardMonitorView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Manual\Views\JogPress.cs" />
     <Compile Include="Manual\Views\ManualMotionView.xaml.cs">
       <DependentUpon>ManualMotionView.xaml</DependentUpon>
     </Compile>
+    <Compile Include="Manual\Views\SpeedEqualsConverter.cs" />
     <Compile Include="Models\MotionModels.cs" />
     <Compile Include="Models\MotionProfile.cs" />
     <Compile Include="Module\MotionModule.cs" />
@@ -140,6 +149,14 @@
     </None>
   </ItemGroup>
   <ItemGroup>
+    <Page Include="Manual\Views\AxisIoMonitorView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Manual\Views\IOBoardMonitorView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="Manual\Views\ManualMotionView.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>

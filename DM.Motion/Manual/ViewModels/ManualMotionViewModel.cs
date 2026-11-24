@@ -1,5 +1,7 @@
 ﻿using DM.Core.Events;
+using DM.Core.Logging;
 using DM.Core.TaskList;
+using DM.Motion.Models;
 using DM.Motion.Services;
 using Prism.Commands;
 using Prism.Events;
@@ -7,58 +9,19 @@ using Prism.Mvvm;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
+using System.Globalization;
 using System.Linq;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Input;
 using System.Windows.Threading;
 
 namespace DM.Motion.Manual.ViewModels
 {
-    public sealed class SlotVm
-    {
-        public SlotVm(ManualSlot s) { Row = s.Row; Col = s.Col; Axis = s.Axis; Positive = s.Positive; Label = s.Label; }
-        public int Row { get; }
-        public int Col { get; }
-        public string Axis { get; }
-        public bool Positive { get; }
-        public string Label { get; }
-    }
 
-    public sealed class PadVm { public string Title { get; set; } public List<SlotVm> Slots { get; } = new List<SlotVm>(); }
-
-    public sealed class AxisRow : BindableBase
-    {
-        private double _pos, _step = 0.001; private bool _moving, _alarm, _homed;
-        public AxisRow(string name, double[] stepOptions) { Name = name; StepOptions = stepOptions; }
-        public string Name { get; }
-        public double[] StepOptions { get; }
-        public double Position { get { return _pos; } set { SetProperty(ref _pos, value); } }
-        public double Step { get { return _step; } set { SetProperty(ref _step, value); } }
-        public bool Moving { get { return _moving; } set { SetProperty(ref _moving, value); } }
-        public bool Alarm { get { return _alarm; } set { SetProperty(ref _alarm, value); } }
-        public bool Homed { get { return _homed; } set { SetProperty(ref _homed, value); } }
-    }
-
-    public sealed class GroupVm : BindableBase
-    {
-        private bool _sync;
-        public string Name { get; set; }
-        public List<PadVm> Pads { get; } = new List<PadVm>();
-        public List<AxisRow> Axes { get; } = new List<AxisRow>();
-        public Dictionary<string, string> SyncPairs { get; } = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
-        public bool HasSync => SyncPairs.Count > 0;
-        public bool SyncEnabled { get { return _sync; } set { SetProperty(ref _sync, value); } }
-    }
-
-    public sealed class IoRow : BindableBase
-    {
-        private bool _v;
-        public IoRow(string name) { Name = name; }
-        public string Name { get; }
-        public bool Value { get { return _v; } set { SetProperty(ref _v, value); } }
-    }
 
     /// <summary>
     /// 点动：模式"点动"= 按下走一步（步距按轴选）；模式"连续"= 按住连续走、松开停；按住 Ctrl 点按钮临时按连续。
@@ -68,140 +31,214 @@ namespace DM.Motion.Manual.ViewModels
     {
         private readonly ManualMotionService _manual;
         private readonly IMotionService _motion;
+        private readonly IManualLayout _layout;
         private readonly ITaskRunner _runner;
+        private readonly IAppLogger _log;
         private readonly DispatcherTimer _timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(100) };
-        private GroupVm _active;
-        private SlotVm _pressed;
-        private string _jogAxis, _status = "";
-        private double _speed = 1;
-        private bool _continuous;
-        private int _tick;
+        private string _jogAxis;
+        private string _lastError;
+        private int _pressId;
+        private bool _ctrlDown;
+        public ObservableCollection<ManualGroup> Groups { get; } = new ObservableCollection<ManualGroup>();
 
-        public ManualMotionViewModel(ManualMotionService manual, IMotionService motion, IManualLayout layout, ITaskRunner runner, IEventAggregator events)
+        private ManualGroup _activeGroup;
+        public ManualGroup ActiveGroup { get => _activeGroup; set => SetProperty(ref _activeGroup, value); }
+
+        private double _manualSpeed = 1;
+        public double ManualSpeed { get => _manualSpeed; set => SetProperty(ref _manualSpeed, value); }
+
+        private JogMode _jogMode = JogMode.Step;
+        public JogMode JogMode { get => _jogMode; set => SetProperty(ref _jogMode, value); }
+
+        public DelegateCommand RefreshCommand { get; }
+        public DelegateCommand<object> SetManualSpeedCommand { get; }
+
+        public ManualMotionViewModel(ManualMotionService manual, IMotionService motion, IManualLayout layout,
+                                     ITaskRunner runner, IAppLogger log, IEventAggregator events)
         {
-            _manual = manual; _motion = motion; _runner = runner;
-            Build(layout);
+            _manual = manual; _motion = motion; _layout = layout; _runner = runner; _log = log;
 
-            _timer.Tick += (s, e) => Refresh();
-            events.GetEvent<EmergencyStopEvent>().Subscribe(m => { if (m != null && m.IsActive) { _pressed = null; _jogAxis = null; Status = "急停，已停止手动运动。"; } }, ThreadOption.UIThread, true);
-
-            SetSpeedCommand = new DelegateCommand<string>(s => Speed = double.Parse(s, System.Globalization.CultureInfo.InvariantCulture));
-            StopAllCommand = new DelegateCommand(() => { _manual.StopAll(); Status = "已停止所有轴。"; });
-            HomeCommand = new DelegateCommand<AxisRow>(async r => await Run("回零 " + r.Name, () => _manual.HomeAsync(r.Name, CancellationToken.None)));
-            ClearAlarmCommand = new DelegateCommand<AxisRow>(async r =>
+            events.GetEvent<EmergencyStopEvent>().Subscribe(m =>
             {
-                if (MessageBox.Show("清报警会先关闭伺服使能，竖直轴可能下落。\n确定对 " + r.Name + " 清报警吗？", "清报警", MessageBoxButton.OKCancel, MessageBoxImage.Warning) != MessageBoxResult.OK) return;
-                await Run("清报警 " + r.Name, () => _manual.ClearAlarmAsync(r.Name, CancellationToken.None));
+                if (m == null || !m.IsActive) return;
+                _pressId++; _jogAxis = null;
+                _log.Info("急停触发，已停止手动运动。");
+            }, ThreadOption.UIThread, true);
+
+            RefreshCommand = new DelegateCommand(LoadLayout);
+            SetManualSpeedCommand = new DelegateCommand<object>(o =>
+            {
+                double v;
+                if (o != null && double.TryParse(Convert.ToString(o, CultureInfo.InvariantCulture),
+                        NumberStyles.Float, CultureInfo.InvariantCulture, out v) && v > 0)
+                    ManualSpeed = v;
             });
-            ToggleOutputCommand = new DelegateCommand<IoRow>(async r => await Run("输出 " + r.Name, () => _manual.SetOutputAsync(r.Name, !r.Value)));
+
+            LoadLayout();
+            //_timer.Tick += (s, e) => PollPositions();
+            _timer.Tick += (s, e) => { PollCtrl(); PollPositions(); };
+
+            _timer.Start();
         }
 
-        public ObservableCollection<GroupVm> Groups { get; } = new ObservableCollection<GroupVm>();
-        public ObservableCollection<IoRow> Inputs { get; } = new ObservableCollection<IoRow>();
-        public ObservableCollection<IoRow> Outputs { get; } = new ObservableCollection<IoRow>();
-        public GroupVm ActiveGroup { get { return _active; } set { SetProperty(ref _active, value); } }
-        public double Speed { get { return _speed; } set { SetProperty(ref _speed, value); } }
-        public bool Continuous { get { return _continuous; } set { SetProperty(ref _continuous, value); } }
-        public string Status { get { return _status; } private set { SetProperty(ref _status, value); } }
+        public void StopPolling() { _timer.Stop(); ReleaseJog(); }
+        public void StartPolling() { _timer.Start(); }
 
-        public DelegateCommand<string> SetSpeedCommand { get; }
-        public DelegateCommand StopAllCommand { get; }
-        public DelegateCommand<AxisRow> HomeCommand { get; }
-        public DelegateCommand<AxisRow> ClearAlarmCommand { get; }
-        public DelegateCommand<IoRow> ToggleOutputCommand { get; }
-
-        public void Start() { _timer.Start(); }
-        public void Stop() { _timer.Stop(); ReleaseJog(); }          // 视图卸载时一定停掉连续点动
-
-        private void Build(IManualLayout layout)
+        // ───── 布局：ManualGroup/ManualPad/ManualSlot（布局模型）→ AxisGroupVm/JogPadVm/JogButtonVm（界面模型）─────
+        private void LoadLayout()
         {
-            var known = new HashSet<string>(_motion.Axes.Select(a => a.Name), StringComparer.OrdinalIgnoreCase);
-            var skipped = new List<string>();
-            foreach (ManualGroup g in layout.Build())
-            {
-                var gv = new GroupVm { Name = g.Name };
-                foreach (var kv in g.SyncPairs)
-                    if (known.Contains(kv.Key) && known.Contains(kv.Value)) { gv.SyncPairs[kv.Key] = kv.Value; gv.SyncPairs[kv.Value] = kv.Key; }
+            Groups.Clear();
+            var existing = new HashSet<string>(_motion.Axes.Select(a => a.Name), StringComparer.OrdinalIgnoreCase);
 
-                foreach (ManualPad p in g.Pads)
+            foreach (ManualGroup group in _layout.Build())
+            {
+                var pairs = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+                foreach (var kv in group.SyncPairs)
+                    if (existing.Contains(kv.Key) && existing.Contains(kv.Value)) { pairs[kv.Key] = kv.Value; pairs[kv.Value] = kv.Key; }
+                group.SyncPairs = pairs;
+
+                group.ActivationCommand = new DelegateCommand<object>(OnActivation);
+                group.CtrlLab = "点动"; group.IsActivation = false; group.IsSyncModeEnabled = false;
+                group.Axes.Clear(); group.StepSizes.Clear();
+
+                foreach (ManualPad p in group.Pads)
                 {
-                    var pv = new PadVm { Title = p.Title };
+                    p.Slots.RemoveAll(s =>
+                    {
+                        bool bad = string.IsNullOrWhiteSpace(s.Axis) || !existing.Contains(s.Axis);
+                        if (bad) _log.Warn("手动布局里的轴未在运动配置中定义，按钮已跳过：" + s.Axis + "（" + s.Label + "）");
+                        return bad;
+                    });
                     foreach (ManualSlot s in p.Slots)
                     {
-                        if (!known.Contains(s.Axis ?? "")) { skipped.Add(s.Axis + "(" + s.Label + ")"); continue; }
-                        pv.Slots.Add(new SlotVm(s));
-                        if (!gv.Axes.Any(a => string.Equals(a.Name, s.Axis, StringComparison.OrdinalIgnoreCase))) gv.Axes.Add(new AxisRow(s.Axis, g.StepOptions));
+                        ManualSlot slot = s; ManualGroup grp = group;
+                        slot.PressCommand = new DelegateCommand<object>(o => OnPressObj(grp, slot, o));
+                        if (!group.Axes.Any(a => string.Equals(a.Axis, slot.Axis, StringComparison.OrdinalIgnoreCase)))
+                            group.Axes.Add(new ManualAxis(slot.Axis));
                     }
-                    if (pv.Slots.Count > 0) gv.Pads.Add(pv);
                 }
-                if (gv.Pads.Count > 0) Groups.Add(gv);
+                group.Pads.RemoveAll(p => p.Slots.Count == 0);
+                foreach (ManualAxis a in group.Axes) group.StepSizes.Add(new StepSizeVm { Lab = a.Axis });
+                if (group.Pads.Count > 0) Groups.Add(group);
             }
             ActiveGroup = Groups.FirstOrDefault();
-            foreach (var i in _motion.Inputs) Inputs.Add(new IoRow(i.Name));
-            foreach (var o in _motion.Outputs) Outputs.Add(new IoRow(o.Name));
-            if (skipped.Count > 0) Status = "布局里这些轴没有在运动配置中定义，已跳过：" + string.Join("、", skipped);
         }
 
-        // ───── 点动按钮（由视图的鼠标事件调用）─────
-        public async void Down(SlotVm slot, bool ctrl)
+        private void OnPressObj(ManualGroup g, ManualSlot s, object o)
         {
-            if (slot == null || ActiveGroup == null) return;
-            if (_runner.IsRunning) { Status = "任务运行中，不能手动运动。"; return; }
-            _pressed = slot;
-            bool continuous = Continuous || ctrl;
-            var row = ActiveGroup.Axes.First(a => string.Equals(a.Name, slot.Axis, StringComparison.OrdinalIgnoreCase));
-            string partner;
-            bool sync = ActiveGroup.SyncEnabled && ActiveGroup.SyncPairs.TryGetValue(slot.Axis, out partner);
+            ButtonPressState st;
+            if (o is ButtonPressState) st = (ButtonPressState)o;
+            else if (!(o is string && Enum.TryParse((string)o, true, out st))) return;
+            if (st == ButtonPressState.Down && Keyboard.FocusedElement is ComboBox) return;   // 只在按下检查焦点，抬起必须放行
+            OnPress(g, s.Axis, s.Positive, st);
+        }
+
+
+        private void OnActivation(object obj)
+        {
+            foreach (var grp in Groups)
+            {
+                if (grp.Name != obj.ToString()) { grp.IsActivation = false; grp.CtrlLab = "点动"; JogMode = JogMode.Step; }
+                else grp.IsActivation = true;
+                grp.IsSyncModeEnabled = false;
+            }
+        }
+
+        private static double StepOf(ManualGroup group, string axisKey)
+        { return group.StepSizes.Where(p => p.Lab == axisKey).Select(p => p.StepSize).DefaultIfEmpty(StepSizeVm.DefaultStep).First(); }
+
+        // ───── 按钮按下 / 抬起 ─────
+        private async void OnPress(ManualGroup group, string axisKey, bool positive, ButtonPressState state)
+        {
+            if (state == ButtonPressState.Up) { _pressId++; ReleaseJog(); return; }
+            if (state == ButtonPressState.Down) PollCtrl();
+            int id = ++_pressId;
             try
             {
-                if (continuous)
-                {
-                    if (sync) { Status = "同步模式只支持点动。"; return; }
-                    _jogAxis = slot.Axis;
-                    await _manual.JogStartAsync(slot.Axis, slot.Positive, Speed);
-                }
-                else if (sync) await _manual.StepPairAsync(slot.Axis, ActiveGroup.SyncPairs[slot.Axis], slot.Positive, row.Step, Speed, CancellationToken.None);
-                else await _manual.StepAsync(slot.Axis, slot.Positive, row.Step, Speed, CancellationToken.None);
-            }
-            catch (Exception ex) { _jogAxis = null; Status = slot.Label + " 失败：" + ex.Message; }
-        }
+                if (_runner.IsRunning) { Report("任务运行中，不能手动运动。"); return; }
+                string partner = null;
+                bool sync = group != null && group.IsSyncModeEnabled && group.SyncPairs.TryGetValue(axisKey, out partner);
+                double step = StepOf(group, axisKey);
 
-        public void Up(SlotVm slot)
-        {
-            if (slot == null || _pressed != slot) return;
-            _pressed = null;
-            ReleaseJog();
+                if (sync)
+                {
+                    if (JogMode != JogMode.Step) return;
+                    await _manual.StepPairAsync(axisKey, partner, positive, step, ManualSpeed, CancellationToken.None);
+                }
+                else if (JogMode == JogMode.Step)
+                    await _manual.StepAsync(axisKey, positive, step, ManualSpeed, CancellationToken.None);
+                else
+                {
+                    _jogAxis = axisKey;
+                    await _manual.JogStartAsync(axisKey, positive, ManualSpeed);
+                    if (id != _pressId) ReleaseJog();
+                }
+            }
+            catch (AxisBusyException) { }
+            catch (Exception ex) { _jogAxis = null; Report(axisKey + " 手动运动失败：" + ex.Message); }
         }
 
         private void ReleaseJog()
         {
             string axis = _jogAxis; _jogAxis = null;
-            if (axis != null) { try { _manual.JogStop(axis); } catch (Exception ex) { Status = "停止失败：" + ex.Message; } }
+            if (axis == null) return;
+            try { _manual.JogStop(axis); } catch (Exception ex) { Report("停止 " + axis + " 失败：" + ex.Message); }
         }
 
-        private async Task Run(string what, Func<Task> action)
+        // ───── Ctrl 临时切换连续模式 ─────
+        public void CtrlJogOverrideDown()
         {
-            try { await action(); Status = what + " 完成。"; }
-            catch (Exception ex) { Status = what + " 失败：" + ex.Message; }
+            if (JogMode != JogMode.Continuous) JogMode = JogMode.Continuous;
+            foreach (var grp in Groups) grp.CtrlLab = grp.IsActivation ? "连续" : "点动";
         }
 
-        // ───── 刷新 ─────
-        private void Refresh()
+        public void CtrlJogOverrideUp()
+        {
+            //if (JogMode != JogMode.Step) JogMode = JogMode.Step;
+            //foreach (var grp in Groups)
+            //{
+            //    if (!grp.IsActivation) continue;
+            //    grp.CtrlLab = "点动";
+            //    foreach (var axis in grp.Axes)
+            //    {
+            //        try { _manual.Stop(axis.Axis); }
+            //        catch (Exception ex) { Report("停止 " + axis.Axis + " 失败：" + ex.Message); }
+            //    }
+            //}
+
+            if (JogMode != JogMode.Step) JogMode = JogMode.Step;
+            foreach (var grp in Groups) if (grp.IsActivation) grp.CtrlLab = "点动";
+            ReleaseJog();
+
+
+        }
+
+        // ───── 位置刷新 ─────
+        private void PollPositions()
         {
             if (!_motion.IsConnected) return;
-            try
-            {
-                foreach (GroupVm g in Groups)
-                    foreach (AxisRow r in g.Axes)
-                    {
-                        var s = _motion.GetStatus(r.Name);
-                        r.Position = s.Position; r.Moving = s.IsMoving; r.Alarm = s.Alarm; r.Homed = s.Homed;
-                    }
-                if (++_tick % 3 != 0) return;                       // IO 每 300ms 读一次
-                foreach (IoRow i in Inputs) i.Value = _motion.GetInput(i.Name);
-                foreach (IoRow o in Outputs) o.Value = _motion.GetOutput(o.Name);
-            }
-            catch (Exception ex) { Status = "读取状态失败：" + ex.Message; }
+            foreach (var g in Groups)
+                foreach (var a in g.Axes)
+                {
+                    try { a.Position = _motion.GetPosition(a.Axis); }
+                    catch (Exception ex) { Report("读取 " + a.Axis + " 位置失败：" + ex.Message); }
+                }
+        }
+
+        private void PollCtrl()
+        {
+            bool down = (Keyboard.GetKeyStates(Key.LeftCtrl) & KeyStates.Down) != 0
+                     || (Keyboard.GetKeyStates(Key.RightCtrl) & KeyStates.Down) != 0;
+            if (down == _ctrlDown) return;
+            _ctrlDown = down;
+            if (down) CtrlJogOverrideDown(); else CtrlJogOverrideUp();
+        }
+
+
+        private void Report(string msg)
+        {
+            if (msg == _lastError) return;
+            _lastError = msg; _log.Warn(msg);
         }
     }
 }

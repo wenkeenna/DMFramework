@@ -21,32 +21,19 @@ namespace DM.Motion.Manual.Views
     /// </summary>
     public partial class ManualMotionView : UserControl
     {
-        private readonly ManualMotionViewModel _vm;
 
-        public ManualMotionView(ManualMotionViewModel vm)
+        public ManualMotionView()
         {
             InitializeComponent();
 
-            DataContext = _vm = vm;
-            Loaded += (s, e) => _vm.Start();           // 显示时才轮询
-            Unloaded += (s, e) => _vm.Stop();          // 卸载时停止轮询，并停掉连续点动
-        }
 
-        private static SlotVm Slot(object s) { return (s as FrameworkElement)?.DataContext as SlotVm; }
-
-        private void Jog_Down(object sender, MouseButtonEventArgs e)
-        {
+            IsVisibleChanged += (s, e) =>
+            {
+                var vm = DataContext as ManualMotionViewModel;
+                if (vm == null) return;
+                if (IsVisible) vm.StartPolling(); else vm.StopPolling();
+            };
 
         }
-
-        private void Jog_Up(object sender, MouseButtonEventArgs e)
-        {
-
-        }
-        //public void Jog_Down(object s, MouseButtonEventArgs e) { _vm.Down(Slot(s), (Keyboard.Modifiers & ModifierKeys.Control) != 0); }
-        //public void Jog_Up(object s, MouseEventArgs e) { _vm.Up(Slot(s)); }
-
-
-
     }
 }

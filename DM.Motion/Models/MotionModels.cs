@@ -14,6 +14,7 @@ using System.Threading.Tasks;
 
 namespace DM.Motion.Models
 {
+    public struct AxisState { public double PositionPulse; public bool IsMoving, Alarm, Homed, Enabled, PosLimit, NegLimit, HomeSensor, Emergency; }
     public sealed class AxisConfig
     {
         public string Name { get; set; }
@@ -38,6 +39,11 @@ namespace DM.Motion.Models
         public int Card { get; set; }
         public int Bit { get; set; }
         public bool Inverted { get; set; }                    // 低电平有效
+
+        public string Group { get; set; }        // 分组，如 "点胶"、"真空"；界面按组排列，空则归"其他"
+        public string Icon { get; set; }         // iconfont 字符，按钮用，空用默认
+        public bool Manual { get; set; } = true; // 输出：是否允许在手动页面点击（危险输出设 false）
+        public bool Hidden { get; set; }         // 不在 IO 页面显示（仍可被任务和脚本使用）
     }
 
     public sealed class MotionConfig
@@ -89,7 +95,7 @@ namespace DM.Motion.Models
         }
     }
 
-    public struct AxisState { public double PositionPulse; public bool IsMoving, Alarm, Homed; }
+ 
     public struct MoveParams { public double VelocityPulse, AccTime, DecTime; }
 
     /// <summary>给界面显示用，位置已换算成单位。</summary>
@@ -100,5 +106,6 @@ namespace DM.Motion.Models
         public bool IsMoving { get; set; }
         public bool Alarm { get; set; }
         public bool Homed { get; set; }
+        public bool Enabled, PosLimit, NegLimit, HomeSensor, Emergency;
     }
 }

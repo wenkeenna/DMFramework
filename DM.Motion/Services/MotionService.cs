@@ -198,6 +198,8 @@ namespace DM.Motion.Services
             AxisConfig a = Axis(axis);
             AxisState s = Ready().GetState(a);
             return new AxisStatus { Name = a.Name, Position = s.PositionPulse / a.PulsePerUnit, IsMoving = s.IsMoving, Alarm = s.Alarm, Homed = s.Homed };
+
+         
         }
 
         private static double PosUnits(IMotionDriver d, AxisConfig a) { return d.GetState(a).PositionPulse / a.PulsePerUnit; }
@@ -313,7 +315,8 @@ namespace DM.Motion.Services
         {
             lock (_busy)
             {
-                foreach (string x in names) if (_busy.Contains(x)) throw new InvalidOperationException("轴 " + x + " 正在运动，请先停止。");
+                //foreach (string x in names) if (_busy.Contains(x)) throw new InvalidOperationException("轴 " + x + " 正在运动，请先停止。");
+                foreach (string x in names) if (_busy.Contains(x)) throw new AxisBusyException(x);
                 foreach (string x in names) _busy.Add(x);
             }
             return new Releaser(() => { lock (_busy) foreach (string x in names) _busy.Remove(x); });
@@ -336,4 +339,8 @@ namespace DM.Motion.Services
             public void Dispose() { Action a = Interlocked.Exchange(ref _a, null); if (a != null) a(); }
         }
     }
+
+    public sealed class AxisBusyException : InvalidOperationException
+    { public AxisBusyException(string axis) : base("轴 " + axis + " 正在运动，请先停止。") { } }
+
 }

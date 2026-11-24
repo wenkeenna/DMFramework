@@ -15,6 +15,7 @@ namespace DM.Motion.Models
         /// <summary>配置名称，用于日志和错误提示，如 "X客户-点胶机 V2"。</summary>
         string Name { get; }
         MotionConfig Build();
+
     }
 
     /// <summary>
@@ -51,12 +52,12 @@ namespace DM.Motion.Models
             return new AxisBuilder(a);
         }
 
-        /// <summary>输入点。inverted=true 表示低电平有效（物理导通读到 0）。</summary>
-        protected void Input(string name, int card, int bit, bool inverted = false)
-        { _in.Add(new IoConfig { Name = name, Card = card, Bit = bit, Inverted = inverted }); }
+        ///// <summary>输入点。inverted=true 表示低电平有效（物理导通读到 0）。</summary>
+        //protected void Input(string name, int card, int bit, bool inverted = false)
+        //{ _in.Add(new IoConfig { Name = name, Card = card, Bit = bit, Inverted = inverted }); }
 
-        protected void Output(string name, int card, int bit, bool inverted = false)
-        { _out.Add(new IoConfig { Name = name, Card = card, Bit = bit, Inverted = inverted }); }
+        //protected void Output(string name, int card, int bit, bool inverted = false)
+        //{ _out.Add(new IoConfig { Name = name, Card = card, Bit = bit, Inverted = inverted }); }
 
         public MotionConfig Build()
         {
@@ -71,6 +72,31 @@ namespace DM.Motion.Models
             };
         }
 
+
+        protected IoBuilder Input(string name, int card, int bit, bool inverted = false)
+        {
+            var c = new IoConfig { Name = name, Card = card, Bit = bit, Inverted = inverted };
+            _in.Add(c);
+            return new IoBuilder(c);
+        }
+
+        protected IoBuilder Output(string name, int card, int bit, bool inverted = false)
+        {
+            var c = new IoConfig { Name = name, Card = card, Bit = bit, Inverted = inverted };
+            _out.Add(c);
+            return new IoBuilder(c);
+        }
+    }
+
+    // 与 AxisBuilder 同一文件、同一命名空间 DM.Motion.Models
+    public sealed class IoBuilder
+    {
+        private readonly IoConfig _c;
+        public IoBuilder(IoConfig c) { _c = c; }
+        public IoBuilder Group(string g) { _c.Group = g; return this; }
+        public IoBuilder Icon(string i) { _c.Icon = i; return this; }
+        public IoBuilder NoManual() { _c.Manual = false; return this; }
+        public IoBuilder Hide() { _c.Hidden = true; return this; }
     }
 
 

@@ -71,7 +71,7 @@
 
                     </Grid>
                     <ControlTemplate.Triggers>
-                        <!-- Tag 为空时隐藏并折叠，不占空间 -->
+                        <!--  Tag 为空时隐藏并折叠，不占空间  -->
                         <DataTrigger Binding="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}" Value="">
                             <Setter TargetName="tagText" Property="Visibility" Value="Collapsed" />
                         </DataTrigger>

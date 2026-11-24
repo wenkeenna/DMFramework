@@ -48,7 +48,11 @@ namespace DM.Motion.Module
             r.RegisterSingleton<Manual.ViewModels.ManualMotionViewModel>();
             r.Register<Manual.Views.ManualMotionView>();
 
-         
+            r.RegisterSingleton<Manual.ViewModels.IOBoardMonitorViewModel>();
+            r.Register<Manual.Views.IOBoardMonitorView>();
+
+
+
         }
 
         protected override void Attach(ModuleScope s)
@@ -59,6 +63,8 @@ namespace DM.Motion.Module
              .Command<MoveMultiCommand>().Command<Line2Command>().Command<SetOutCommand>().Command<WaitInCommand>();
 
             s.Resolve<IRegionManager>().RegisterViewWithRegion("ManualMotionRegion", typeof(Manual.Views.ManualMotionView));
+
+            s.Resolve<IRegionManager>().RegisterViewWithRegion("IOBoardMonitorRegion", typeof(Manual.Views.IOBoardMonitorView));
         }
     }
 
