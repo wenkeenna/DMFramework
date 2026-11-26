@@ -28,16 +28,16 @@
             <Button
                 Width="80"
                 Margin="0,0,8,0"
-                Style="{DynamicResource LabViewButton}"
                 Command="{Binding PickCommand}"
                 Content="添加"
-                IsDefault="True" />
+                IsDefault="True"
+                Style="{DynamicResource LabViewButton}" />
             <Button
                 Width="80"
                 Command="{Binding CancelCommand}"
-                Style="{DynamicResource LabViewButton}"
                 Content="取消"
-                IsCancel="True" />
+                IsCancel="True"
+                Style="{DynamicResource LabViewButton}" />
         </StackPanel>
         <ListBox
             DisplayMemberPath="DisplayName"

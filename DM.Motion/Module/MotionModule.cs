@@ -1,6 +1,7 @@
 ﻿using DM.Engine.Hosting;
 using DM.Motion.Commands;
 using DM.Motion.Models;
+using DM.Motion.Sequence;
 using DM.Motion.Services;
 using DM.Motion.TaskEditors;
 using DM.Motion.Tasks;
@@ -10,6 +11,7 @@ using Prism.Modularity;
 using Prism.Regions;
 using System;
 using System.Collections.Generic;
+using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -43,7 +45,7 @@ namespace DM.Motion.Module
 
 
             if (!r.IsRegistered<Manual.IManualLayout>())          // 客户项目注册了自己的布局就不覆盖
-                r.RegisterSingleton<Manual.IManualLayout, DM.Motion.Manual.DefaultManualLayout>();
+                r.RegisterSingleton<Manual.IManualLayout, Manual.DefaultManualLayout>();
 
             r.RegisterSingleton<Manual.ViewModels.ManualMotionViewModel>();
             r.Register<Manual.Views.ManualMotionView>();
@@ -51,7 +53,19 @@ namespace DM.Motion.Module
             r.RegisterSingleton<Manual.ViewModels.IOBoardMonitorViewModel>();
             r.Register<Manual.Views.IOBoardMonitorView>();
 
+            if (r.IsRegistered<Sequence.ISequenceProfile>())
+                r.RegisterSingleton<Sequence.ISequenceService, Sequence.SequenceService>();
 
+
+            r.RegisterSingleton<EStopService>();
+            if (r.IsRegistered<ISequenceProfile>())
+            {
+                r.RegisterSingleton<ISequenceService, SequenceService>();
+                r.RegisterSingleton<MachineControlViewModel>();
+                r.Register<MachineControlView>();
+            }
+
+         
 
         }
 
@@ -65,6 +79,19 @@ namespace DM.Motion.Module
             s.Resolve<IRegionManager>().RegisterViewWithRegion("ManualMotionRegion", typeof(Manual.Views.ManualMotionView));
 
             s.Resolve<IRegionManager>().RegisterViewWithRegion("IOBoardMonitorRegion", typeof(Manual.Views.IOBoardMonitorView));
+
+
+            s.Resolve<IRegionManager>().RegisterViewWithRegion("MachineControlRegion", typeof(MachineControlView));
+
+            // Attach
+            //if (s.IsRegistered<ISequenceProfile>())   // 没声明流程的项目没有这个面板；若无此扩展，改成 try { s.Resolve<ISequenceService>() } catch
+            //{
+            //    s.Command<SeqCommand>();
+            
+            //}
+
+
+
         }
     }
 

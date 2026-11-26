@@ -1,4 +1,6 @@
-﻿using DM.Engine.Hosting;
+﻿using DM.Core.Data;
+using DM.Engine.Hosting;
+using DM.Parameters.Services;
 using DM.Parameters.ViewModels;
 using DM.Parameters.Views;
 using Prism.Ioc;
@@ -14,8 +16,11 @@ namespace DM.Parameters.Module
     {
         protected override void Register(IContainerRegistry r)
         { 
-            r.RegisterDialog<ParameterEditorDialog, ParameterEditorViewModel>("ParameterEditorDialog"); 
-             
+            r.RegisterDialog<ParameterEditorDialog, ParameterEditorViewModel>("ParameterEditorDialog");
+
+            r.RegisterDialog<ParameterPickerDialog, ParameterPickerViewModel>("ParameterPickerDialog");
+            r.RegisterSingleton<IParameterPicker, ParameterPicker>();
+
         }
     }
 }

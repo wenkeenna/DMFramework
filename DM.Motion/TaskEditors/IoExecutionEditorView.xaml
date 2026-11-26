@@ -12,8 +12,8 @@
             <RowDefinition Height="*" />
             <RowDefinition Height="130" />
         </Grid.RowDefinitions>
-        <TextBlock Foreground="#B23A48" TextWrapping="Wrap" Text="{Binding Error}" />
+        <!--<TextBlock Foreground="#B23A48" TextWrapping="Wrap" Text="{Binding Error}" />
         <ed:IoStepListEditor Grid.Row="1" Title="IO 步骤（按顺序执行）" Steps="{Binding Data.Steps}" Names="{Binding IoNames}" />
-        <ui:ConvertPreviewPanel Grid.Row="2" />
+        <ui:ConvertPreviewPanel Grid.Row="2" />-->
     </Grid>
 </UserControl>

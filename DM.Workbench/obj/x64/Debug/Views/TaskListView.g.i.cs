@@ -106,13 +106,13 @@ namespace DM.Workbench.Views {
             #line hidden
             
             #line 246 "..\..\..\..\Views\TaskListView.xaml"
-            this.TaskListBox.PreviewMouseRightButtonDown += new System.Windows.Input.MouseButtonEventHandler(this.TaskListBox_PreviewMouseRightButtonDown);
+            this.TaskListBox.PreviewMouseMove += new System.Windows.Input.MouseEventHandler(this.TaskListBox_PreviewMouseMove);
             
             #line default
             #line hidden
             
             #line 247 "..\..\..\..\Views\TaskListView.xaml"
-            this.TaskListBox.PreviewMouseMove += new System.Windows.Input.MouseEventHandler(this.TaskListBox_PreviewMouseMove);
+            this.TaskListBox.PreviewMouseRightButtonDown += new System.Windows.Input.MouseButtonEventHandler(this.TaskListBox_PreviewMouseRightButtonDown);
             
             #line default
             #line hidden

@@ -10,11 +10,11 @@ none
 false
 DEBUG;TRACE
 
-1-952994758
+21346114525
 
-101543124438
+13-297644284
 221690268334
-Views\ParameterEditorDialog.xaml;
+Views\ParameterEditorDialog.xaml;Views\ParameterPickerDialog.xaml;
 
-False
+True
 

@@ -55,6 +55,12 @@
     <Prefer32Bit>true</Prefer32Bit>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="AvalonDock, Version=4.74.1.0, Culture=neutral, PublicKeyToken=3e4669d2f30244f4, processorArchitecture=MSIL">
+      <HintPath>..\packages\Dirkster.AvalonDock.4.74.1\lib\net48\AvalonDock.dll</HintPath>
+    </Reference>
+    <Reference Include="AvalonDock.Themes.VS2013, Version=4.74.1.0, Culture=neutral, PublicKeyToken=3e4669d2f30244f4, processorArchitecture=MSIL">
+      <HintPath>..\packages\Dirkster.AvalonDock.Themes.VS2013.4.74.1\lib\net48\AvalonDock.Themes.VS2013.dll</HintPath>
+    </Reference>
     <Reference Include="DryIoc, Version=4.7.7.0, Culture=neutral, PublicKeyToken=dfbf2bd50fcf7768, processorArchitecture=MSIL">
       <HintPath>..\packages\DryIoc.dll.4.7.7\lib\net45\DryIoc.dll</HintPath>
     </Reference>
@@ -117,11 +123,13 @@
     <Compile Include="Motion\XLeadshineOptions.cs" />
     <Compile Include="Motion\XManualLayout.cs" />
     <Compile Include="Motion\XMotionProfile.cs" />
+    <Compile Include="Motion\XSequenceProfile.cs" />
     <Compile Include="ReadPowerEditor.cs" />
     <Compile Include="ReadPowerEditorView.xaml.cs">
       <DependentUpon>ReadPowerEditorView.xaml</DependentUpon>
     </Compile>
     <Compile Include="ReadPowerTaskType.cs" />
+    <Compile Include="XDockLayout.cs" />
     <Page Include="MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>

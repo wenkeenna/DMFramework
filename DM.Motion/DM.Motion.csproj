@@ -113,15 +113,22 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
+    <Compile Include="Sequence\EStopService.cs" />
+    <Compile Include="Sequence\MachineControlView.xaml.cs">
+      <DependentUpon>MachineControlView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Sequence\MachineControlViewModel.cs" />
+    <Compile Include="Sequence\Sequence.cs" />
     <Compile Include="Services\ManualMotionService.cs" />
     <Compile Include="Services\MotionContracts.cs" />
     <Compile Include="Services\MotionService.cs" />
     <Compile Include="TaskEditors\IoExecutionEditorView.xaml.cs">
       <DependentUpon>IoExecutionEditorView.xaml</DependentUpon>
     </Compile>
-    <Compile Include="TaskEditors\IoStepListEditor.xaml.cs">
-      <DependentUpon>IoStepListEditor.xaml</DependentUpon>
+    <Compile Include="TaskEditors\IoStepListEditorView.xaml.cs">
+      <DependentUpon>IoStepListEditorView.xaml</DependentUpon>
     </Compile>
+    <Compile Include="TaskEditors\IoStepListEditorViewModel.cs" />
     <Compile Include="TaskEditors\Line2EditorView.xaml.cs">
       <DependentUpon>Line2EditorView.xaml</DependentUpon>
     </Compile>
@@ -161,11 +168,15 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
+    <Page Include="Sequence\MachineControlView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="TaskEditors\IoExecutionEditorView.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
-    <Page Include="TaskEditors\IoStepListEditor.xaml">
+    <Page Include="TaskEditors\IoStepListEditorView.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

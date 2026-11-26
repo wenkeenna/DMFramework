@@ -1,54 +1,282 @@
-﻿<!-- MultiAxisEditorView.xaml -->
-<UserControl x:Class="DM.Motion.TaskEditors.MultiAxisEditorView"
+﻿<!--  MultiAxisEditorView.xaml  -->
+<UserControl
+    x:Class="DM.Motion.TaskEditors.MultiAxisEditorView"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:prism="http://prismlibrary.com/"
     xmlns:ed="clr-namespace:DM.Motion.TaskEditors"
-    xmlns:ui="clr-namespace:DM.UI.Controls;assembly=DM.UI"
-    prism:ViewModelLocator.AutoWireViewModel="True" IsEnabled="{Binding IsEditable}">
-    <Grid Margin="6">
-        <Grid.RowDefinitions>
-            <RowDefinition Height="2*" />
-            <RowDefinition Height="Auto" />
-            <RowDefinition Height="*" MinHeight="110" />
-            <RowDefinition Height="130" />
-        </Grid.RowDefinitions>
-        <DockPanel>
-            <StackPanel DockPanel.Dock="Right" Margin="4,0,0,0">
-                <Button Width="50" Content="添加" Command="{Binding AddCommand}" />
-                <Button Width="50" Margin="0,4,0,0" Content="删除" Command="{Binding RemoveCommand}" />
+    xmlns:prism="http://prismlibrary.com/"
+    prism:ViewModelLocator.AutoWireViewModel="True"
+    IsEnabled="{Binding IsEditable}">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/DM.UI.Themes;component/Themes/Themes.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </UserControl.Resources>
+    <prism:Dialog.WindowStyle>
+        <Style TargetType="Window">
+            <Setter Property="prism:Dialog.WindowStartupLocation" Value="CenterScreen" />
+            <Setter Property="WindowChrome.WindowChrome">
+                <Setter.Value>
+                    <WindowChrome CaptionHeight="0" ResizeBorderThickness="5" />
+                </Setter.Value>
+            </Setter>
+            <Setter Property="WindowStyle" Value="None" />
+            <Setter Property="AllowDrop" Value="True" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="ShowInTaskbar" Value="False" />
+            <Setter Property="SizeToContent" Value="Manual" />
+            <Setter Property="Height" Value="700" />
+            <Setter Property="Width" Value="1000" />
+            <Setter Property="Background" Value="White" />
+            <Setter Property="Topmost" Value="True" />
+            <Setter Property="ShowInTaskbar" Value="False" />
+        </Style>
+    </prism:Dialog.WindowStyle>
+
+
+    <Grid Margin="4">
+        <StackPanel>
+
+            <StackPanel Margin="0,0,0,6" Orientation="Horizontal">
+                <Button
+                    Width="90"
+                    Margin="0,0,8,0"
+                    Command="{Binding AddCommand}"
+                    Content="新增动作" />
+                <Button
+                    Width="90"
+                    Margin="0,0,8,0"
+                    Command="{Binding RemoveCommand}"
+                    Content="删除动作" />
+                <Button
+                    Width="70"
+                    Margin="0,0,8,0"
+                    Command="{Binding UpCommand}"
+                    Content="上移" />
+                <Button
+                    Width="70"
+                    Command="{Binding DownCommand}"
+                    Content="下移" />
+                <TextBlock
+                    Margin="16,0,0,0"
+                    VerticalAlignment="Center"
+                    Foreground="#B23A48"
+                    Text="{Binding Error}"
+                    TextTrimming="CharacterEllipsis"
+                    ToolTip="{Binding Error}" />
             </StackPanel>
-            <DataGrid ItemsSource="{Binding Data.Items}" SelectedItem="{Binding SelectedItem}" AutoGenerateColumns="False"
-                      CanUserAddRows="False" SelectionMode="Single">
-                <DataGrid.Columns>
-                    <DataGridCheckBoxColumn Header="启用" Binding="{Binding Enabled}" />
-                    <DataGridTextColumn Header="优先级" Binding="{Binding Priority}" />
-                    <DataGridTemplateColumn Header="轴" Width="*">
-                        <DataGridTemplateColumn.CellTemplate>
+
+            <Grid Grid.Row="1">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="5*" />
+                    <ColumnDefinition Width="10" />
+                    <ColumnDefinition Width="5*" />
+                </Grid.ColumnDefinitions>
+
+                <!--  左：卡片列表  -->
+                <Border
+                    Grid.Column="0"
+                    Padding="6"
+                    BorderBrush="#DDD"
+                    BorderThickness="1"
+                    CornerRadius="3">
+                    <ListBox
+                        HorizontalContentAlignment="Stretch"
+                        BorderThickness="0"
+                        ItemsSource="{Binding Data.Items}"
+                        ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                        SelectedItem="{Binding Selected, Mode=TwoWay}">
+                        <ListBox.ItemTemplate>
                             <DataTemplate>
-                                <TextBlock Text="{Binding Axis}" />
+                                <Border
+                                    Padding="4"
+                                    BorderBrush="#DDD"
+                                    BorderThickness="1"
+                                    CornerRadius="5">
+                                    <Border.Style>
+                                        <Style TargetType="Border">
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding Enabled}" Value="False">
+                                                    <Setter Property="Opacity" Value="0.55" />
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </Border.Style>
+                                    <Grid>
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="Auto" />
+                                            <RowDefinition Height="Auto" />
+                                        </Grid.RowDefinitions>
+                                        <DockPanel>
+                                            <Border
+                                                Padding="8,2"
+                                                Background="#EEF2FF"
+                                                CornerRadius="5"
+                                                DockPanel.Dock="Right">
+                                                <TextBlock Foreground="#334155" Text="{Binding Priority, StringFormat=P{0}}" />
+                                            </Border>
+                                            <TextBlock
+                                                FontSize="14"
+                                                FontWeight="SemiBold"
+                                                Text="{Binding Axis}" />
+                                        </DockPanel>
+                                        <DockPanel Grid.Row="1" Margin="0,4,0,0">
+                                            <TextBlock
+                                                DockPanel.Dock="Right"
+                                                Foreground="#666"
+                                                Text="{Binding PosText}" />
+                                            <TextBlock Foreground="#666" Text="{Binding IoSummary}" />
+                                        </DockPanel>
+                                    </Grid>
+                                </Border>
                             </DataTemplate>
-                        </DataGridTemplateColumn.CellTemplate>
-                        <DataGridTemplateColumn.CellEditingTemplate>
-                            <DataTemplate>
-                                <ComboBox IsEditable="True" Text="{Binding Axis, UpdateSourceTrigger=PropertyChanged}"
-                                          ItemsSource="{Binding DataContext.AxisNames, RelativeSource={RelativeSource AncestorType=UserControl}}" />
-                            </DataTemplate>
-                        </DataGridTemplateColumn.CellEditingTemplate>
-                    </DataGridTemplateColumn>
-                    <DataGridCheckBoxColumn Header="相对" Binding="{Binding IsRelative}" />
-                    <DataGridTextColumn Header="位置" Binding="{Binding Position}" />
-                    <DataGridTextColumn Header="速度(0=默认)" Binding="{Binding Velocity}" />
-                    <DataGridCheckBoxColumn Header="绑定" Binding="{Binding UseBinding}" />
-                    <DataGridTextColumn Header="绑定键" Binding="{Binding BindKey}" />
-                </DataGrid.Columns>
-            </DataGrid>
-        </DockPanel>
-        <TextBlock Grid.Row="1" Foreground="#B23A48" TextWrapping="Wrap" Text="{Binding Error}" />
-        <UniformGrid Grid.Row="2" Rows="1" Columns="2">
-            <ed:IoStepListEditor Title="选中动作的前置 IO（同组先于运动）" Steps="{Binding SelectedItem.Before}" Names="{Binding IoNames}" />
-            <ed:IoStepListEditor Title="选中动作的后置 IO（同组晚于运动）" Steps="{Binding SelectedItem.After}" Names="{Binding IoNames}" />
-        </UniformGrid>
-        <ui:ConvertPreviewPanel Grid.Row="3" />
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </Border>
+                <Grid Grid.Column="1" />
+
+                <!--  右：详情  -->
+                <Border
+                    Grid.Column="2"
+                    Padding="10"
+                    BorderBrush="#DDD"
+                    BorderThickness="1"
+                    CornerRadius="3">
+                    <Grid>
+                        <TextBlock
+                            FontStyle="Italic"
+                            Foreground="#888"
+                            Text="请在左侧选择一个动作项进行编辑">
+                            <TextBlock.Style>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="Visibility" Value="Collapsed" />
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding Selected}" Value="{x:Null}">
+                                            <Setter Property="Visibility" Value="Visible" />
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </TextBlock.Style>
+                        </TextBlock>
+
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <StackPanel DataContext="{Binding Selected}">
+                                <TextBlock
+                                    FontSize="16"
+                                    FontWeight="SemiBold"
+                                    Text="动作详情" />
+                                <CheckBox
+                                    Margin="0,6,0,0"
+                                    Content="启用该动作"
+                                    IsChecked="{Binding Enabled}" />
+                                <CheckBox
+                                    Margin="0,6,0,0"
+                                    Content="绝对运动（不勾选为相对运动）"
+                                    IsChecked="{Binding IsAbsolute}" />
+
+                                <WrapPanel Margin="0,8,0,0">
+                                    <HeaderedContentControl Header="优先级" Style="{StaticResource Field}">
+                                        <TextBox Text="{Binding Priority, UpdateSourceTrigger=PropertyChanged}" />
+                                    </HeaderedContentControl>
+                                    <HeaderedContentControl Header="轴" Style="{StaticResource Field}">
+                                        <ComboBox
+                                            IsEditable="True"
+                                            ItemsSource="{Binding DataContext.AxisNames, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                            Text="{Binding Axis, UpdateSourceTrigger=PropertyChanged}" />
+                                    </HeaderedContentControl>
+                                    <HeaderedContentControl Header="位置" Style="{StaticResource Field}">
+                                        <TextBox Text="{Binding Position, UpdateSourceTrigger=LostFocus}">
+                                            <TextBox.Style>
+                                                <Style TargetType="TextBox">
+                                                    <Style.Triggers>
+                                                        <DataTrigger Binding="{Binding UseBinding}" Value="True">
+                                                            <Setter Property="IsReadOnly" Value="True" />
+                                                            <Setter Property="Opacity" Value="0.6" />
+                                                        </DataTrigger>
+                                                    </Style.Triggers>
+                                                </Style>
+                                            </TextBox.Style>
+                                        </TextBox>
+                                    </HeaderedContentControl>
+                                    <HeaderedContentControl Header="速度(0=默认)" Style="{StaticResource Field}">
+                                        <TextBox Text="{Binding Velocity, UpdateSourceTrigger=PropertyChanged}" />
+                                    </HeaderedContentControl>
+                                </WrapPanel>
+
+                                <Button
+                                    Height="28"
+                                    Margin="0,0,0,6"
+                                    Command="{Binding DataContext.GetPosCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                    Content="获取当前位置" />
+                                <TextBlock Foreground="#B23A48" Text="{Binding DataContext.PosError, RelativeSource={RelativeSource AncestorType=UserControl}}" />
+
+                                <CheckBox
+                                    Margin="0,6,0,0"
+                                    Content="位置来自参数"
+                                    IsChecked="{Binding UseBinding}" />
+                                <Border
+                                    Margin="0,4,0,0"
+                                    Padding="8,6"
+                                    Background="#F7F7F7"
+                                    BorderBrush="#DDD"
+                                    BorderThickness="1"
+                                    CornerRadius="2">
+                                    <TextBlock Text="{Binding BindKey}" TextTrimming="CharacterEllipsis" />
+                                </Border>
+                                <StackPanel Margin="0,6,0,0" Orientation="Horizontal">
+                                    <Button
+                                        Width="88"
+                                        Height="28"
+                                        Margin="0,0,8,0"
+                                        Command="{Binding DataContext.PickCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                        Content="选择绑定" />
+                                    <Button
+                                        Width="88"
+                                        Height="28"
+                                        Command="{Binding DataContext.ClearBindCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                        Content="清除绑定" />
+                                </StackPanel>
+
+                                <!--<ed:IoStepListEditor
+                                Title="前置 IO（本轴运动前）"
+                                Height="150"
+                                Margin="0,10,0,0"
+                                Names="{Binding DataContext.IoNames, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                Steps="{Binding Before}" />
+                                <ed:IoStepListEditor
+                                Title="后置 IO（本轴运动后）"
+                                Height="150"
+                                Margin="0,6,0,0"
+                                Names="{Binding DataContext.IoNames, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                Steps="{Binding After}" />-->
+                            </StackPanel>
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+            </Grid>
+
+            <Border
+                Grid.Row="2"
+                Margin="0,8,0,0"
+                Padding="6"
+                Background="#F7F7F7"
+                BorderBrush="#DDD"
+                BorderThickness="1"
+                CornerRadius="3">
+                <StackPanel>
+                    <TextBlock FontWeight="SemiBold" Text="执行预览" />
+                    <TextBlock
+                        Margin="0,4,0,0"
+                        Text="{Binding PlanText}"
+                        TextWrapping="Wrap" />
+                    <TextBlock
+                        Margin="0,4,0,0"
+                        Foreground="#666"
+                        Text="规则：同一优先级并行执行，不同优先级按顺序串行执行。" />
+                </StackPanel>
+            </Border>
+        </StackPanel>
     </Grid>
 </UserControl>

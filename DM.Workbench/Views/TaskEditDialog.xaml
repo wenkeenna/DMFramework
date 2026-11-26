@@ -100,7 +100,7 @@
                             Text="{Binding Common.Name, UpdateSourceTrigger=PropertyChanged}"
                             ToolTip="列表内唯一，用于识别任务" />
                         <TextBlock Margin="0,10,0,0" Text="任务说明:" />
-                        
+
                         <TextBox
                             Height="96"
                             Margin="0,2,0,0"

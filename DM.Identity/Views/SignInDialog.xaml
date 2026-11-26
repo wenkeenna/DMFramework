@@ -54,7 +54,8 @@
                 Grid.Column="0"
                 Margin="0"
                 Background="White"
-                CornerRadius="3 0 0 3" Cursor="">
+                CornerRadius="3 0 0 3"
+                Cursor="">
                 <!--<StackPanel Width="300" Margin="20">
                     <TextBlock Text="用户名" />
                     <TextBox Margin="0,4,0,10" Text="{Binding Username, UpdateSourceTrigger=PropertyChanged}" />

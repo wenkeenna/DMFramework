@@ -4,7 +4,7 @@
 library
 C#
 .cs
-D:\项目\DMFramework\DM.Identity\obj\x64\Debug\
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Identity\obj\x64\Debug\
 DM.Identity
 none
 false
@@ -13,7 +13,7 @@ DEBUG;TRACE
 31372542571
 
 202000878957
-1351388397715
+135-2134722509
 Views\AccountManagementDialog.xaml;Views\ChangePasswordDialog.xaml;Views\SignInDialog.xaml;
 
 True

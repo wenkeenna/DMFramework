@@ -83,6 +83,7 @@
     <Compile Include="Audit\Audit.cs" />
     <Compile Include="Common\Common.cs" />
     <Compile Include="Data\Data.cs" />
+    <Compile Include="Data\IParameterPicker.cs" />
     <Compile Include="Devices\Devices.cs" />
     <Compile Include="Events\CoreEvents.cs" />
     <Compile Include="Identity\Identity.cs" />
@@ -90,6 +91,7 @@
     <Compile Include="Projects\Projects.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Scripting\Contracts.cs" />
+    <Compile Include="Shell\DockLayout.cs" />
     <Compile Include="TaskList\TaskList.cs" />
   </ItemGroup>
   <ItemGroup>

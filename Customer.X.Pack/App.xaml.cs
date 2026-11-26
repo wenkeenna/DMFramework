@@ -1,7 +1,9 @@
 ﻿using Customer.X.Pack.Motion;
 using DM.Core.Common;
+using DM.Core.Shell;
 using DM.Motion.Models;
 using DM.Motion.Module;
+using DM.Motion.Sequence;
 using DM.Process.Module;
 using DM.Shell;
 using Prism.Ioc;
@@ -50,6 +52,10 @@ namespace Customer.X.Pack
             r.RegisterInstance(XLeadshine.Create());
 
             r.RegisterSingleton<DM.Motion.Manual.IManualLayout, XManualLayout>();
+
+            r.RegisterSingleton<IDockLayoutProfile, XDockLayout>();
+
+            r.RegisterSingleton<ISequenceProfile, XSequenceProfile>();
         }
 
      

@@ -1,0 +1,1749 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AvalonDock.Core</name>
+    </assembly>
+    <members>
+        <member name="T:AvalonDock.Controls.DropTargetType">
+            <summary>
+            Describes a specific drop target area inside a given type of drop area. A drop area
+            is a specific type of control that can be identified by its drop area type.
+            </summary>
+            <remarks>
+            This enumeration is UI-agnostic and lives in <c>AvalonDock.Core</c> so that drop-zone
+            geometry rules can be shared across WPF and other UI front ends.
+            </remarks>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DockingManagerDockLeft">
+            <summary>The specific drop area is the left of the <c>DockingManager</c> control.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DockingManagerDockTop">
+            <summary>The specific drop area is the top of the <c>DockingManager</c> control.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DockingManagerDockRight">
+            <summary>The specific drop area is the right of the <c>DockingManager</c> control.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DockingManagerDockBottom">
+            <summary>The specific drop area is the bottom of the <c>DockingManager</c> control.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DocumentPaneDockLeft">
+            <summary>The specific drop area is the left of a <c>LayoutDocumentPaneControl</c> control.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DocumentPaneDockTop">
+            <summary>The specific drop area is the top of a <c>LayoutDocumentPaneControl</c> control.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DocumentPaneDockRight">
+            <summary>The specific drop area is the right of a <c>LayoutDocumentPaneControl</c> control.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DocumentPaneDockBottom">
+            <summary>The specific drop area is the bottom of a <c>LayoutDocumentPaneControl</c> control.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DocumentPaneDockInside">
+            <summary>The specific drop area is a <c>LayoutDocumentPaneControl</c> control (the dropped control
+            and the drop target will be part of a tabbed display).</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DocumentPaneGroupDockInside">
+            <summary>The specific drop area is a <c>LayoutDocumentPaneGroupControl</c> control (the dropped control
+            and the drop target will be part of a tabbed display).</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.AnchorablePaneDockLeft">
+            <summary>The specific drop area is the left of a <c>LayoutAnchorablePaneControl</c> control.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.AnchorablePaneDockTop">
+            <summary>The specific drop area is the top of a <c>LayoutAnchorablePaneControl</c> control.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.AnchorablePaneDockRight">
+            <summary>The specific drop area is the right of a <c>LayoutAnchorablePaneControl</c> control.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.AnchorablePaneDockBottom">
+            <summary>The specific drop area is the bottom of a <c>LayoutAnchorablePaneControl</c> control.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.AnchorablePaneDockInside">
+            <summary>The specific drop area is a <c>LayoutAnchorablePaneControl</c> control (the dropped control
+            and the drop target will be part of a tabbed display).</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DocumentPaneDockAsAnchorableLeft">
+            <summary>The specific drop area docks a document pane as an anchorable to the left.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DocumentPaneDockAsAnchorableTop">
+            <summary>The specific drop area docks a document pane as an anchorable to the top.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DocumentPaneDockAsAnchorableRight">
+            <summary>The specific drop area docks a document pane as an anchorable to the right.</summary>
+        </member>
+        <member name="F:AvalonDock.Controls.DropTargetType.DocumentPaneDockAsAnchorableBottom">
+            <summary>The specific drop area docks a document pane as an anchorable to the bottom.</summary>
+        </member>
+        <member name="T:AvalonDock.Controls.OverlayPreviewRules">
+            <summary>
+            Shared, UI-agnostic preview-rect rules used by overlay implementations to describe the
+            rectangle highlighted while a floating window is dragged over a drop target.
+            </summary>
+            <remarks>
+            All methods operate on logical pixel dimensions and return offsets relative to the
+            top-left of the area being described (a pane or the docking manager). The WPF canonical
+            rules these mirror are:
+            <list type="bullet">
+            <item><description>Pane Left/Right → half the pane width.</description></item>
+            <item><description>Pane Top/Bottom → half the pane height.</description></item>
+            <item><description>Pane Inside → the full pane.</description></item>
+            <item><description>Manager Left/Right → <c>min(preferredDockWidth, areaWidth / 2)</c>.</description></item>
+            <item><description>Manager Top/Bottom → <c>min(preferredDockHeight, areaHeight / 2)</c>.</description></item>
+            </list>
+            </remarks>
+        </member>
+        <member name="M:AvalonDock.Controls.OverlayPreviewRules.TryComputePanePreviewRect(AvalonDock.Controls.DropTargetType,System.Double,System.Double,System.Double@,System.Double@,System.Double@,System.Double@)">
+            <summary>
+            Computes the preview rect for a directional pane split or an inside (tab-join) drop.
+            All output coordinates are relative to the pane's top-left corner.
+            </summary>
+            <param name="type">The drop target being previewed.</param>
+            <param name="paneWidth">The width of the pane.</param>
+            <param name="paneHeight">The height of the pane.</param>
+            <param name="left">When this method returns <c>true</c>, the left offset of the preview rect.</param>
+            <param name="top">When this method returns <c>true</c>, the top offset of the preview rect.</param>
+            <param name="width">When this method returns <c>true</c>, the width of the preview rect.</param>
+            <param name="height">When this method returns <c>true</c>, the height of the preview rect.</param>
+            <returns><c>false</c> when <paramref name="type"/> is not a recognised pane drop target; otherwise <c>true</c>.</returns>
+        </member>
+        <member name="M:AvalonDock.Controls.OverlayPreviewRules.TryComputeManagerPreviewRect(AvalonDock.Controls.DropTargetType,System.Double,System.Double,System.Double,System.Double@,System.Double@,System.Double@,System.Double@)">
+            <summary>
+            Computes the preview rect for a docking manager outer-edge drop.
+            All output coordinates are relative to the docking manager's top-left corner.
+            </summary>
+            <param name="type">The drop target being previewed.</param>
+            <param name="areaWidth">The width of the docking manager area.</param>
+            <param name="areaHeight">The height of the docking manager area.</param>
+            <param name="preferredSize">The floating window's preferred dock width or height (from its dock size or actual size).</param>
+            <param name="left">When this method returns <c>true</c>, the left offset of the preview rect.</param>
+            <param name="top">When this method returns <c>true</c>, the top offset of the preview rect.</param>
+            <param name="width">When this method returns <c>true</c>, the width of the preview rect.</param>
+            <param name="height">When this method returns <c>true</c>, the height of the preview rect.</param>
+            <returns><c>false</c> when <paramref name="type"/> is not a recognised manager drop target; otherwise <c>true</c>.</returns>
+        </member>
+        <member name="T:AvalonDock.Controls.OverlayTabTargetRules">
+            <summary>
+            Shared, UI-agnostic tab target geometry rules used by overlay implementations to compute
+            where a dropped item would be appended relative to the visible tabs of a pane.
+            </summary>
+            <remarks>
+            All methods operate purely on logical pixel coordinates so the same rules can be reused
+            across WPF and other UI front ends without depending on any presentation framework types.
+            </remarks>
+        </member>
+        <member name="M:AvalonDock.Controls.OverlayTabTargetRules.ShouldUseAsTrailingTabCandidate(System.Nullable{System.Double},System.Double)">
+            <summary>
+            Determines whether a candidate tab should become the trailing (right-most) tab used to
+            anchor an append drop area.
+            </summary>
+            <param name="currentTrailingRight">The right edge of the current trailing candidate, or <c>null</c> when none has been chosen yet.</param>
+            <param name="candidateRight">The right edge of the candidate tab being evaluated.</param>
+            <returns><c>true</c> when the candidate extends further right than the current trailing candidate (or none exists yet); otherwise <c>false</c>.</returns>
+        </member>
+        <member name="M:AvalonDock.Controls.OverlayTabTargetRules.TryComputeTrailingTabDropArea(System.Double,System.Double,System.Double,System.Double,System.Double,System.Double@,System.Double@,System.Double@,System.Double@)">
+            <summary>
+            Computes the trailing (append) tab drop area immediately after the last visible tab.
+            </summary>
+            <param name="lastTabLeft">The left edge of the last visible tab.</param>
+            <param name="lastTabTop">The top edge of the last visible tab.</param>
+            <param name="lastTabRight">The right edge of the last visible tab.</param>
+            <param name="lastTabBottom">The bottom edge of the last visible tab.</param>
+            <param name="paneRight">The right boundary of the pane that hosts the tabs.</param>
+            <param name="areaLeft">When this method returns <c>true</c>, the left edge of the computed drop area.</param>
+            <param name="areaTop">When this method returns <c>true</c>, the top edge of the computed drop area.</param>
+            <param name="areaRight">When this method returns <c>true</c>, the right edge of the computed drop area.</param>
+            <param name="areaBottom">When this method returns <c>true</c>, the bottom edge of the computed drop area.</param>
+            <returns><c>false</c> when the last tab has no width or the computed area would exceed the pane's right boundary; otherwise <c>true</c>.</returns>
+        </member>
+        <member name="T:AvalonDock.Core.DockLayoutServiceExtensions">
+            <summary>
+            Extension methods for <see cref="T:AvalonDock.Core.IDockLayoutService"/> that provide
+            higher-level operations built on the service's core primitives.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.DockLayoutServiceExtensions.FindDocument``1(AvalonDock.Core.IDockLayoutService,System.Func{``0,System.Boolean})">
+            <summary>Finds the first open document matching the predicate.</summary>
+            <typeparam name="T">The concrete document type.</typeparam>
+            <param name="service">The layout service.</param>
+            <param name="predicate">A predicate to match against.</param>
+            <returns>The matching document, or null if not found.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.DockLayoutServiceExtensions.OpenOrActivateDocument``1(AvalonDock.Core.IDockLayoutService,System.Func{``0,System.Boolean},System.Func{``0})">
+            <summary>Opens a document if not already open, otherwise activates it.</summary>
+            <typeparam name="T">The concrete document type.</typeparam>
+            <param name="service">The layout service.</param>
+            <param name="predicate">Predicate to find an existing instance.</param>
+            <param name="factory">Factory to create a new instance if not found.</param>
+            <returns>The existing or newly created document.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.DockLayoutServiceExtensions.GetAnchorable``1(AvalonDock.Core.IDockLayoutService)">
+            <summary>Gets a registered anchorable/tool by type.</summary>
+            <typeparam name="T">The concrete anchorable type.</typeparam>
+            <param name="service">The layout service.</param>
+            <returns>The anchorable instance, or null if not registered.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.DockLayoutServiceExtensions.ShowAnchorable(AvalonDock.Core.IDockLayoutService,AvalonDock.Core.IDockable)">
+            <summary>Docks (shows) the specified anchorable by setting <see cref="P:AvalonDock.Core.IToolbox.IsOpen"/> to <c>true</c>.</summary>
+            <param name="service">The layout service.</param>
+            <param name="anchorable">The anchorable to show.</param>
+        </member>
+        <member name="M:AvalonDock.Core.DockLayoutServiceExtensions.HideAnchorable(AvalonDock.Core.IDockLayoutService,AvalonDock.Core.IDockable)">
+            <summary>Auto-hides the specified anchorable by setting <see cref="P:AvalonDock.Core.IToolbox.IsOpen"/> to <c>false</c>.</summary>
+            <param name="service">The layout service.</param>
+            <param name="anchorable">The anchorable to hide.</param>
+        </member>
+        <member name="M:AvalonDock.Core.DockLayoutServiceExtensions.IsAnchorableOpen(AvalonDock.Core.IDockLayoutService,AvalonDock.Core.IDockable)">
+            <summary>Gets a value indicating whether the specified anchorable is currently docked (not auto-hidden).</summary>
+            <param name="service">The layout service.</param>
+            <param name="anchorable">The anchorable to query.</param>
+            <returns><c>true</c> if the anchorable is docked; <c>false</c> if auto-hidden or not found.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.DockLayoutServiceExtensions.IsSideOpen(AvalonDock.Core.IDockLayoutService,AvalonDock.Core.ToolboxSide)">
+            <summary>Gets a value indicating whether any anchorable on the specified side is docked.</summary>
+            <param name="service">The layout service.</param>
+            <param name="side">The side to query.</param>
+            <returns><c>true</c> if any anchorable on the side is docked; otherwise <c>false</c>.</returns>
+        </member>
+        <member name="T:AvalonDock.Core.DockZoneExtensions">
+            <summary>
+            Extension methods for <see cref="T:AvalonDock.Core.DockZone"/>.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.DockZoneExtensions.ToSide(AvalonDock.Core.DockZone)">
+            <summary>
+            Maps a <see cref="T:AvalonDock.Core.DockZone"/> to the <see cref="T:AvalonDock.Core.ToolboxSide"/> it belongs to.
+            </summary>
+            <param name="zone">The dock zone.</param>
+            <returns>The corresponding side.</returns>
+        </member>
+        <member name="T:AvalonDock.Core.DockState">
+            <summary>
+            Represents the current docking state of a dockable element.
+            </summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockState.Docked">
+            <summary>Content is docked in the main layout.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockState.AutoHidden">
+            <summary>Content is auto-hidden to a sidebar.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockState.Float">
+            <summary>Content is floating in an independent window.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockState.Hidden">
+            <summary>Content is hidden and not visible.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.DockAlignment">
+            <summary>
+            Represents the alignment/side for a tool dock.
+            </summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockAlignment.Left">
+            <summary>Aligned to the left side.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockAlignment.Right">
+            <summary>Aligned to the right side.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockAlignment.Top">
+            <summary>Aligned to the top.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockAlignment.Bottom">
+            <summary>Aligned to the bottom.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Events.DocumentEventArgs">
+            <summary>
+            Event args for document lifecycle events (closing, closed).
+            Uses Core serialization interfaces to avoid WPF coupling.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Events.DocumentEventArgs.#ctor(AvalonDock.Core.Serialization.ISerializableLayoutDocument)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AvalonDock.Core.Events.DocumentEventArgs"/> class.
+            </summary>
+            <param name="document">The document involved in the event.</param>
+        </member>
+        <member name="P:AvalonDock.Core.Events.DocumentEventArgs.Document">
+            <summary>Gets the document involved in the event.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Events.DocumentCancelEventArgs">
+            <summary>
+            Cancelable event args for document closing.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Events.DocumentCancelEventArgs.#ctor(AvalonDock.Core.Serialization.ISerializableLayoutDocument)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AvalonDock.Core.Events.DocumentCancelEventArgs"/> class.
+            </summary>
+            <param name="document">The document being closed.</param>
+        </member>
+        <member name="P:AvalonDock.Core.Events.DocumentCancelEventArgs.Document">
+            <summary>Gets the document being closed.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Events.AnchorableEventArgs">
+            <summary>
+            Event args for anchorable lifecycle events (closing, closed, hidden).
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Events.AnchorableEventArgs.#ctor(AvalonDock.Core.Serialization.ISerializableLayoutAnchorable)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AvalonDock.Core.Events.AnchorableEventArgs"/> class.
+            </summary>
+            <param name="anchorable">The anchorable involved in the event.</param>
+        </member>
+        <member name="P:AvalonDock.Core.Events.AnchorableEventArgs.Anchorable">
+            <summary>Gets the anchorable involved in the event.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Events.AnchorableCancelEventArgs">
+            <summary>
+            Cancelable event args for anchorable closing/hiding.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Events.AnchorableCancelEventArgs.#ctor(AvalonDock.Core.Serialization.ISerializableLayoutAnchorable)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AvalonDock.Core.Events.AnchorableCancelEventArgs"/> class.
+            </summary>
+            <param name="anchorable">The anchorable being closed or hidden.</param>
+        </member>
+        <member name="P:AvalonDock.Core.Events.AnchorableCancelEventArgs.Anchorable">
+            <summary>Gets the anchorable being closed or hidden.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Events.AnchorableCancelEventArgs.CloseInsteadOfHide">
+            <summary>Gets or sets a value indicating whether to close (remove) instead of hide.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Events.ContentEventArgs">
+            <summary>
+            Event args for content floating/docking events.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Events.ContentEventArgs.#ctor(AvalonDock.Core.Serialization.ISerializableLayoutContent)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AvalonDock.Core.Events.ContentEventArgs"/> class.
+            </summary>
+            <param name="content">The content involved in the event.</param>
+        </member>
+        <member name="P:AvalonDock.Core.Events.ContentEventArgs.Content">
+            <summary>Gets the content involved in the event.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Events.ContentCancelEventArgs">
+            <summary>
+            Cancelable event args for content about to float or dock.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Events.ContentCancelEventArgs.#ctor(AvalonDock.Core.Serialization.ISerializableLayoutContent)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AvalonDock.Core.Events.ContentCancelEventArgs"/> class.
+            </summary>
+            <param name="content">The content involved in the event.</param>
+        </member>
+        <member name="P:AvalonDock.Core.Events.ContentCancelEventArgs.Content">
+            <summary>Gets the content involved in the event.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.FactoryBase">
+            <summary>
+            Abstract base factory implementing core orchestration logic for dock layout management.
+            Concrete implementations provide MVVM-framework-specific object creation.
+            </summary>
+            <summary>
+            Event callbacks for factory lifecycle operations.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.FactoryBase.ContextLocator">
+            <inheritdoc/>
+        </member>
+        <member name="P:AvalonDock.Core.FactoryBase.DockableLocator">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.CreateRootDock">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.CreateDocumentDock">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.CreateToolDock">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.CreateList``1(``0[])">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.CreateLayout">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.InitLayout(AvalonDock.Core.IDockable)">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.MoveDockable(AvalonDock.Core.IDock,AvalonDock.Core.IDock,AvalonDock.Core.IDockable)">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.PinDockable(AvalonDock.Core.IDockable)">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.FloatDockable(AvalonDock.Core.IDockable)">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.CloseDockable(AvalonDock.Core.IDockable)">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.FindRoot(AvalonDock.Core.IDockable)">
+            <summary>Walks up the owner chain to the root of the layout a dockable belongs to.</summary>
+            <param name="dockable">The dockable to start from.</param>
+            <returns>The root dock, or <c>null</c> if the dockable is not part of a rooted layout.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.Detach(AvalonDock.Core.IDockable)">
+            <summary>Takes a dockable out of the visible children of the dock that owns it.</summary>
+            <param name="dockable">The dockable to take out.</param>
+            <remarks>
+            <see cref="P:AvalonDock.Core.IDockable.Owner"/> is deliberately kept: it is the only record of where the
+            dockable belongs once it is on the sidebar or in a floating window, and putting it back
+            needs that record.
+            </remarks>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.InitDockable(AvalonDock.Core.IDockable,AvalonDock.Core.IDockable)">
+            <summary>Recursively initializes a dockable and its children.</summary>
+            <param name="dockable">The dockable to initialize.</param>
+            <param name="owner">The parent dockable that owns this one.</param>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.OnDockableMoved(AvalonDock.Core.IDockable,AvalonDock.Core.IDock,AvalonDock.Core.IDock)">
+            <summary>Called after a dockable has been moved between docks.</summary>
+            <param name="dockable">The dockable that was moved.</param>
+            <param name="source">The source dock.</param>
+            <param name="target">The target dock.</param>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.OnDockablePinned(AvalonDock.Core.IDockable)">
+            <summary>Called after a dockable has been pinned.</summary>
+            <param name="dockable">The dockable that was pinned.</param>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.OnDockableFloated(AvalonDock.Core.IDockable)">
+            <summary>Called after a dockable has been floated.</summary>
+            <param name="dockable">The dockable that was floated.</param>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.OnDockableClosed(AvalonDock.Core.IDockable)">
+            <summary>Called after a dockable has been closed.</summary>
+            <param name="dockable">The dockable that was closed.</param>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.OnDockableAdded(AvalonDock.Core.IDockable,AvalonDock.Core.IDock)">
+            <summary>Called after a dockable has been added to a dock.</summary>
+            <param name="dockable">The dockable that was added.</param>
+            <param name="parent">The parent dock.</param>
+        </member>
+        <member name="M:AvalonDock.Core.FactoryBase.OnActiveDockableChanged(AvalonDock.Core.IDock,AvalonDock.Core.IDockable)">
+            <summary>Called after the active dockable in a dock has changed.</summary>
+            <param name="dock">The dock whose active dockable changed.</param>
+            <param name="dockable">The newly active dockable, or null.</param>
+        </member>
+        <member name="T:AvalonDock.Core.IAutoHideManager">
+            <summary>
+            UI-agnostic interface for auto-hide window management.
+            Controls showing/hiding of auto-hide (side-docked) tool windows.
+            </summary>
+            <remarks>
+            <para>The WPF implementation uses DispatcherTimer for delayed hiding.</para>
+            <para>ViewModels can use this to programmatically show/hide tool windows.</para>
+            </remarks>
+        </member>
+        <member name="P:AvalonDock.Core.IAutoHideManager.AutoHideDelayMs">
+            <summary>Gets or sets the delay in milliseconds before auto-hiding.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.IAutoHideManager.ShowAutoHide(System.String)">
+            <summary>Shows the auto-hide window for the anchorable with the given content ID.</summary>
+            <param name="contentId">The content ID of the anchorable to show.</param>
+        </member>
+        <member name="M:AvalonDock.Core.IAutoHideManager.HideAutoHide">
+            <summary>Hides the currently shown auto-hide window.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IAutoHideManager.IsAutoHideVisible">
+            <summary>Gets a value indicating whether an auto-hide window is currently visible.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IAutoHideManager.CurrentAutoHideContentId">
+            <summary>Gets the content ID of the currently shown auto-hide anchorable, or null.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.IDock">
+            <summary>
+            Represents a container that holds multiple dockable items.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDock.VisibleDockables">
+            <summary>Gets or sets the list of currently visible dockable children.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDock.ActiveDockable">
+            <summary>Gets or sets the currently active dockable in this container.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDock.DefaultDockable">
+            <summary>Gets or sets the default dockable to activate when the current one is closed.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDock.FocusedDockable">
+            <summary>Gets or sets the currently focused dockable.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDock.CanGoBack">
+            <summary>Gets a value indicating whether navigation can go back to a previous dockable.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDock.CanGoForward">
+            <summary>Gets a value indicating whether navigation can go forward to a next dockable.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.IDockable">
+            <summary>
+            Represents the fundamental unit of dockable content in the layout system.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.Id">
+            <summary>Gets or sets the unique identifier for this dockable.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.Title">
+            <summary>Gets or sets the display title.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.Context">
+            <summary>Gets or sets the data context for this dockable.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.Owner">
+            <summary>Gets or sets the parent dockable that owns this one.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.Factory">
+            <summary>Gets or sets the factory that created this dockable.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.CanClose">
+            <summary>Gets or sets a value indicating whether this dockable can be closed.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.CanPin">
+            <summary>Gets or sets a value indicating whether this dockable can be pinned.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.CanFloat">
+            <summary>Gets or sets a value indicating whether this dockable can be floated.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.CanDrag">
+            <summary>Gets or sets a value indicating whether this dockable can be dragged.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.CanDrop">
+            <summary>Gets or sets a value indicating whether other dockables can be dropped onto this one.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.IsModified">
+            <summary>Gets or sets a value indicating whether the content has been modified.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.IsActive">
+            <summary>Gets or sets a value indicating whether this dockable is currently active.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockable.DockState">
+            <summary>Gets or sets the current docking state.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.IDockable.OnClose">
+            <summary>Called when this dockable is about to close.</summary>
+            <returns>True if the close should proceed; false to cancel.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.IDockable.OnSelected">
+            <summary>Called when this dockable is selected.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.IDockingManager">
+            <summary>
+            UI-agnostic interface for the docking manager.
+            Provides layout management, content sources, active content tracking,
+            and lifecycle events without requiring WPF references.
+            </summary>
+            <remarks>
+            <para>Implemented by the WPF <c>DockingManager</c> class.</para>
+            <para>ViewModels can depend on this interface to interact with the docking
+            system without coupling to WPF controls.</para>
+            </remarks>
+        </member>
+        <member name="P:AvalonDock.Core.IDockingManager.DockLayout">
+            <summary>
+            Gets or sets the MVVM layout model. When set, the docking manager
+            syncs this ViewModel tree with the internal WPF layout automatically.
+            If null, the docking manager operates in classic (v4.x) mode.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockingManager.ActiveContent">
+            <summary>Gets or sets the currently active content (selected document or anchorable).</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockingManager.DocumentsSource">
+            <summary>Gets or sets the source collection for documents.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockingManager.AnchorablesSource">
+            <summary>Gets or sets the source collection for anchorables (tool windows).</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockingManager.AutoHideDelay">
+            <summary>Gets or sets the delay in milliseconds before auto-hiding a tool window.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockingManager.SupportsAutoHideFlyout">
+            <summary>
+            Gets a value indicating whether auto-hidden anchorables are presented in the classic
+            auto-hide flyout that slides out of the side anchor panels. Managers that present
+            auto-hidden content differently (e.g. the toggle docking system with its sidebar
+            toggle buttons) return <see langword="false"/>, and the flyout is never shown.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockingManager.AllowMixedOrientation">
+            <summary>Gets or sets a value indicating whether mixed orientation (horizontal + vertical splits) is allowed.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockingManager.AllowFloatingWindows">
+            <summary>
+            Gets or sets a value indicating whether content may be torn off into floating windows.
+            </summary>
+            <remarks>
+            <para>
+            This is the global switch that turns the whole floating feature off, as opposed to
+            <see cref="P:AvalonDock.Core.IDockable.CanFloat"/>, which decides it for a single piece of content. When it is
+            <see langword="false"/> no floating window is ever created: dragging a tab out of its pane,
+            the Float command and a programmatic float all do nothing, and a layout that is loaded with
+            floating windows in it has their content docked back where it came from.
+            </para>
+            <para>Defaults to <see langword="true"/>.</para>
+            </remarks>
+        </member>
+        <member name="P:AvalonDock.Core.IDockingManager.AllowDetachedWindows">
+            <summary>
+            Gets or sets a value indicating whether anchorables may be moved into standalone top level
+            windows - the "Window" view mode that IDEs offer for their tool windows.
+            </summary>
+            <remarks>
+            <para>
+            Unlike a floating window, a standalone window is an ordinary operating system window: it owns
+            a taskbar entry, minimizes on its own and may be moved behind the main window. When this is
+            <see langword="false"/> no such window is ever created, the menu entry that offers the mode is
+            disabled, and any window that is already open is closed with its content returned to the
+            layout.
+            </para>
+            <para>Defaults to <see langword="true"/>.</para>
+            </remarks>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.ActiveContentChanged">
+            <summary>Raised when the active content changes.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.LayoutChanged">
+            <summary>Raised after the layout has changed.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.LayoutChanging">
+            <summary>Raised before the layout is about to change.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.DocumentClosing">
+            <summary>Raised when a document is about to close. Can be cancelled.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.DocumentClosed">
+            <summary>Raised after a document has been closed.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.AnchorableClosing">
+            <summary>Raised when an anchorable is about to close. Can be cancelled.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.AnchorableClosed">
+            <summary>Raised after an anchorable has been closed.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.AnchorableHiding">
+            <summary>Raised when an anchorable is about to be hidden. Can be cancelled.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.AnchorableHidden">
+            <summary>Raised after an anchorable has been hidden.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.ContentFloating">
+            <summary>Raised when content is about to float. Can be cancelled.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.ContentFloated">
+            <summary>Raised after content has been floated.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.ContentDocking">
+            <summary>Raised when content is about to dock. Can be cancelled.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IDockingManager.ContentDocked">
+            <summary>Raised after content has been docked.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.IDockLayoutService">
+            <summary>
+            High-level service for managing the dock layout tree.
+            Provides the core primitives (layout, documents, anchorables, events)
+            while higher-level operations are available as extension methods
+            in <see cref="T:AvalonDock.Core.DockLayoutServiceExtensions"/>.
+            </summary>
+            <remarks>
+            <para>Register via DI with <c>AddDockLayoutService()</c>.
+            The service auto-builds the layout tree from registered <see cref="T:AvalonDock.Core.IToolbox"/> instances
+            and exposes the <see cref="P:AvalonDock.Core.IDockLayoutService.Layout"/> property for binding to
+            <c>DockingManager.DockLayout</c>.</para>
+            </remarks>
+        </member>
+        <member name="P:AvalonDock.Core.IDockLayoutService.Layout">
+            <summary>Gets the root of the MVVM layout tree. Bind to <c>DockLayout</c> on the DockingManager.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockLayoutService.ActiveDockable">
+            <summary>Gets or sets the currently active dockable.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockLayoutService.Documents">
+            <summary>Gets the currently open documents.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDockLayoutService.Anchorables">
+            <summary>Gets the registered anchorables/tools.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.IDockLayoutService.OpenDocument(AvalonDock.Core.IDockable)">
+            <summary>Opens a document and makes it active. If already open, activates it.</summary>
+            <param name="document">The document dockable to open.</param>
+        </member>
+        <member name="M:AvalonDock.Core.IDockLayoutService.CloseDocument(AvalonDock.Core.IDockable)">
+            <summary>Closes a document, removing it from the layout.</summary>
+            <param name="document">The document dockable to close.</param>
+        </member>
+        <member name="E:AvalonDock.Core.IDockLayoutService.AnchorableStateChanged">
+            <summary>
+            Raised when the docked/auto-hidden state of any anchorable changes
+            (i.e. when any <see cref="P:AvalonDock.Core.IToolbox.IsOpen"/> value changes).
+            Subscribers should re-query visibility via the extension methods
+            <see cref="M:AvalonDock.Core.DockLayoutServiceExtensions.IsSideOpen(AvalonDock.Core.IDockLayoutService,AvalonDock.Core.ToolboxSide)"/> and
+            <see cref="M:AvalonDock.Core.DockLayoutServiceExtensions.IsAnchorableOpen(AvalonDock.Core.IDockLayoutService,AvalonDock.Core.IDockable)"/>.
+            </summary>
+        </member>
+        <member name="T:AvalonDock.Core.IDockState">
+            <summary>
+            Manages layout state save/restore operations.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.IDockState.Save(AvalonDock.Core.IRootDock)">
+            <summary>Saves the current layout state of the root dock.</summary>
+            <param name="rootDock">The root dock whose state to save.</param>
+        </member>
+        <member name="M:AvalonDock.Core.IDockState.Restore(AvalonDock.Core.IRootDock)">
+            <summary>Restores a previously saved layout state.</summary>
+            <param name="rootDock">The root dock to restore state into.</param>
+        </member>
+        <member name="T:AvalonDock.Core.IDocumentDock">
+            <summary>
+            Represents a document container dock.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.IDocumentDock.CanCreateDocument">
+            <summary>Gets or sets a value indicating whether new documents can be created in this dock.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.IToolDock">
+            <summary>
+            Represents a tool/anchorable container dock.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.IToolDock.Alignment">
+            <summary>Gets or sets the alignment/side where this tool dock is placed.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IToolDock.IsExpanded">
+            <summary>Gets or sets a value indicating whether this tool dock is expanded.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IToolDock.AutoHide">
+            <summary>Gets or sets a value indicating whether this tool dock uses auto-hide behavior.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.DockPosition">
+            <summary>
+            Defines the possible drop positions in the docking layout.
+            </summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockPosition.None">
+            <summary>No valid position.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockPosition.Left">
+            <summary>Dock to the left side.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockPosition.Right">
+            <summary>Dock to the right side.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockPosition.Top">
+            <summary>Dock to the top.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockPosition.Bottom">
+            <summary>Dock to the bottom.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockPosition.Center">
+            <summary>Dock as a tabbed document in the center.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockPosition.Float">
+            <summary>Float as an independent window.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.IDragDropHandler">
+            <summary>
+            UI-agnostic interface for drag-and-drop decisions in the docking system.
+            Separates the pure logic (can drop? where?) from WPF hit-testing and rendering.
+            </summary>
+            <remarks>
+            <para>The WPF <c>DragService</c> handles actual mouse tracking and overlay rendering.</para>
+            <para>This interface enables testing drag/drop rules without a WPF host.</para>
+            </remarks>
+        </member>
+        <member name="M:AvalonDock.Core.IDragDropHandler.CanDrop(System.String,System.String,AvalonDock.Core.DockPosition)">
+            <summary>Determines whether the specified content can be dropped at the given position.</summary>
+            <param name="contentId">Content ID of the item being dragged.</param>
+            <param name="targetContentId">Content ID of the drop target (or null for root).</param>
+            <param name="position">The proposed drop position.</param>
+            <returns>True if the drop is allowed.</returns>
+        </member>
+        <member name="P:AvalonDock.Core.IDragDropHandler.IsDragDropEnabled">
+            <summary>Gets or sets a value indicating whether drag-and-drop operations are enabled.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.IFactory">
+            <summary>
+            Abstract factory for creating and managing dockable layout elements.
+            Inspired by wieslawsoltes/Dock's FactoryBase pattern.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.IFactory.ContextLocator">
+            <summary>Gets or sets a dictionary mapping content IDs to context factories.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IFactory.DockableLocator">
+            <summary>Gets or sets a dictionary mapping content IDs to dockable factories.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.IFactory.CreateRootDock">
+            <summary>Creates a new root dock instance.</summary>
+            <returns>A new root dock.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.IFactory.CreateDocumentDock">
+            <summary>Creates a new document dock instance.</summary>
+            <returns>A new document dock.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.IFactory.CreateToolDock">
+            <summary>Creates a new tool dock instance.</summary>
+            <returns>A new tool dock.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.IFactory.CreateList``1(``0[])">
+            <summary>Creates a list initialized with the given items.</summary>
+            <typeparam name="T">The type of list items.</typeparam>
+            <param name="items">The items to populate the list with.</param>
+            <returns>A new list containing the specified items.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.IFactory.CreateLayout">
+            <summary>Creates the default dock layout.</summary>
+            <returns>The root dock of the created layout.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.IFactory.InitLayout(AvalonDock.Core.IDockable)">
+            <summary>Initializes a layout tree, setting up owners and context.</summary>
+            <param name="layout">The root dockable of the layout to initialize.</param>
+        </member>
+        <member name="M:AvalonDock.Core.IFactory.MoveDockable(AvalonDock.Core.IDock,AvalonDock.Core.IDock,AvalonDock.Core.IDockable)">
+            <summary>Moves a dockable from one dock to another.</summary>
+            <param name="source">The source dock.</param>
+            <param name="target">The target dock.</param>
+            <param name="dockable">The dockable to move.</param>
+            <exception cref="T:System.ArgumentNullException">Any of the arguments is <c>null</c>.</exception>
+        </member>
+        <member name="M:AvalonDock.Core.IFactory.PinDockable(AvalonDock.Core.IDockable)">
+            <summary>
+            Moves a dockable to the sidebar of the root, or back into the dock it came from when it is
+            already there. Leaves a dockable whose <see cref="P:AvalonDock.Core.IDockable.CanPin"/> is <c>false</c> alone.
+            </summary>
+            <param name="dockable">The dockable to pin or unpin.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="dockable"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:AvalonDock.Core.IFactory.FloatDockable(AvalonDock.Core.IDockable)">
+            <summary>
+            Moves a dockable out of its dock and into the floating windows of the root. Leaves a
+            dockable whose <see cref="P:AvalonDock.Core.IDockable.CanFloat"/> is <c>false</c> alone.
+            </summary>
+            <param name="dockable">The dockable to float.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="dockable"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:AvalonDock.Core.IFactory.CloseDockable(AvalonDock.Core.IDockable)">
+            <summary>
+            Closes a dockable, removing it from the layout. Leaves it alone when
+            <see cref="M:AvalonDock.Core.IDockable.OnClose"/> vetoes.
+            </summary>
+            <param name="dockable">The dockable to close.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="dockable"/> is <c>null</c>.</exception>
+        </member>
+        <member name="T:AvalonDock.Core.IFloatingWindowService">
+            <summary>
+            UI-agnostic interface for floating window management.
+            Controls creating, enumerating, and closing floating windows.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.IFloatingWindowService.Float(System.String)">
+            <summary>Floats the content with the given content ID into a new floating window.</summary>
+            <param name="contentId">The content ID of the document or anchorable to float.</param>
+            <returns>True if the content was found and floated; false otherwise.</returns>
+        </member>
+        <member name="P:AvalonDock.Core.IFloatingWindowService.FloatingWindowCount">
+            <summary>Gets the number of currently open floating windows.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.IFloatingWindowService.CloseAllFloatingWindows">
+            <summary>Closes all floating windows, docking their content back.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IFloatingWindowService.FloatingWindowCreated">
+            <summary>Raised when a floating window is created.</summary>
+        </member>
+        <member name="E:AvalonDock.Core.IFloatingWindowService.FloatingWindowClosed">
+            <summary>Raised when a floating window is closed.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.ILayoutSerializer">
+            <summary>
+            Abstraction for docking layout serialization, enabling pluggable
+            serialization formats (XML, JSON, etc.) via DI.
+            </summary>
+        </member>
+        <member name="E:AvalonDock.Core.ILayoutSerializer.LayoutSerializationCallback">
+            <summary>
+            Raised during deserialization to let the client attach content to layout items.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.ILayoutSerializer.Serialize(System.IO.Stream)">
+            <summary>Serializes the current docking layout to a stream.</summary>
+            <param name="stream">The stream to write to.</param>
+        </member>
+        <member name="M:AvalonDock.Core.ILayoutSerializer.Deserialize(System.IO.Stream)">
+            <summary>Deserializes a docking layout from a stream and applies fixup.</summary>
+            <param name="stream">The stream to read from.</param>
+        </member>
+        <member name="M:AvalonDock.Core.ILayoutSerializer.Serialize(System.String)">
+            <summary>Serializes the current docking layout to a file.</summary>
+            <param name="filepath">The file path to write to.</param>
+        </member>
+        <member name="M:AvalonDock.Core.ILayoutSerializer.Deserialize(System.String)">
+            <summary>Deserializes a docking layout from a file and applies fixup.</summary>
+            <param name="filepath">The file path to read from.</param>
+        </member>
+        <member name="T:AvalonDock.Core.IRootDock">
+            <summary>
+            Represents the root of a dock layout tree.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.IRootDock.FloatingDockables">
+            <summary>Gets or sets the list of floating dockable windows.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IRootDock.PinnedDockables">
+            <summary>Gets or sets the list of pinned dockables.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IRootDock.DefaultLayout">
+            <summary>Gets or sets the default layout to restore when resetting.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IRootDock.AllowFloatingWindows">
+            <summary>
+            Gets or sets a value indicating whether content of this layout may be torn off into floating
+            windows. Applied to <see cref="P:AvalonDock.Core.IDockingManager.AllowFloatingWindows"/> of the docking manager
+            this layout is bound to, and kept in sync while it stays bound.
+            </summary>
+            <remarks>Defaults to <see langword="true"/>.</remarks>
+        </member>
+        <member name="P:AvalonDock.Core.IRootDock.AllowDetachedWindows">
+            <summary>
+            Gets or sets a value indicating whether anchorables of this layout may be moved into
+            standalone top level windows. Applied to
+            <see cref="P:AvalonDock.Core.IDockingManager.AllowDetachedWindows"/> of the docking manager this layout is
+            bound to, and kept in sync while it stays bound.
+            </summary>
+            <remarks>Defaults to <see langword="true"/>.</remarks>
+        </member>
+        <member name="M:AvalonDock.Core.IRootDock.ShowWindows">
+            <summary>Shows all floating windows.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.IRootDock.HideWindows">
+            <summary>Hides all floating windows.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.IThemeInfo">
+            <summary>
+            UI-agnostic interface for theme metadata.
+            Implemented by the WPF <c>Theme</c> class and theme implementations.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.IThemeInfo.Name">
+            <summary>Gets the display name of the theme.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IThemeInfo.ResourceUri">
+            <summary>Gets the resource URI for the theme's resource dictionary.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.IThemeManager">
+            <summary>
+            Service interface for managing themes in the docking system.
+            </summary>
+            <remarks>
+            <para>Register an implementation via DI to enable theme switching from ViewModels.</para>
+            <para>The WPF implementation manages ResourceDictionary merging internally.</para>
+            </remarks>
+        </member>
+        <member name="P:AvalonDock.Core.IThemeManager.CurrentThemeName">
+            <summary>Gets the name of the currently active theme, or null if none.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IThemeManager.AvailableThemes">
+            <summary>Gets the available themes.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.IThemeManager.ApplyTheme(System.String)">
+            <summary>Applies the specified theme by name.</summary>
+            <param name="themeName">Name of the theme to apply (case-insensitive).</param>
+            <returns>True if the theme was found and applied; false otherwise.</returns>
+        </member>
+        <member name="E:AvalonDock.Core.IThemeManager.ThemeChanged">
+            <summary>Raised after the theme has changed.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.DockZone">
+            <summary>
+            Defines the specific dock zone where a toolbox should be placed.
+            Each side (left, right, bottom) is split into two zones for finer-grained control.
+            </summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockZone.LeftTop">
+            <summary>Left sidebar, top section.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockZone.LeftBottom">
+            <summary>Left sidebar, bottom section.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockZone.RightTop">
+            <summary>Right sidebar, top section.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockZone.RightBottom">
+            <summary>Right sidebar, bottom section.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockZone.BottomLeft">
+            <summary>Bottom panel, left section.</summary>
+        </member>
+        <member name="F:AvalonDock.Core.DockZone.BottomRight">
+            <summary>Bottom panel, right section.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.ToolboxSide">
+            <summary>
+            Identifies a side of the dock layout. Used both for coarse-grained placement
+            and for bulk show/hide operations (e.g. VS Code-style layout toggle buttons).
+            For finer-grained placement, see <see cref="T:AvalonDock.Core.DockZone"/>.
+            </summary>
+        </member>
+        <member name="F:AvalonDock.Core.ToolboxSide.Left">
+            <summary>Docked to the left sidebar (<see cref="F:AvalonDock.Core.DockZone.LeftTop"/> + <see cref="F:AvalonDock.Core.DockZone.LeftBottom"/>).</summary>
+        </member>
+        <member name="F:AvalonDock.Core.ToolboxSide.Right">
+            <summary>Docked to the right sidebar (<see cref="F:AvalonDock.Core.DockZone.RightTop"/> + <see cref="F:AvalonDock.Core.DockZone.RightBottom"/>).</summary>
+        </member>
+        <member name="F:AvalonDock.Core.ToolboxSide.Bottom">
+            <summary>Docked to the bottom panel (<see cref="F:AvalonDock.Core.DockZone.BottomLeft"/> + <see cref="F:AvalonDock.Core.DockZone.BottomRight"/>).</summary>
+        </member>
+        <member name="T:AvalonDock.Core.IToolbox">
+            <summary>
+            Contract for toolbox (anchorable tool) view models that participate in the toggle docking system.
+            Extends <see cref="T:AvalonDock.Core.IDockable"/> with placement and icon metadata.
+            </summary>
+            <remarks>
+            <para>Implement this interface on your ViewModel and register it via DI
+            to have it automatically placed in the ToggleDockingManager layout.</para>
+            <para>The <see cref="P:AvalonDock.Core.IToolbox.Icon"/> property accepts any object that WPF can render:
+            <c>ImageSource</c>, <c>UIElement</c> (Viewbox, Path), <c>DrawingImage</c>, or a string
+            for font-icon glyphs.</para>
+            <para>For a ready-to-use base class, see <c>AvalonDock.Mvvm.ToolboxBase</c>.</para>
+            </remarks>
+        </member>
+        <member name="P:AvalonDock.Core.IToolbox.ToolTipText">
+            <summary>Gets or sets the tooltip text shown on the sidebar toggle button.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IToolbox.Zone">
+            <summary>Gets or sets the dock zone where this toolbox is placed.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IToolbox.Shortcut">
+            <summary>
+            Gets or sets the keyboard shortcut that toggles this toolbox open/closed,
+            expressed as a WPF gesture string (e.g. <c>"Ctrl+Shift+E"</c>, <c>"Ctrl+OemTilde"</c>).
+            When <c>null</c> or empty no shortcut is registered. Pressing the shortcut has the
+            same effect as clicking the toolbox's sidebar toggle button.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.IToolbox.IsOpenByDefault">
+            <summary>Gets or sets a value indicating whether this toolbox should be toggled open on startup.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IToolbox.IsOpen">
+            <summary>Gets or sets a value indicating whether this toolbox is currently docked (visible). When <c>false</c> the toolbox is auto-hidden.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.IToolbox.Icon">
+            <summary>
+            Gets or sets the icon content for the sidebar toggle button.
+            Accepts any WPF-renderable object: ImageSource, UIElement (Viewbox, Path), DrawingImage, or null.
+            </summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto">
+            <summary>
+            DTO for a layout anchorable (tool window).
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto"/> class.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.CanHide">
+            <summary>Gets or sets a value indicating whether this anchorable can be hidden.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.CanAutoHide">
+            <summary>Gets or sets a value indicating whether this anchorable can auto-hide.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.AutoHideWidth">
+            <summary>Gets or sets the auto-hide width.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.AutoHideHeight">
+            <summary>Gets or sets the auto-hide height.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.AutoHideMinWidth">
+            <summary>Gets or sets the auto-hide minimum width.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.AutoHideMinHeight">
+            <summary>Gets or sets the auto-hide minimum height.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.CanDockAsTabbedDocument">
+            <summary>Gets or sets a value indicating whether this anchorable can dock as a tabbed document.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.CanMove">
+            <summary>Gets or sets a value indicating whether this anchorable can be moved.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.IsDetached">
+            <summary>
+            Gets or sets a value indicating whether the content of this anchorable was hosted by a
+            standalone window when the layout was saved.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.ShouldSerializeCanHide">
+            <summary>Determines whether the CanHide property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.ShouldSerializeCanAutoHide">
+            <summary>Determines whether the CanAutoHide property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.ShouldSerializeAutoHideWidth">
+            <summary>Determines whether the AutoHideWidth property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.ShouldSerializeAutoHideHeight">
+            <summary>Determines whether the AutoHideHeight property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.ShouldSerializeAutoHideMinWidth">
+            <summary>Determines whether the AutoHideMinWidth property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.ShouldSerializeAutoHideMinHeight">
+            <summary>Determines whether the AutoHideMinHeight property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.ShouldSerializeCanDockAsTabbedDocument">
+            <summary>Determines whether the CanDockAsTabbedDocument property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.ShouldSerializeCanMove">
+            <summary>Determines whether the CanMove property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutAnchorableDto.ShouldSerializeIsDetached">
+            <summary>Determines whether the IsDetached property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutAnchorablePaneDto">
+            <summary>
+            DTO for an anchorable pane.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorablePaneDto.Id">
+            <summary>Gets or sets the pane identifier.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorablePaneDto.Name">
+            <summary>Gets or sets the pane name.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorablePaneDto.Children">
+            <summary>Gets or sets the child anchorables.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutAnchorablePaneGroupDto">
+            <summary>
+            DTO for an anchorable pane group.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorablePaneGroupDto.Orientation">
+            <summary>Gets or sets the orientation as a string ("Horizontal" or "Vertical").</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorablePaneGroupDto.Children">
+            <summary>Gets or sets the child anchorable panes and pane groups.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutAnchorGroupDto">
+            <summary>
+            DTO for a layout anchor group.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorGroupDto.Id">
+            <summary>Gets or sets the group identifier.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorGroupDto.PreviousContainerId">
+            <summary>Gets or sets the previous container identifier.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorGroupDto.Children">
+            <summary>Gets or sets the child anchorables.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutAnchorSideDto">
+            <summary>
+            DTO for a layout anchor side (auto-hide side).
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorSideDto.Children">
+            <summary>Gets or sets the child anchor groups.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutContentDto">
+            <summary>
+            Abstract DTO base for content items (documents and anchorables).
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.Title">
+            <summary>Gets or sets the title.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.ContentId">
+            <summary>Gets or sets the content identifier.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.IsSelected">
+            <summary>Gets or sets a value indicating whether this item is selected.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.IsLastFocusedDocument">
+            <summary>Gets or sets a value indicating whether this is the last focused document.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.FloatingLeft">
+            <summary>Gets or sets the floating left position.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.FloatingTop">
+            <summary>Gets or sets the floating top position.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.FloatingWidth">
+            <summary>Gets or sets the floating width.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.FloatingHeight">
+            <summary>Gets or sets the floating height.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.IsMaximized">
+            <summary>Gets or sets a value indicating whether this item is maximized.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.CanClose">
+            <summary>Gets or sets a value indicating whether this item can be closed.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.CanCloseDefault">
+            <summary>Gets or sets a value indicating whether the default for CanClose is true (used for conditional serialization).</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.CanFloat">
+            <summary>Gets or sets a value indicating whether this item can float.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.LastActivationTimeStamp">
+            <summary>Gets or sets the last activation timestamp as an invariant-culture string.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.CanShowOnHover">
+            <summary>Gets or sets a value indicating whether this item can show on hover.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.PreviousContainerId">
+            <summary>Gets or sets the previous container identifier.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutContentDto.PreviousContainerIndex">
+            <summary>Gets or sets the previous container index.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutContentDto.ShouldSerializeIsSelected">
+            <summary>Determines whether the IsSelected property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutContentDto.ShouldSerializeIsLastFocusedDocument">
+            <summary>Determines whether the IsLastFocusedDocument property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutContentDto.ShouldSerializeFloatingLeft">
+            <summary>Determines whether the FloatingLeft property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutContentDto.ShouldSerializeFloatingTop">
+            <summary>Determines whether the FloatingTop property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutContentDto.ShouldSerializeFloatingWidth">
+            <summary>Determines whether the FloatingWidth property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutContentDto.ShouldSerializeFloatingHeight">
+            <summary>Determines whether the FloatingHeight property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutContentDto.ShouldSerializeIsMaximized">
+            <summary>Determines whether the IsMaximized property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutContentDto.ShouldSerializeCanClose">
+            <summary>Determines whether the CanClose property should be serialized.</summary>
+            <returns>True if the value differs from the class default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutContentDto.ShouldSerializeCanFloat">
+            <summary>Determines whether the CanFloat property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutContentDto.ShouldSerializeCanShowOnHover">
+            <summary>Determines whether the CanShowOnHover property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutContentDto.ShouldSerializePreviousContainerIndex">
+            <summary>Determines whether the PreviousContainerIndex property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutDocumentDto">
+            <summary>
+            DTO for a layout document.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutDocumentDto.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:AvalonDock.Core.Serialization.Dto.LayoutDocumentDto"/> class.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutDocumentDto.Description">
+            <summary>Gets or sets the description.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutDocumentDto.CanMove">
+            <summary>Gets or sets a value indicating whether this document can be moved.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutDocumentDto.ShouldSerializeCanMove">
+            <summary>Determines whether the CanMove property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutDocumentPaneDto">
+            <summary>
+            DTO for a document pane.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutDocumentPaneDto.Id">
+            <summary>Gets or sets the pane identifier.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutDocumentPaneDto.ShowHeader">
+            <summary>Gets or sets a value indicating whether to show the header.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutDocumentPaneDto.Children">
+            <summary>Gets or sets the child content items.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutDocumentPaneDto.ShouldSerializeShowHeader">
+            <summary>Determines whether the ShowHeader property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutDocumentPaneGroupDto">
+            <summary>
+            DTO for a document pane group.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutDocumentPaneGroupDto.Orientation">
+            <summary>Gets or sets the orientation as a string ("Horizontal" or "Vertical").</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutDocumentPaneGroupDto.Children">
+            <summary>Gets or sets the child document panes and pane groups.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutElementDto">
+            <summary>
+            Abstract base DTO for all layout elements.
+            </summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutFloatingWindowDto">
+            <summary>
+            Abstract DTO base for floating windows.
+            </summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutDocumentFloatingWindowDto">
+            <summary>
+            DTO for a document floating window.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutDocumentFloatingWindowDto.RootPanel">
+            <summary>Gets or sets the root panel.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutAnchorableFloatingWindowDto">
+            <summary>
+            DTO for an anchorable floating window.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutAnchorableFloatingWindowDto.RootPanel">
+            <summary>Gets or sets the root panel.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutGroupDto">
+            <summary>
+            Abstract DTO base for layout containers (groups).
+            </summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto">
+            <summary>
+            Abstract DTO base for positionable groups (panels, panes, pane groups).
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.DockWidth">
+            <summary>Gets or sets the dock width as a string (e.g. "1*", "200").</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.DockHeight">
+            <summary>Gets or sets the dock height as a string (e.g. "1*", "200").</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.DockMinWidth">
+            <summary>Gets or sets the dock minimum width.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.DockMinHeight">
+            <summary>Gets or sets the dock minimum height.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.FloatingWidth">
+            <summary>Gets or sets the floating width.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.FloatingHeight">
+            <summary>Gets or sets the floating height.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.FloatingLeft">
+            <summary>Gets or sets the floating left position.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.FloatingTop">
+            <summary>Gets or sets the floating top position.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.IsMaximized">
+            <summary>Gets or sets a value indicating whether this group is maximized.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.ShouldSerializeDockMinWidth">
+            <summary>Determines whether the DockMinWidth property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.ShouldSerializeDockMinHeight">
+            <summary>Determines whether the DockMinHeight property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.ShouldSerializeFloatingWidth">
+            <summary>Determines whether the FloatingWidth property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.ShouldSerializeFloatingHeight">
+            <summary>Determines whether the FloatingHeight property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.ShouldSerializeFloatingLeft">
+            <summary>Determines whether the FloatingLeft property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.ShouldSerializeFloatingTop">
+            <summary>Determines whether the FloatingTop property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutPositionableGroupDto.ShouldSerializeIsMaximized">
+            <summary>Determines whether the IsMaximized property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutPanelDto">
+            <summary>
+            DTO for a layout panel.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutPanelDto.Orientation">
+            <summary>Gets or sets the orientation as a string ("Horizontal" or "Vertical").</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutPanelDto.CanDock">
+            <summary>Gets or sets a value indicating whether docking is allowed.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutPanelDto.Children">
+            <summary>Gets or sets the child elements.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.Dto.LayoutPanelDto.ShouldSerializeCanDock">
+            <summary>Determines whether the CanDock property should be serialized.</summary>
+            <returns>True if the value differs from default.</returns>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.Dto.LayoutRootDto">
+            <summary>
+            DTO for the layout root.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutRootDto.RootPanel">
+            <summary>Gets or sets the root panel.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutRootDto.TopSide">
+            <summary>Gets or sets the top side.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutRootDto.RightSide">
+            <summary>Gets or sets the right side.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutRootDto.LeftSide">
+            <summary>Gets or sets the left side.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutRootDto.BottomSide">
+            <summary>Gets or sets the bottom side.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutRootDto.FloatingWindows">
+            <summary>Gets or sets the floating windows.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.Dto.LayoutRootDto.Hidden">
+            <summary>Gets or sets the hidden anchorables.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.ILayoutDtoMapper">
+            <summary>
+            Maps between the WPF layout tree and serialization DTOs.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.ILayoutDtoMapper.ToDto(AvalonDock.Core.Serialization.ISerializableLayoutRoot)">
+            <summary>Converts a layout root to a DTO.</summary>
+            <param name="layout">The layout root to convert.</param>
+            <returns>The DTO representation.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.ILayoutDtoMapper.FromDto(AvalonDock.Core.Serialization.Dto.LayoutRootDto)">
+            <summary>Converts a DTO back to a layout root.</summary>
+            <param name="dto">The DTO to convert.</param>
+            <returns>The layout root.</returns>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.ISerializableDockingManager">
+            <summary>
+            Represents a docking manager for layout serialization purposes.
+            Implemented by the WPF DockingManager.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.ISerializableDockingManager.Layout">
+            <summary>Gets or sets the layout root.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.ISerializableDockingManager.SuspendDocumentsSourceBinding">
+            <summary>Gets or sets a value indicating whether document source binding is suspended during deserialization.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.ISerializableDockingManager.SuspendAnchorablesSourceBinding">
+            <summary>Gets or sets a value indicating whether anchorable source binding is suspended during deserialization.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.ISerializableDockingManager.DtoMapper">
+            <summary>Gets the DTO mapper for converting between layout tree and serialization DTOs.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.ISerializableLayoutRoot">
+            <summary>
+            Represents a layout root that supports serialization traversal.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.ISerializableLayoutRoot.Descendents">
+            <summary>Gets all descendant elements in the layout tree.</summary>
+            <returns>An enumerable of all descendant layout elements.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.ISerializableLayoutRoot.CollectGarbage">
+            <summary>Removes empty containers and collects garbage from the layout tree.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.ISerializableLayoutElement">
+            <summary>
+            Base interface for all layout elements participating in serialization.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.ISerializableLayoutElement.FixCachedRootOnDeserialize">
+            <summary>Fixes the cached root reference after deserialization.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.ISerializableLayoutContent">
+            <summary>
+            Represents a layout content item (document or anchorable) for serialization.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.ISerializableLayoutContent.ContentId">
+            <summary>Gets or sets the unique content identifier used to match items during deserialization.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.ISerializableLayoutContent.Title">
+            <summary>Gets or sets the title.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.ISerializableLayoutContent.Content">
+            <summary>Gets or sets the content object (typically a ViewModel).</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.ISerializableLayoutContent.IconSource">
+            <summary>Gets or sets the icon source.</summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.ISerializableLayoutContent.Close">
+            <summary>Closes this content item, removing it from the layout.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.ISerializableLayoutAnchorable">
+            <summary>
+            Represents a layout anchorable for serialization.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.ISerializableLayoutAnchorable.HideAnchorable(System.Boolean)">
+            <summary>Hides the anchorable.</summary>
+            <param name="cancelable">Whether the hide operation can be cancelled.</param>
+            <returns>True if the operation was cancelled.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.Serialization.ISerializableLayoutAnchorable.RemoveFromLayout">
+            <summary>
+            Detaches the anchorable from the layout completely, leaving it neither visible nor hidden.
+            </summary>
+            <remarks>
+            Unlike <see cref="M:AvalonDock.Core.Serialization.ISerializableLayoutContent.Close"/> this performs no close ceremony: it
+            raises no closing event and never restores an auto hidden anchorable to the docked area
+            first. That makes it the operation to use for an item of a stored layout that is being
+            discarded, which was never shown to the user in the first place.
+            </remarks>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.ISerializableLayoutDocument">
+            <summary>
+            Represents a layout document for serialization.
+            </summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.ISerializableLayoutContainer">
+            <summary>
+            Represents a layout container for serialization fixup.
+            </summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.ISerializablePreviousContainer">
+            <summary>
+            Represents an element that tracks its previous container (for restoring position).
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.ISerializablePreviousContainer.PreviousContainer">
+            <summary>Gets or sets the previous container.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.ISerializablePreviousContainer.PreviousContainerId">
+            <summary>Gets or sets the previous container's serializable ID.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.Serialization.ISerializableLayoutPane">
+            <summary>
+            Represents a layout pane with a serializable identifier.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.Serialization.ISerializableLayoutPane.Id">
+            <summary>Gets or sets the serializable ID for this pane.</summary>
+        </member>
+        <member name="T:AvalonDock.Core.LayoutSerializationCallbackEventArgs">
+            <summary>
+            Event args for the layout serialization callback, allowing the client
+            to attach content to deserialized items or cancel their restoration.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializationCallbackEventArgs.#ctor(AvalonDock.Core.Serialization.ISerializableLayoutContent,System.Object,AvalonDock.Core.UnresolvedContentHandling)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AvalonDock.Core.LayoutSerializationCallbackEventArgs"/> class.
+            </summary>
+            <param name="model">The model of the view being deserialized.</param>
+            <param name="previousContent">The content from the previous layout, if available.</param>
+            <param name="handling">
+            What happens to the item when the handler supplies no content, taken from the serializer.
+            </param>
+        </member>
+        <member name="P:AvalonDock.Core.LayoutSerializationCallbackEventArgs.Model">
+            <summary>Gets the model of the layout item being deserialized.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.LayoutSerializationCallbackEventArgs.Content">
+            <summary>Gets or sets the content to assign to the deserialized item.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.LayoutSerializationCallbackEventArgs.UnresolvedContentHandling">
+            <summary>
+            Gets or sets what happens to this item when the handler supplies no content.
+            </summary>
+            <remarks>
+            Starts out at the serializer wide setting and can be changed for this one item. Only the
+            application can tell a stored tool window that will never come back from one whose plugin
+            simply has not loaded yet, so this is where that knowledge belongs: park the ones whose
+            content is still expected with <see cref="F:AvalonDock.Core.UnresolvedContentHandling.Hide"/> and let the
+            rest be removed. Ignored for documents, which have no hidden state, and when
+            <see cref="P:System.ComponentModel.CancelEventArgs.Cancel"/> is set.
+            </remarks>
+        </member>
+        <member name="T:AvalonDock.Core.UnresolvedContentHandling">
+            <summary>
+            Decides what happens to an item of a stored layout whose content cannot be resolved -
+            typically a tool window that the application does not offer any more.
+            </summary>
+        </member>
+        <member name="F:AvalonDock.Core.UnresolvedContentHandling.Remove">
+            <summary>
+            Drop the item from the layout. Nothing is left behind: no empty pane, no entry in the
+            hidden list, and nothing to carry into the next saved layout.
+            </summary>
+        </member>
+        <member name="F:AvalonDock.Core.UnresolvedContentHandling.Hide">
+            <summary>
+            Hide the item, keeping it in <c>LayoutRoot.Hidden</c> together with the pane and index it
+            was stored at. An application that supplies the content later - a plugin that loads after
+            the layout was restored, say - can then show it again in its remembered position, at the
+            price of carrying the entry through every save.
+            </summary>
+        </member>
+        <member name="T:AvalonDock.Core.LayoutSerializerBase">
+            <summary>
+            UI-independent base class for layout serialization/deserialization.
+            Implements <see cref="T:AvalonDock.Core.ILayoutSerializer"/> with a template-method pattern:
+            subclasses provide format-specific <see cref="M:AvalonDock.Core.LayoutSerializerBase.SerializeCore(System.IO.Stream,AvalonDock.Core.Serialization.Dto.LayoutRootDto)"/> and
+            <see cref="M:AvalonDock.Core.LayoutSerializerBase.DeserializeCore(System.IO.Stream)"/>, while the base handles lifecycle and fixup.
+            </summary>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.#ctor(AvalonDock.Core.IDockingManager)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AvalonDock.Core.LayoutSerializerBase"/> class.
+            </summary>
+            <param name="manager">The docking manager whose layout is serialized.</param>
+        </member>
+        <member name="E:AvalonDock.Core.LayoutSerializerBase.LayoutSerializationCallback">
+            <summary>
+            Raised during deserialization to let the client attach content to layout items.
+            </summary>
+        </member>
+        <member name="P:AvalonDock.Core.LayoutSerializerBase.Manager">
+            <summary>Gets the docking manager whose layout is being serialized.</summary>
+        </member>
+        <member name="P:AvalonDock.Core.LayoutSerializerBase.UnresolvedContentHandling">
+            <summary>
+            Gets or sets what happens to a stored anchorable whose content cannot be resolved.
+            Defaults to <see cref="F:AvalonDock.Core.UnresolvedContentHandling.Remove"/>.
+            </summary>
+            <remarks>
+            Documents are always removed: a document has no hidden state to be parked in. Set this to
+            <see cref="F:AvalonDock.Core.UnresolvedContentHandling.Hide"/> to get the AvalonDock v4 behaviour for
+            anchorables, where an unresolved tool window stayed in <c>LayoutRoot.Hidden</c>.
+            </remarks>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.Serialize(System.IO.Stream)">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.Deserialize(System.IO.Stream)">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.Serialize(System.IO.TextWriter)">
+            <summary>Serializes the current docking layout to a <see cref="T:System.IO.TextWriter"/>.</summary>
+            <param name="writer">The text writer to write to.</param>
+            <remarks>
+            Forwards to <see cref="T:AvalonDock.Core.LayoutSerializerExtensions"/>, which carries the one implementation.
+            The method exists here as well because an instance method wins overload resolution over an
+            extension method, so without it a caller holding a concrete serializer would not see the
+            extension at all.
+            </remarks>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.Serialize(System.IO.StreamWriter)">
+            <summary>Serializes the current docking layout to a <see cref="T:System.IO.StreamWriter"/>.</summary>
+            <param name="writer">The stream writer to write to.</param>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.Deserialize(System.IO.TextReader)">
+            <summary>Deserializes a docking layout from a <see cref="T:System.IO.TextReader"/> and applies fixup.</summary>
+            <param name="reader">The text reader to read from.</param>
+            <remarks>
+            Forwards to <see cref="T:AvalonDock.Core.LayoutSerializerExtensions"/> for the same reason as
+            <see cref="M:AvalonDock.Core.LayoutSerializerBase.Serialize(System.IO.TextWriter)"/>.
+            </remarks>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.Deserialize(System.IO.StreamReader)">
+            <summary>Deserializes a docking layout from a <see cref="T:System.IO.StreamReader"/> and applies fixup.</summary>
+            <param name="reader">The stream reader to read from.</param>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.Serialize(System.String)">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.Deserialize(System.String)">
+            <inheritdoc/>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.SerializeCore(System.IO.Stream,AvalonDock.Core.Serialization.Dto.LayoutRootDto)">
+            <summary>Writes the layout DTO to the stream in the concrete format (XML, JSON, etc.).</summary>
+            <param name="stream">The stream to write to.</param>
+            <param name="dto">The layout root DTO to serialize.</param>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.DeserializeCore(System.IO.Stream)">
+            <summary>Reads a layout DTO from the stream in the concrete format.</summary>
+            <param name="stream">The stream to read from.</param>
+            <returns>The deserialized layout root DTO.</returns>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.FixupLayout(AvalonDock.Core.Serialization.ISerializableLayoutRoot)">
+            <summary>
+            Fixes up a deserialized layout: reconnects previous containers,
+            restores anchorable/document content via callback or prior state.
+            </summary>
+            <param name="layout">The deserialized layout root to fix up.</param>
+            <remarks>
+            An item of the stored layout whose content cannot be resolved - typically a tool window that
+            the application does not offer any more - is dropped from the layout. Leaving it in place
+            would show an empty pane or tab carrying nothing but the stored title, and every save/load
+            cycle would carry that ghost forward. See <see cref="P:AvalonDock.Core.LayoutSerializerBase.UnresolvedContentHandling"/> to keep
+            unresolved anchorables in the hidden list instead.
+            </remarks>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerBase.DiscardUnresolved(AvalonDock.Core.Serialization.ISerializableLayoutAnchorable,AvalonDock.Core.UnresolvedContentHandling)">
+            <summary>
+            Disposes of an anchorable of the stored layout whose content could not be resolved.
+            </summary>
+            <param name="anchorable">The unresolved anchorable.</param>
+            <param name="handling">What to do with it.</param>
+        </member>
+        <member name="T:AvalonDock.Core.LayoutSerializerExtensions">
+            <summary>
+            Extension methods for <see cref="T:AvalonDock.Core.ILayoutSerializer"/> providing
+            convenience overloads for <see cref="T:System.IO.TextWriter"/> and <see cref="T:System.IO.TextReader"/>.
+            </summary>
+            <remarks>
+            These carry the one implementation of the text based overloads.
+            <see cref="T:AvalonDock.Core.LayoutSerializerBase"/> exposes them as instance methods too, forwarding here, so
+            that a caller holding a concrete serializer sees them at all - an instance method wins
+            overload resolution over an extension method.
+            </remarks>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerExtensions.Serialize(AvalonDock.Core.ILayoutSerializer,System.IO.TextWriter)">
+            <summary>Serializes the current docking layout to a <see cref="T:System.IO.TextWriter"/>.</summary>
+            <param name="serializer">The layout serializer.</param>
+            <param name="writer">The text writer to write to.</param>
+            <exception cref="T:System.ArgumentNullException">Any of the arguments is <c>null</c>.</exception>
+        </member>
+        <member name="M:AvalonDock.Core.LayoutSerializerExtensions.Deserialize(AvalonDock.Core.ILayoutSerializer,System.IO.TextReader)">
+            <summary>Deserializes a docking layout from a <see cref="T:System.IO.TextReader"/> and applies fixup.</summary>
+            <param name="serializer">The layout serializer.</param>
+            <param name="reader">The text reader to read from.</param>
+            <exception cref="T:System.ArgumentNullException">Any of the arguments is <c>null</c>.</exception>
+        </member>
+    </members>
+</doc>

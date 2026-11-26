@@ -46,37 +46,37 @@ namespace DM.Motion.Tasks
     }
 
     /// <summary>IO 步骤的直接执行（置位 / 等待输入 / 延时），不经过脚本。</summary>
-    public static class IoStepRunner
-    {
-        public static string Check(IEnumerable<IoStep> steps, string owner)
-        {
-            if (steps == null) return null;
-            foreach (IoStep s in steps)
-            {
-                if (s == null || !s.Enabled) continue;
-                if (s.Kind != IoStepKind.Delay && string.IsNullOrWhiteSpace(s.Name)) return owner + "：存在未填写名称的 IO 步骤。";
-                if (s.Kind == IoStepKind.WaitIn && s.Ms < 0) return owner + "：等待超时不能为负数。";
-                if (s.Kind == IoStepKind.Delay && s.Ms <= 0) return owner + "：延时必须大于 0。";
-            }
-            return null;
-        }
+    //public static class IoStepRunner
+    //{
+    //    public static string Check(IEnumerable<IoStep> steps, string owner)
+    //    {
+    //        if (steps == null) return null;
+    //        foreach (IoStep s in steps)
+    //        {
+    //            if (s == null || !s.Enabled) continue;
+    //            if (s.Kind != IoStepKind.Delay && string.IsNullOrWhiteSpace(s.Name)) return owner + "：存在未填写名称的 IO 步骤。";
+    //            if (s.Kind == IoStepKind.WaitIn && s.Ms < 0) return owner + "：等待超时不能为负数。";
+    //            if (s.Kind == IoStepKind.Delay && s.Ms <= 0) return owner + "：延时必须大于 0。";
+    //        }
+    //        return null;
+    //    }
 
-        public static async Task RunAsync(IEnumerable<IoStep> steps, IMotionService motion, IActionGateway gate, CancellationToken ct)
-        {
-            if (steps == null) return;
-            foreach (IoStep s in steps.Where(x => x != null && x.Enabled).ToList())
-            {
-                ct.ThrowIfCancellationRequested();
-                string name = (s.Name ?? "").Trim(); bool v = s.Value; int ms = s.Ms;
-                switch (s.Kind)
-                {
-                    case IoStepKind.SetOut:
-                        await gate.RunAutoAsync("SET_OUT", name, () => { motion.SetOutput(name, v); return Task.CompletedTask; });
-                        break;
-                    case IoStepKind.WaitIn: await motion.WaitInputAsync(name, v, ms, ct); break;
-                    default: await Task.Delay(ms, ct); break;
-                }
-            }
-        }
-    }
+    //    public static async Task RunAsync(IEnumerable<IoStep> steps, IMotionService motion, IActionGateway gate, CancellationToken ct)
+    //    {
+    //        if (steps == null) return;
+    //        foreach (IoStep s in steps.Where(x => x != null && x.Enabled).ToList())
+    //        {
+    //            ct.ThrowIfCancellationRequested();
+    //            string name = (s.Name ?? "").Trim(); bool v = s.Value; int ms = s.Ms;
+    //            switch (s.Kind)
+    //            {
+    //                case IoStepKind.SetOut:
+    //                    await gate.RunAutoAsync("SET_OUT", name, () => { motion.SetOutput(name, v); return Task.CompletedTask; });
+    //                    break;
+    //                case IoStepKind.WaitIn: await motion.WaitInputAsync(name, v, ms, ct); break;
+    //                default: await Task.Delay(ms, ct); break;
+    //            }
+    //        }
+    //    }
+    //}
 }

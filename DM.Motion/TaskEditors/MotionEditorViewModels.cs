@@ -1,4 +1,5 @@
-﻿using DM.Core.TaskList;
+﻿using DM.Core.Data;
+using DM.Core.TaskList;
 using DM.Motion.Services;
 using DM.Motion.Tasks;
 using DM.UI.TaskEditing;
@@ -19,11 +20,14 @@ namespace DM.Motion.TaskEditors
         protected MotionEditorViewModel(ITaskTypeRegistry types, string typeKey, IMotionService motion) : base(types, typeKey)
         {
             AxisNames = motion.Axes.Select(a => a.Name).ToList();
-            IoNames = motion.Inputs.Select(i => i.Name).Concat(motion.Outputs.Select(o => o.Name)).ToList();
+            OutputNames = motion.Outputs.Select(o => o.Name).ToList();
+            InputNames = motion.Inputs.Select(i => i.Name).ToList();
+
         }
 
         public IReadOnlyList<string> AxisNames { get; }
-        public IReadOnlyList<string> IoNames { get; }
+        public IReadOnlyList<string> OutputNames { get; }
+        public IReadOnlyList<string> InputNames { get; }
     }
 
     public sealed class SingleAxisEditorViewModel : MotionEditorViewModel<SingleAxisData>
@@ -42,27 +46,71 @@ namespace DM.Motion.TaskEditors
         public IoExecutionEditorViewModel(ITaskTypeRegistry t, IMotionService m) : base(t, IoExecutionTaskType.TypeKey, m) { }
     }
 
+
+
     public sealed class MultiAxisEditorViewModel : MotionEditorViewModel<MultiAxisData>
     {
-        private MultiAxisItem _selected;
+        private readonly IMotionService _motion; private readonly IParameterPicker _picker;
+        private MultiAxisItem _sel;
 
-        public MultiAxisEditorViewModel(ITaskTypeRegistry t, IMotionService m) : base(t, MultiAxisTaskType.TypeKey, m)
+        public MultiAxisEditorViewModel(ITaskTypeRegistry t, IMotionService m, IParameterPicker picker) : base(t, MultiAxisTaskType.TypeKey, m)
         {
+            _motion = m; _picker = picker;
             AddCommand = new DelegateCommand(() =>
             {
-                var item = new MultiAxisItem { Priority = Data.Items.Count == 0 ? 1 : Data.Items.Max(x => x.Priority) + 1 };
-                Data.Items.Add(item);
-                SelectedItem = item;
+                var it = new MultiAxisItem
+                {
+                    Priority = Data.Items.Count == 0 ? 1 : Data.Items.Max(x => x.Priority) + 1,
+                    Axis = AxisNames.FirstOrDefault() ?? ""
+                };
+                Data.Items.Add(it); Selected = it;
             }, () => IsEditable).ObservesProperty(() => IsEditable);
 
-            RemoveCommand = new DelegateCommand(() => { if (SelectedItem != null) Data.Items.Remove(SelectedItem); },
-                () => IsEditable && SelectedItem != null).ObservesProperty(() => IsEditable).ObservesProperty(() => SelectedItem);
+
+            RemoveCommand = new DelegateCommand(() => { var s = Selected; if (s == null) return; int i = Data.Items.IndexOf(s); Data.Items.Remove(s); Selected = Data.Items.Count == 0 ? null : Data.Items[Math.Min(i, Data.Items.Count - 1)]; },
+                () => IsEditable && Selected != null).ObservesProperty(() => IsEditable).ObservesProperty(() => Selected);
+
+
+            UpCommand = new DelegateCommand(() => Move(-1), () => IsEditable && Selected != null && Data.Items.IndexOf(Selected) > 0).ObservesProperty(() => Selected);
+
+            DownCommand = new DelegateCommand(() => Move(1), () => IsEditable && Selected != null && Data.Items.IndexOf(Selected) < Data.Items.Count - 1).ObservesProperty(() => Selected);
+
+            PickCommand = new DelegateCommand(() => { string k = _picker.Pick(Selected.BindKey, true); if (k != null) { Selected.BindKey = k; Selected.UseBinding = true; } },
+                () => IsEditable && Selected != null).ObservesProperty(() => Selected);
+
+            ClearBindCommand = new DelegateCommand(() => { Selected.BindKey = ""; Selected.UseBinding = false; }, () => IsEditable && Selected != null).ObservesProperty(() => Selected);
+
+
+            GetPosCommand = new DelegateCommand(() =>
+            {
+                try { Selected.Position = _motion.GetPosition(Selected.Axis); Selected.IsAbsolute = true; Selected.UseBinding = false; }
+                catch (Exception ex) { PosError = ex.Message; }
+            }, () => IsEditable && Selected != null && !string.IsNullOrWhiteSpace(Selected.Axis)).ObservesProperty(() => Selected);
+
         }
 
-        public MultiAxisItem SelectedItem { get { return _selected; } set { SetProperty(ref _selected, value); } }
+        public MultiAxisItem Selected { get { return _sel; } set { SetProperty(ref _sel, value); } }
+        private string _posErr = ""; public string PosError { get { return _posErr; } set { SetProperty(ref _posErr, value); } }
         public DelegateCommand AddCommand { get; }
         public DelegateCommand RemoveCommand { get; }
+        public DelegateCommand UpCommand { get; }
+        public DelegateCommand DownCommand { get; }
+        public DelegateCommand PickCommand { get; }
+        public DelegateCommand ClearBindCommand { get; }
+        public DelegateCommand GetPosCommand { get; }
 
-        protected override void OnLoaded() { SelectedItem = Data.Items.FirstOrDefault(); }
+        private void Move(int d) { int i = Data.Items.IndexOf(Selected), j = i + d; if (j < 0 || j >= Data.Items.Count) return; var s = Selected; Data.Items.Move(i, j); Selected = s; }
+        protected override void OnLoaded() { Selected = Data.Items.FirstOrDefault(); }
+
+        public string PlanText
+        {
+            get
+            {
+                var en = Data.Items.Where(x => x.Enabled).OrderBy(x => x.Priority).GroupBy(x => x.Priority)
+                             .Select(g => "P" + g.Key + ": " + string.Join(" + ", g.Select(x => x.Axis + "(" + x.PosText + ")")));
+                string t = string.Join("  ->  ", en);
+                return t.Length == 0 ? "当前没有启用动作。" : t;
+            }
+        }
     }
 }

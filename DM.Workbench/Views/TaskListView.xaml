@@ -20,11 +20,11 @@
                     <Setter.Value>
                         <ControlTemplate TargetType="ListBoxItem">
                             <Border
-                       x:Name="border"
-                       Background="White"
-                       BorderBrush="#CFCFCF"
-                       BorderThickness="1"
-                       CornerRadius="3">
+                                x:Name="border"
+                                Background="White"
+                                BorderBrush="#CFCFCF"
+                                BorderThickness="1"
+                                CornerRadius="3">
                                 <ContentPresenter />
                             </Border>
                             <ControlTemplate.Triggers>
@@ -54,11 +54,11 @@
 
                     <DockPanel Grid.Row="0" LastChildFill="False">
                         <Ellipse
-                   Width="10"
-                   Height="10"
-                   Margin="6,0,6,0"
-                   VerticalAlignment="Center"
-                   DockPanel.Dock="Right">
+                            Width="10"
+                            Height="10"
+                            Margin="6,0,6,0"
+                            VerticalAlignment="Center"
+                            DockPanel.Dock="Right">
                             <Ellipse.Style>
                                 <Style TargetType="Ellipse">
                                     <Setter Property="Fill" Value="#C8CCD1" />
@@ -80,52 +80,52 @@
                             </Ellipse.Style>
                         </Ellipse>
                         <TextBlock
-                   Width="26"
-                   VerticalAlignment="Center"
-                   Text="{Binding Order}" />
+                            Width="26"
+                            VerticalAlignment="Center"
+                            Text="{Binding Order}" />
                         <TextBlock
-                   VerticalAlignment="Center"
-                   FontSize="14"
-                   FontWeight="SemiBold"
-                   Foreground="Green"
-                   Text="{Binding Name}" />
+                            VerticalAlignment="Center"
+                            FontSize="14"
+                            FontWeight="SemiBold"
+                            Foreground="Green"
+                            Text="{Binding Name}" />
                         <TextBlock
-                   Margin="8,0,0,0"
-                   VerticalAlignment="Center"
-                   FontSize="11"
-                   Opacity="0.55"
-                   Text="{Binding TypeName}" />
+                            Margin="8,0,0,0"
+                            VerticalAlignment="Center"
+                            FontSize="11"
+                            Opacity="0.55"
+                            Text="{Binding TypeName}" />
                     </DockPanel>
 
                     <DockPanel
-               Grid.Row="1"
-               Margin="26,1,0,0"
-               LastChildFill="True">
+                        Grid.Row="1"
+                        Margin="26,1,0,0"
+                        LastChildFill="True">
                         <TextBlock
-                   Margin="6,0,0,0"
-                   DockPanel.Dock="Right"
-                   FontFamily="Consolas"
-                   Text="{Binding ExecutionTimeText}" />
+                            Margin="6,0,0,0"
+                            DockPanel.Dock="Right"
+                            FontFamily="Consolas"
+                            Text="{Binding ExecutionTimeText}" />
                         <TextBlock
-                   MaxWidth="170"
-                   Margin="6,0,0,0"
-                   DockPanel.Dock="Right"
-                   Foreground="IndianRed"
-                   Text="{Binding LastError}"
-                   TextTrimming="CharacterEllipsis"
-                   ToolTip="{Binding LastError}" />
+                            MaxWidth="170"
+                            Margin="6,0,0,0"
+                            DockPanel.Dock="Right"
+                            Foreground="IndianRed"
+                            Text="{Binding LastError}"
+                            TextTrimming="CharacterEllipsis"
+                            ToolTip="{Binding LastError}" />
                         <TextBlock
-                   Opacity="0.65"
-                   Text="{Binding Summary}"
-                   TextTrimming="CharacterEllipsis"
-                   ToolTip="{Binding Summary}" />
+                            Opacity="0.65"
+                            Text="{Binding Summary}"
+                            TextTrimming="CharacterEllipsis"
+                            ToolTip="{Binding Summary}" />
                     </DockPanel>
                 </Grid>
             </DataTemplate>
 
         </ResourceDictionary>
 
-     
+
     </UserControl.Resources>
 
     <Grid Margin="6">
@@ -243,8 +243,8 @@
             ItemTemplate="{StaticResource TaskItemTemplate}"
             ItemsSource="{Binding TaskList}"
             PreviewMouseLeftButtonDown="TaskListBox_PreviewMouseLeftButtonDown"
-            PreviewMouseRightButtonDown="TaskListBox_PreviewMouseRightButtonDown"
             PreviewMouseMove="TaskListBox_PreviewMouseMove"
+            PreviewMouseRightButtonDown="TaskListBox_PreviewMouseRightButtonDown"
             ScrollViewer.HorizontalScrollBarVisibility="Disabled"
             SelectedItem="{Binding SelectedTask, Mode=TwoWay}"
             SelectionChanged="TaskListBox_SelectionChanged">
@@ -326,7 +326,8 @@
             Height="44"
             Margin="0,4,0,0"
             Columns="5"
-            Rows="1" Cursor="">
+            Cursor=""
+            Rows="1">
             <Button
                 Margin="2"
                 Command="{Binding RunFlowCommand}"
@@ -350,7 +351,7 @@
                 Margin="2"
                 Command="{Binding StopFlowCommand}"
                 Content="停止"
-                FontFamily="{DynamicResource  Iconfont}"
+                FontFamily="{DynamicResource Iconfont}"
                 Style="{DynamicResource LabViewButton}"
                 Tag="&#xe63e;" />
             <Button
@@ -358,8 +359,8 @@
                 Command="{Binding ResetStateCommand}"
                 Content="重置"
                 FontFamily="{StaticResource Iconfont}"
-                Style="{DynamicResource LabViewButton}" 
-                Tag="&#xe63e;"/>
+                Style="{DynamicResource LabViewButton}"
+                Tag="&#xe63e;" />
         </UniformGrid>
 
         <Border

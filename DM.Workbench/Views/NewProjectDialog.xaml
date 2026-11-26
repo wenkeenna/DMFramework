@@ -33,16 +33,16 @@
             <Button
                 Width="90"
                 Margin="0,0,8,0"
-                Style="{ DynamicResource LabViewButton}"
                 Command="{Binding ConfirmCommand}"
                 Content="创建并打开"
-                IsDefault="True" />
+                IsDefault="True"
+                Style="{DynamicResource LabViewButton}" />
             <Button
                 Width="80"
-                Style="{ DynamicResource LabViewButton}"
                 Command="{Binding CancelCommand}"
                 Content="取消"
-                IsCancel="True" />
+                IsCancel="True"
+                Style="{DynamicResource LabViewButton}" />
         </StackPanel>
     </StackPanel>
 </UserControl>

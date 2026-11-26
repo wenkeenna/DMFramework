@@ -90,6 +90,9 @@ namespace DM.Shell
             r.RegisterSingleton<LoginFlow>();
             r.RegisterDialog<AuditViewDialog, AuditViewDialogViewModel>("AuditViewDialog");
             RegisterCustomerTypes(r);
+
+            if (!r.IsRegistered<DM.Core.Shell.IDockLayoutProfile>())
+                r.RegisterSingleton<DM.Core.Shell.IDockLayoutProfile, DM.Core.Shell.DefaultDockLayout>();
         }
       
         protected override void ConfigureModuleCatalog(IModuleCatalog c)
@@ -133,15 +136,38 @@ namespace DM.Shell
 
         private void StartShell()
         {
-            var shell = (Window)Container.Resolve(ShellType);
+            //var shell = (Window)Container.Resolve(ShellType);
+            //RegionManager.SetRegionManager(shell, Container.Resolve<IRegionManager>());
+            //RegionManager.UpdateRegions();
+            //MainWindow = shell;
+            //shell.Show();
+
+            //SessionEnding += (s, e) => ShellExit.Run(Container);                    // Windows 注销、关机：尽力保存
+            //Container.Resolve<IDeviceHub>().ConnectAllInBackground();               // 后台连设备，不阻塞界面
+            //OpenLastProject();
+
+            Container.Resolve<IRegionManager>().RegisterViewWithRegion("LogRegion", typeof(Views.LogPanel));
+
+            Window shell;
+            try { shell = (Window)Container.Resolve(ShellType); }
+            catch (Exception ex)
+            {
+                Exception inner = ex;
+                while (inner.InnerException != null) inner = inner.InnerException;
+                MessageBox.Show("主窗口创建失败：\n" + inner.GetType().FullName + "\n" + inner.Message + "\n\n" + inner.StackTrace,
+                                "错误", MessageBoxButton.OK, MessageBoxImage.Error);
+                SafeLog("主窗口创建失败", inner);
+                Environment.Exit(1);
+                return;
+            }
             RegionManager.SetRegionManager(shell, Container.Resolve<IRegionManager>());
             RegionManager.UpdateRegions();
             MainWindow = shell;
             shell.Show();
-
-            SessionEnding += (s, e) => ShellExit.Run(Container);                    // Windows 注销、关机：尽力保存
-            Container.Resolve<IDeviceHub>().ConnectAllInBackground();               // 后台连设备，不阻塞界面
+            SessionEnding += (s, e) => ShellExit.Run(Container);
+            Container.Resolve<IDeviceHub>().ConnectAllInBackground();
             OpenLastProject();
+
         }
 
         private async void OpenLastProject()
