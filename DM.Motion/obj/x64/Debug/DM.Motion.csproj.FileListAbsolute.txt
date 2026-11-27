@@ -124,7 +124,9 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\Manual\Views\IOBoardMonitorView.g.cs
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\Manual\Views\ManualMotionView.g.cs
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\Sequence\MachineControlView.g.cs
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\IoActionDialogView.g.cs
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\IoExecutionEditorView.g.cs
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\IoPhaseEditor.g.cs
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\IoStepListEditorView.g.cs
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\Line2EditorView.g.cs
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\MultiAxisEditorView.g.cs
@@ -136,7 +138,9 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\Manual\Views\IOBoardMonitorView.baml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\Manual\Views\ManualMotionView.baml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\Sequence\MachineControlView.baml
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\IoActionDialogView.baml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\IoExecutionEditorView.baml
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\IoPhaseEditor.baml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\Line2EditorView.baml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\MultiAxisEditorView.baml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\SingleAxisEditorView.baml

@@ -10,7 +10,7 @@
     <UserControl.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
-                <ResourceDictionary Source="pack://application:,,,/DM.UI.Themes;component/Themes/Themes.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/DM.UI;component/Themes/Themes.xaml" />
             </ResourceDictionary.MergedDictionaries>
         </ResourceDictionary>
     </UserControl.Resources>
@@ -239,18 +239,13 @@
                                         Content="清除绑定" />
                                 </StackPanel>
 
-                                <!--<ed:IoStepListEditor
-                                Title="前置 IO（本轴运动前）"
-                                Height="150"
-                                Margin="0,10,0,0"
-                                Names="{Binding DataContext.IoNames, RelativeSource={RelativeSource AncestorType=UserControl}}"
-                                Steps="{Binding Before}" />
-                                <ed:IoStepListEditor
-                                Title="后置 IO（本轴运动后）"
-                                Height="150"
-                                Margin="0,6,0,0"
-                                Names="{Binding DataContext.IoNames, RelativeSource={RelativeSource AncestorType=UserControl}}"
-                                Steps="{Binding After}" />-->
+                                <StackPanel Margin="0,10,0,0" Orientation="Horizontal">
+                                    <Button Width="160" Height="28"
+                                            Command="{Binding DataContext.EditIoCommand,
+                                                      RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                            Content="执行前/后 IO 设置…" />
+                                </StackPanel>
+                                <TextBlock Margin="0,4,0,0" Foreground="#666" Text="{Binding IoSummary}" />
                             </StackPanel>
                         </ScrollViewer>
                     </Grid>

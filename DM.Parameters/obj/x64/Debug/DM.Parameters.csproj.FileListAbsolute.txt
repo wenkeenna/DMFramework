@@ -70,3 +70,5 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\DM.Param.81444A5E.Up2Date
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\DM.Parameters.dll
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\DM.Parameters.pdb
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\Views\ParameterPickerDialog.g.cs
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\Views\ParameterPickerDialog.baml

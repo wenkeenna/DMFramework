@@ -65,7 +65,12 @@ namespace DM.Motion.Module
                 r.Register<MachineControlView>();
             }
 
-         
+
+            r.RegisterForNavigation<IoExecutionEditorView, IoExecutionEditorViewModel>("IoExecutionEditorView");
+
+            // ★ 新增：前后 IO 编辑对话框（IoEditor.Edit 用的就是这个名字）
+            r.RegisterDialog<IoActionDialogView, IoActionDialogViewModel>("IoActionDialog");
+
 
         }
 

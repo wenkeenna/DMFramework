@@ -87,6 +87,7 @@
     <Compile Include="Devices\Devices.cs" />
     <Compile Include="Events\CoreEvents.cs" />
     <Compile Include="Identity\Identity.cs" />
+    <Compile Include="Licensing\ILicenseService.cs" />
     <Compile Include="Logging\Logging.cs" />
     <Compile Include="Projects\Projects.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />

@@ -1,8 +1,10 @@
 ﻿using DM.Core.Actions;
 using DM.Core.Audit;
 using DM.Core.Identity;
+using DM.Core.Licensing;
 using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -14,12 +16,15 @@ namespace DM.Engine.Actions
         private readonly ISafetyState _safety;
         private readonly ICurrentUser _user;
         private readonly IAuditService _audit;
-
-        public ActionGateway(ISafetyState safety, ICurrentUser user, IAuditService audit)
-        { _safety = safety; _user = user; _audit = audit; }
+        private readonly ILicenseService _license;
+        public ActionGateway(ISafetyState safety, ICurrentUser user, IAuditService audit, ILicenseService  license)
+        { _safety = safety; _user = user; _audit = audit; _license = license; }
 
         public Task RunAutoAsync(string action, string target, Func<Task> body)
         {
+            var lic = _license;                      // 构造函数注入 ILicenseService（可为空：未装模块则不限制）
+            if (lic != null && !lic.IsRunAllowed)
+                throw new InvalidOperationException("软件授权不可用：" + lic.Message);
             CheckInterlock();
             return body();
         }

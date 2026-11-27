@@ -41,10 +41,15 @@
             Foreground="#B23A48"
             Text="{Binding Error}"
             TextWrapping="Wrap" />
-        <!--<UniformGrid Grid.Row="2" Rows="1" Columns="2">
-            <ed:IoStepListEditor Title="运动前 IO" Steps="{Binding Data.Before}" Names="{Binding IoNames}" />
-            <ed:IoStepListEditor Title="运动后 IO" Steps="{Binding Data.After}" Names="{Binding IoNames}" />
-        </UniformGrid>-->
+
+
+        <StackPanel Grid.Row="2" Margin="0,6,0,0" Orientation="Horizontal">
+            <Button Width="160" Height="30"
+                    Command="{Binding EditIoCommand}"
+                    Content="执行前/后 IO 设置…" />
+            <TextBlock Margin="12,0,0,0" VerticalAlignment="Center"
+                       Foreground="#666" Text="{Binding IoSummary}" />
+        </StackPanel>
         <ui:ConvertPreviewPanel Grid.Row="3" />
     </Grid>
 </UserControl>

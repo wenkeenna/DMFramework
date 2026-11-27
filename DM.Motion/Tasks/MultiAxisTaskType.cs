@@ -37,7 +37,18 @@ namespace DM.Motion.Tasks
         public ObservableCollection<IoStep> After { get; } = new ObservableCollection<IoStep>();
 
         public string IoSummary => "前:" + IoStepScript.CountEnabled(Before) + " / 后:" + IoStepScript.CountEnabled(After);
+
+        /// <summary>弹窗改完 IO 后调用，让卡片上的 IoSummary 刷新。</summary>
+        public void NotifyIoChanged()
+        {
+            RaisePropertyChanged(nameof(IoSummary));
+        }
+
         public string PosText => UseBinding ? "@" + BindKey : Position.ToString(System.Globalization.CultureInfo.InvariantCulture);
+
+      
+
+    
     }
 
     public sealed class MultiAxisData : BindableBase

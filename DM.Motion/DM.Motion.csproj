@@ -122,8 +122,16 @@
     <Compile Include="Services\ManualMotionService.cs" />
     <Compile Include="Services\MotionContracts.cs" />
     <Compile Include="Services\MotionService.cs" />
+    <Compile Include="TaskEditors\IoActionDialogView.xaml.cs">
+      <DependentUpon>IoActionDialogView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="TaskEditors\IoActionDialogViewModel.cs" />
+    <Compile Include="TaskEditors\IoEditor.cs" />
     <Compile Include="TaskEditors\IoExecutionEditorView.xaml.cs">
       <DependentUpon>IoExecutionEditorView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="TaskEditors\IoPhaseEditor.xaml.cs">
+      <DependentUpon>IoPhaseEditor.xaml</DependentUpon>
     </Compile>
     <Compile Include="TaskEditors\IoStepListEditorView.xaml.cs">
       <DependentUpon>IoStepListEditorView.xaml</DependentUpon>
@@ -172,7 +180,15 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
+    <Page Include="TaskEditors\IoActionDialogView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="TaskEditors\IoExecutionEditorView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="TaskEditors\IoPhaseEditor.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
