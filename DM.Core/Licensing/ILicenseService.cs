@@ -19,6 +19,13 @@ namespace DM.Core.Licensing
         bool IsRunAllowed { get; }             // 允许运行任务、手动运动
         bool Has(string feature);
         string Import(string filePath);        // 返回 null 成功，否则错误文字
+
+        void Require();            // 不允许运行时抛 LicenseException
+        void RequireFeature(string feature);
+
         event System.EventHandler Changed;
     }
+
+ 
+
 }

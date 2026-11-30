@@ -14,8 +14,8 @@ namespace DM.Licensing
 {
     public sealed class LicenseService : ILicenseService
     {
-        /// <summary>签发工具生成的公钥（Base64），编译进软件；私钥绝不放这里。</summary>
-        public const string PublicKey = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE1U6VvQ2hVyZXyWJnmuBdZgzppCisgXEE9LG+nl7craxnI78Vdbph5acR9WzdcqcQYjeglcVZjjnUyWuxw90ypQ==";
+        /// <summary>签发工具生成的公钥（Base64），编译进软件；</summary>
+        public const string PublicKey = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEHyJJd+qfGS4mk0lUjJaaT3Cdj/YAxp6E0bBDrzhrAnM12LoQ0im/vHQmNxcbH380KiTXdOTF6a3qeOVtrrDVPA==";
 
         private readonly AppPaths _paths; private readonly IAppLogger _log;
         private License _lic;
@@ -102,5 +102,29 @@ namespace DM.Licensing
         }
 
         private void Set(LicenseState s, string m) { State = s; Message = m; Changed?.Invoke(this, EventArgs.Empty); }
+
+        public void Require()
+        { if (State != LicenseState.Valid) throw new LicenseException("软件授权不可用（" + Describe() + "）。请在“帮助 → 授权信息”中导入有效授权。"); }
+
+        public void RequireFeature(string f)
+        { Require(); if (!Has(f)) throw new LicenseException("当前授权不包含功能：" + f + "。"); }
+
+        private string Describe()
+        {
+            switch (State)
+            {
+                case LicenseState.Missing: return "未导入授权";
+                case LicenseState.Expired: return "已于 " + (ExpireDate?.ToString("yyyy-MM-dd") ?? "") + " 到期";
+                case LicenseState.WrongMachine: return "授权与本机不匹配";
+                case LicenseState.ClockTampered: return "系统时间异常";
+                default: return "授权无效";
+            }
+        }
+
+
     }
+
+    public sealed class LicenseException : System.InvalidOperationException
+    { public LicenseException(string m) : base(m) { } }
+
 }

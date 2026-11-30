@@ -6,6 +6,7 @@ using DM.Core.Logging;
 using DM.Core.Projects;
 using DM.Engine.Hosting;
 using DM.Identity.Module;
+using DM.Licensing;
 using DM.Log;
 using DM.Parameters.Module;
 using DM.Scripting.Commands;
@@ -101,10 +102,12 @@ namespace DM.Shell
             c.AddModule<LogModule>();               // 靠前，启动日志不会丢
             c.AddModule<AuditModule>();
             c.AddModule<IdentityModule>();
+            c.AddModule<LicensingModule>();
             c.AddModule<ScriptingModule>();
             c.AddModule<ScriptingUiModule>();
             c.AddModule<WorkbenchModule>();
             c.AddModule<ParametersModule>();
+        
             ConfigureCustomerModules(c);
         }
 

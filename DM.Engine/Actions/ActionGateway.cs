@@ -17,11 +17,14 @@ namespace DM.Engine.Actions
         private readonly ICurrentUser _user;
         private readonly IAuditService _audit;
         private readonly ILicenseService _license;
+     
         public ActionGateway(ISafetyState safety, ICurrentUser user, IAuditService audit, ILicenseService  license)
         { _safety = safety; _user = user; _audit = audit; _license = license; }
 
         public Task RunAutoAsync(string action, string target, Func<Task> body)
         {
+            _license.Require();
+
             var lic = _license;                      // 构造函数注入 ILicenseService（可为空：未装模块则不限制）
             if (lic != null && !lic.IsRunAllowed)
                 throw new InvalidOperationException("软件授权不可用：" + lic.Message);
@@ -31,6 +34,9 @@ namespace DM.Engine.Actions
 
         public async Task RunManualAsync(string action, string target, AccessRole required, Func<Task> body, string detail = null)
         {
+            _license.Require();
+
+
             if (_user.Role < required)
             {
                 _audit.Record(AuditCategory.Operation, action, target, result: AuditResult.Denied, detail: "权限不足，需要 " + required);

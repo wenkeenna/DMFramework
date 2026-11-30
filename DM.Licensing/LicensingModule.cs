@@ -15,7 +15,10 @@ namespace DM.Licensing
         {
             r.RegisterSingleton<LicenseService>();
             r.RegisterSingleton<ILicenseService>(c => c.Resolve<LicenseService>());
-           // r.RegisterDialog<LicenseDialog, LicenseDialogViewModel>("LicenseDialog");
+            // r.RegisterDialog<LicenseDialog, LicenseDialogViewModel>("LicenseDialog");
+            r.RegisterDialog<LicenseDialogView, LicenseDialogViewModel>("LicenseDialog");
+         
+         
         }
         protected override void Attach(ModuleScope s)
         {

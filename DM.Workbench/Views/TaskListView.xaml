@@ -176,17 +176,29 @@
                     Margin="4,0,0,0"
                     Padding="10,2"
                     Command="{Binding NewProjectCommand}"
-                    Content="新建" />
+                    Content="新建"
+                    FontFamily="{StaticResource Iconfont}"
+                    FontSize="12"
+                    Style="{DynamicResource LabViewButton}"
+                    Tag="&#xe63c;" />
                 <Button
                     Margin="4,0,0,0"
                     Padding="10,2"
                     Command="{Binding OpenProjectCommand}"
-                    Content="打开" />
+                    Content="打开"
+                    FontFamily="{StaticResource Iconfont}"
+                    FontSize="12"
+                    Style="{DynamicResource LabViewButton}"
+                    Tag="&#xe64d;" Cursor="Hand" />
                 <Button
                     Margin="4,0,0,0"
-                    Padding="10,2"
+                    Padding="5,2"
                     Command="{Binding SaveProjectCommand}"
-                    Content="保存 (Ctrl+S)" />
+                    Content="保存 (Ctrl+S)"
+                    FontFamily="{StaticResource Iconfont}"
+                    FontSize="10"
+                    Style="{DynamicResource LabViewButton}"
+                    Tag="&#xe611;" />
             </StackPanel>
         </DockPanel>
 

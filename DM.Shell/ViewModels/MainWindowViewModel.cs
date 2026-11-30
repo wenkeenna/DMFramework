@@ -3,6 +3,7 @@ using DM.Core.Audit;
 using DM.Core.Devices;
 using DM.Core.Events;
 using DM.Core.Identity;
+using DM.Core.Licensing;
 using DM.Core.Projects;
 using DM.Core.TaskList;
 using DM.UI;
@@ -18,6 +19,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
+using System.Windows.Media;
 
 namespace DM.Shell.ViewModels
 {
@@ -44,6 +46,7 @@ namespace DM.Shell.ViewModels
         private readonly IContainerProvider _container;
         private readonly IEventAggregator _events;
         private readonly IAuditService _audit;
+        private readonly ILicenseService _license;
         private readonly List<DelegateCommand> _cmds = new List<DelegateCommand>();
         private bool _emergency;
         private string _emergencyText = "";
@@ -52,28 +55,53 @@ namespace DM.Shell.ViewModels
                                    ITaskRunner runner, IDialogService dialogs, LoginFlow login, IContainerProvider container,
                                    IEventAggregator events, IAuditService audit, IDeviceHub hub, ISafetyState safety)
         {
-            _options = options; _identity = identity; _user = user; _life = life; _runner = runner; _dialogs = dialogs;
-            _login = login; _container = container; _events = events; _audit = audit;
+            _options = options; 
+            _identity = identity; 
+            _user = user; 
+            _life = life; 
+            _runner = runner; 
+            _dialogs = dialogs;
+            _login = login; 
+            _container = container; 
+            _events = events; 
+            _audit = audit;
 
             SwitchUserCommand = Cmd(OnSwitchUser, () => !_runner.IsRunning);
+
             ChangePasswordCommand = Cmd(() => _dialogs.ShowDialog("ChangePasswordDialog"), () => _user.IsAuthenticated);
+
             AccountManagementCommand = Cmd(() => _dialogs.ShowDialog("AccountManagementDialog"), () => _user.Role == AccessRole.Administrator);
+
             AuditViewCommand = Cmd(() => _dialogs.ShowDialog("AuditViewDialog"), () => _user.Role >= AccessRole.Engineer);
+
             EmergencyStopCommand = Cmd(OnEmergencyStop, () => !_emergency);
+
             ResetEmergencyCommand = Cmd(OnResetEmergency, () => _emergency);
+
             ExitCommand = new DelegateCommand(() => { if (Application.Current.MainWindow != null) Application.Current.MainWindow.Close(); });
 
             ParameterEditCommand = Cmd(() => _dialogs.ShowDialog("ParameterEditorDialog"),() => _life.Current != null && !_runner.IsRunning);
 
+            ShowLicenseCommand = new DelegateCommand(ShowLicense);
 
             _identity.SessionChanged += (s, e) => UiThread.Invoke(Refresh);
+
             _runner.RunningChanged += (s, e) => UiThread.Invoke(Refresh);
+
             hub.StateChanged += (s, e) => UiThread.Invoke(() => OnDeviceState(e));
+
             events.GetEvent<ProjectOpenedEvent>().Subscribe(c => Refresh(), ThreadOption.UIThread, true);
+
             events.GetEvent<ProjectClosedEvent>().Subscribe(c => Refresh(), ThreadOption.UIThread, true);
+
             events.GetEvent<EmergencyStopEvent>().Subscribe(OnEmergencyEvent, ThreadOption.UIThread, true);
 
             if (safety.IsEmergencyStopped) { _emergency = true; _emergencyText = safety.Reason ?? ""; }
+
+            _license = TryResolveLicense();
+            if (_license != null)
+                _license.Changed += (s, e) => UiThread.Invoke(RefreshLicense);
+
         }
 
         public ObservableCollection<DeviceStatusRow> Devices { get; } = new ObservableCollection<DeviceStatusRow>();
@@ -97,6 +125,7 @@ namespace DM.Shell.ViewModels
         public DelegateCommand EmergencyStopCommand { get; }
         public DelegateCommand ResetEmergencyCommand { get; }
         public DelegateCommand ExitCommand { get; }
+        public DelegateCommand ShowLicenseCommand { get; }
         // 属性
         public DelegateCommand ParameterEditCommand { get; }
         // ───── 用户 ─────
@@ -152,10 +181,20 @@ namespace DM.Shell.ViewModels
             row.State = e.State; row.Error = e.Error;
             if (!show) Devices.Remove(row);
         }
-
+        private void ShowLicense()
+        {
+            _dialogs.ShowDialog("LicenseDialog", null, result =>
+            {
+                // 对话框关闭后，刷新授权相关属性
+                //RaisePropertyChanged(nameof(IsLicenseValid));
+                //RaisePropertyChanged(nameof(LicenseStatusText));
+                RefreshLicense();       // 导入后立刻刷新状态栏
+            });
+        }
         private void Refresh()
         {
             foreach (string n in new[] { nameof(WindowTitle), nameof(ProjectText), nameof(IdentityText) }) RaisePropertyChanged(n);
+            RefreshLicense();
             RaiseAll();
         }
 
@@ -164,5 +203,82 @@ namespace DM.Shell.ViewModels
 
         private static string RoleName(AccessRole r)
         { return r == AccessRole.Administrator ? "管理员" : r == AccessRole.Engineer ? "工程师" : "操作员"; }
+
+
+        // ───── 授权状态（状态栏）─────
+
+        /// <summary>用容器懒解析：客户项目不装 LicensingModule 时，这里返回 null，界面上就不显示。</summary>
+        private ILicenseService TryResolveLicense()
+        {
+            try { return _container.Resolve<ILicenseService>(); }
+            catch (Exception) { return null; }
+        }
+
+        public bool HasLicense { get { return _license != null; } }
+
+        public string LicenseText
+        {
+            get
+            {
+                if (_license == null) return "";
+                switch (_license.State)
+                {
+                    case LicenseState.Valid:
+                        if (_license.DaysLeft <= 0) return "授权有效（今天到期）";
+                        if (_license.DaysLeft <= 14) return "授权有效（剩余 " + _license.DaysLeft + " 天）";
+                        return "授权有效";
+                    case LicenseState.Missing: return "未导入授权";
+                    case LicenseState.Expired: return "授权已过期";
+                    case LicenseState.WrongMachine: return "授权与本机不匹配";
+                    case LicenseState.ClockTampered: return "系统时间异常";
+                    default: return "授权无效";
+                }
+            }
+        }
+
+        public string LicenseTooltip
+        {
+            get
+            {
+                if (_license == null) return "";
+                var sb = new StringBuilder();
+                sb.AppendLine("客户：" + (string.IsNullOrWhiteSpace(_license.Customer) ? "—" : _license.Customer));
+                sb.AppendLine("到期：" + (_license.ExpireDate.HasValue ? _license.ExpireDate.Value.ToString("yyyy-MM-dd") : "—"));
+                sb.AppendLine("机器码：" + _license.MachineCode);
+                if (!string.IsNullOrWhiteSpace(_license.Message)) sb.Append(_license.Message);
+                return sb.ToString().Trim();
+            }
+        }
+
+        private static readonly Brush LicenseOk = new SolidColorBrush(Color.FromRgb(0x29, 0xA3, 0x5A));
+        private static readonly Brush LicenseWarn = new SolidColorBrush(Color.FromRgb(0xE0, 0xA0, 0x30));
+        private static readonly Brush LicenseErr = new SolidColorBrush(Color.FromRgb(0xB9, 0x4A, 0x48));
+
+        public Brush LicenseBrush
+        {
+            get
+            {
+                if (_license == null) return Brushes.Transparent;
+                switch (_license.State)
+                {
+                    case LicenseState.Valid:
+                        return _license.DaysLeft <= 14 ? LicenseWarn : LicenseOk;   // 快到期变黄
+                    case LicenseState.Expired:
+                        return LicenseWarn;
+                    default:
+                        return LicenseErr;
+                }
+            }
+        }
+
+        private void RefreshLicense()
+        {
+            RaisePropertyChanged(nameof(HasLicense));
+            RaisePropertyChanged(nameof(LicenseText));
+            RaisePropertyChanged(nameof(LicenseTooltip));
+            RaisePropertyChanged(nameof(LicenseBrush));
+        }
+
+
     }
 }

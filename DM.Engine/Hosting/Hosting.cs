@@ -2,6 +2,7 @@
 using DM.Core.Common;
 using DM.Core.Data;
 using DM.Core.Devices;
+using DM.Core.Licensing;
 using DM.Core.Projects;
 using DM.Core.TaskList;
 using DM.Engine.Actions;
@@ -179,6 +180,9 @@ namespace DM.Engine.Hosting
 
             r.RegisterSingleton<ITaskTypeRegistry, TaskTypeRegistry>();
             r.RegisterSingleton<ITaskRunner, TaskRunner>();
+
+         
+
         }
 
         protected override void Attach(ModuleScope s)

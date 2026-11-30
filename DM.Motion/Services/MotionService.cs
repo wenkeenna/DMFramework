@@ -1,6 +1,7 @@
 ﻿using DM.Core.Common;
 using DM.Core.Devices;
 using DM.Core.Events;
+using DM.Core.Licensing;
 using DM.Core.Logging;
 using DM.Motion.Models;
 using Prism.Events;
@@ -29,19 +30,24 @@ namespace DM.Motion.Services
         private readonly IMotionDriverCatalog _catalog;
         private readonly IDeviceHub _hub;
         private readonly IAppLogger _log;
+        private readonly ILicenseService _lic;
         private readonly Dictionary<string, AxisConfig> _axes = new Dictionary<string, AxisConfig>(StringComparer.OrdinalIgnoreCase);
         private readonly Dictionary<string, IoConfig> _in = new Dictionary<string, IoConfig>(StringComparer.OrdinalIgnoreCase);
         private readonly Dictionary<string, IoConfig> _out = new Dictionary<string, IoConfig>(StringComparer.OrdinalIgnoreCase);
         private readonly HashSet<string> _busy = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         private volatile IMotionDriver _driver;
 
-        public MotionService(IMachineConfig machine, IMotionProfile profile, IMotionDriverCatalog catalog, IDeviceHub hub, IEventAggregator events, IAppLogger log)
+        public MotionService(IMachineConfig machine, IMotionProfile profile, IMotionDriverCatalog catalog, IDeviceHub hub, IEventAggregator events, IAppLogger log, ILicenseService lic)
         {
             _cfg = machine.Get<MotionConfig>("Motion");
             _cfg = profile != null ? profile.Build() : machine.Get<MotionConfig>("Motion");
          
 
-            _catalog = catalog; _hub = hub; _log = log;
+            _catalog = catalog; 
+            _hub = hub; 
+            _log = log;
+            _lic = lic;
+
             foreach (AxisConfig a in _cfg.Axes) if (!string.IsNullOrWhiteSpace(a.Name)) _axes[a.Name] = a;
             foreach (IoConfig i in _cfg.Inputs) if (!string.IsNullOrWhiteSpace(i.Name)) _in[i.Name] = i;
             foreach (IoConfig o in _cfg.Outputs) if (!string.IsNullOrWhiteSpace(o.Name)) _out[o.Name] = o;
@@ -250,6 +256,8 @@ namespace DM.Motion.Services
         /// </summary>
         public void JogStart(string axis, bool positive, double velocity)
         {
+            _lic.Require();
+
             AxisConfig a = Axis(axis);
             IMotionDriver d = Ready();
             var ex = d as IMotionDriverExtras;

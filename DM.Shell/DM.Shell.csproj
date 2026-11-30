@@ -193,6 +193,10 @@
       <Project>{40E81073-BF91-4417-8E7B-3C2506D3ED60}</Project>
       <Name>DM.Identity</Name>
     </ProjectReference>
+    <ProjectReference Include="..\DM.Licensing\DM.Licensing.csproj">
+      <Project>{0ff7e481-8ae8-4f5e-a196-0792fb14d3ec}</Project>
+      <Name>DM.Licensing</Name>
+    </ProjectReference>
     <ProjectReference Include="..\DM.Log\DM.Log.csproj">
       <Project>{DD9F6908-861D-4F84-9321-F2D71CB31C9E}</Project>
       <Name>DM.Log</Name>

@@ -25,6 +25,8 @@ namespace DM.Motion.Module
         {
             r.RegisterSingleton<IMotionDriverCatalog, MotionDriverCatalog>();
             r.RegisterSingleton<MotionService>();
+
+
             r.RegisterSingleton<IMotionService>(c => c.Resolve<MotionService>());       // 与设备中心拿到同一实例
             r.RegisterSingleton<ManualMotionService>();
 

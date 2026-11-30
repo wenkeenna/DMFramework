@@ -1,5 +1,6 @@
 ﻿using DM.Core.Actions;
 using DM.Core.Data;
+using DM.Core.Licensing;
 using DM.Engine.Common;
 using DM.Motion.Services;
 using System;
@@ -114,14 +115,16 @@ namespace DM.Motion.Sequence
         private readonly IMotionService _motion;
         private readonly IActionGateway _gate;
         private readonly IDataContainer _data;
+        private readonly ILicenseService _lic;
         private int _running;
 
-        public SequenceService(ISequenceProfile profile, IMotionService motion, IActionGateway gate, IDataContainer data)
+        public SequenceService(ISequenceProfile profile, IMotionService motion, IActionGateway gate, IDataContainer data, ILicenseService lic)
         {
             _motion = motion; 
             _gate = gate; 
             _data = data;
             _defs = profile.Build().ToDictionary(d => d.Name, StringComparer.OrdinalIgnoreCase);
+            _lic = lic;
         }
 
         public IReadOnlyList<string> Names => _defs.Keys.ToList();
@@ -172,6 +175,8 @@ namespace DM.Motion.Sequence
 
         public async Task RunAsync(string name, CancellationToken ct)
         {
+            _lic.Require();
+
             var errs = Validate(name);
             if (errs.Count > 0) throw new InvalidOperationException("流程“" + name + "”配置有误：\n" + string.Join("\n", errs));
             if (Interlocked.Exchange(ref _running, 1) != 0) throw new InvalidOperationException("已有流程在运行。");

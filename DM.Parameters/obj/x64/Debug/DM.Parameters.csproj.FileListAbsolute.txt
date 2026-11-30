@@ -59,10 +59,12 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\bin\x64\Debug\Newtonsoft.Json.xml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\DM.Parameters.csproj.AssemblyReference.cache
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\Views\ParameterEditorDialog.g.cs
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\Views\ParameterPickerDialog.g.cs
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\GeneratedInternalTypeHelper.g.cs
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\DM.Parameters_MarkupCompile.cache
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\DM.Parameters_MarkupCompile.lref
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\Views\ParameterEditorDialog.baml
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\Views\ParameterPickerDialog.baml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\DM.Parameters.g.resources
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\DM.Parameters.Properties.Resources.resources
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\DM.Parameters.csproj.GenerateResource.cache
@@ -70,5 +72,3 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\DM.Param.81444A5E.Up2Date
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\DM.Parameters.dll
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\DM.Parameters.pdb
-C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\Views\ParameterPickerDialog.g.cs
-C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Parameters\obj\x64\Debug\Views\ParameterPickerDialog.baml

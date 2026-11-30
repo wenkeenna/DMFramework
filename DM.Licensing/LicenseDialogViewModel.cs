@@ -22,7 +22,7 @@ namespace DM.Licensing
                 if (d.ShowDialog() != true) return;
                 Message = _l.Import(d.FileName) ?? "导入成功。"; RaisePropertyChanged(string.Empty);
             });
-            CopyCommand = new DelegateCommand(() => System.Windows.Clipboard.SetText(_l.MachineCode));
+      
             CloseCommand = new DelegateCommand(() => RequestClose?.Invoke(new DialogResult(ButtonResult.OK)));
         }
         public string Title => "软件授权";
@@ -34,7 +34,7 @@ namespace DM.Licensing
         public string Message { get { return _msg; } set { SetProperty(ref _msg, value); } }
         public string Detail => _l.Message;
         public DelegateCommand ImportCommand { get; }
-        public DelegateCommand CopyCommand { get; }
+   
         public DelegateCommand CloseCommand { get; }
         public event Action<IDialogResult> RequestClose;
         public bool CanCloseDialog() { return true; }

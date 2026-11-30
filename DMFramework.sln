@@ -35,7 +35,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DM.Parameters", "DM.Paramet
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DM.Licensing", "DM.Licensing\DM.Licensing.csproj", "{0FF7E481-8AE8-4F5E-A196-0792FB14D3EC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DM.LicenseIssuer", "DM.LicenseIssuer\DM.LicenseIssuer.csproj", "{0ED04176-D281-46C9-BA1B-5C8BF29DDE20}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DM.LicenseIssuer", "DM.LicenseIssuer\DM.LicenseIssuer.csproj", "{3AD573B9-B0CB-4EAB-8221-6EEB161AB9F1}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -173,14 +173,14 @@ Global
 		{0FF7E481-8AE8-4F5E-A196-0792FB14D3EC}.Release|Any CPU.Build.0 = Release|Any CPU
 		{0FF7E481-8AE8-4F5E-A196-0792FB14D3EC}.Release|x64.ActiveCfg = Release|Any CPU
 		{0FF7E481-8AE8-4F5E-A196-0792FB14D3EC}.Release|x64.Build.0 = Release|Any CPU
-		{0ED04176-D281-46C9-BA1B-5C8BF29DDE20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{0ED04176-D281-46C9-BA1B-5C8BF29DDE20}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{0ED04176-D281-46C9-BA1B-5C8BF29DDE20}.Debug|x64.ActiveCfg = Debug|Any CPU
-		{0ED04176-D281-46C9-BA1B-5C8BF29DDE20}.Debug|x64.Build.0 = Debug|Any CPU
-		{0ED04176-D281-46C9-BA1B-5C8BF29DDE20}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{0ED04176-D281-46C9-BA1B-5C8BF29DDE20}.Release|Any CPU.Build.0 = Release|Any CPU
-		{0ED04176-D281-46C9-BA1B-5C8BF29DDE20}.Release|x64.ActiveCfg = Release|Any CPU
-		{0ED04176-D281-46C9-BA1B-5C8BF29DDE20}.Release|x64.Build.0 = Release|Any CPU
+		{3AD573B9-B0CB-4EAB-8221-6EEB161AB9F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AD573B9-B0CB-4EAB-8221-6EEB161AB9F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AD573B9-B0CB-4EAB-8221-6EEB161AB9F1}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{3AD573B9-B0CB-4EAB-8221-6EEB161AB9F1}.Debug|x64.Build.0 = Debug|Any CPU
+		{3AD573B9-B0CB-4EAB-8221-6EEB161AB9F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AD573B9-B0CB-4EAB-8221-6EEB161AB9F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AD573B9-B0CB-4EAB-8221-6EEB161AB9F1}.Release|x64.ActiveCfg = Release|Any CPU
+		{3AD573B9-B0CB-4EAB-8221-6EEB161AB9F1}.Release|x64.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

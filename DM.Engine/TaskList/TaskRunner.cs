@@ -1,5 +1,6 @@
 ﻿using DM.Core.Audit;
 using DM.Core.Events;
+using DM.Core.Licensing;
 using DM.Core.Logging;
 using DM.Core.TaskList;
 using Prism.Events;
@@ -30,14 +31,15 @@ namespace DM.Engine.TaskList
         private readonly IEventAggregator _events;
         private readonly IAuditService _audit;
         private readonly IAppLogger _log;
+        private readonly ILicenseService _lic;
         private int _running;
         private CancellationTokenSource _cts;
         private readonly object _gate = new object();
 
         public TaskRunner(ITaskTypeRegistry types, IContainerProvider container, IEventAggregator events,
-                          IAuditService audit, IAppLogger log)
+                          IAuditService audit, IAppLogger log, ILicenseService lic)
         {
-            _types = types; _container = container; _events = events; _audit = audit; _log = log;
+            _types = types; _container = container; _events = events; _audit = audit; _log = log; _lic = lic;
             events.GetEvent<EmergencyStopEvent>().Subscribe(
                 m => { if (m != null && m.IsActive) Stop("急停：" + m.Reason); }, ThreadOption.PublisherThread);
         }
@@ -49,6 +51,8 @@ namespace DM.Engine.TaskList
 
         public async Task<RunReport> RunAsync(IReadOnlyList<TaskItem> tasks, bool loop)
         {
+            _lic.Require();
+
             if (Interlocked.CompareExchange(ref _running, 1, 0) != 0) throw new InvalidOperationException("已有任务在运行。");
 
             var cts = new CancellationTokenSource();

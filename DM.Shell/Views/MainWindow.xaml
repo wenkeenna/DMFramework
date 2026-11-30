@@ -65,6 +65,7 @@
             <Menu VerticalAlignment="Center" Cursor="">
                 <MenuItem Header="文件(_F)">
                     <MenuItem Command="{Binding ExitCommand}" Header="退出(_X)" />
+                   
                 </MenuItem>
                 <MenuItem Header="编辑(_E)">
                     <MenuItem Command="{Binding ParameterEditCommand}" Header="项目参数(_P)…" />
@@ -73,6 +74,8 @@
                     <MenuItem Command="{Binding SwitchUserCommand}" Header="切换用户(_S)" />
                     <MenuItem Command="{Binding ChangePasswordCommand}" Header="修改密码(_P)" />
                     <MenuItem Command="{Binding AccountManagementCommand}" Header="账号管理(_A)" />
+                    <Separator />
+                    <MenuItem Command="{Binding ShowLicenseCommand}" Header="软件授权(_L)…" />
                 </MenuItem>
 
                 <MenuItem x:Name="ViewMenu" Header="查看(_V)">
@@ -158,7 +161,7 @@
 
 
 
-        <StatusBar Grid.Row="4">
+        <!--<StatusBar Grid.Row="4">
             <StatusBarItem DockPanel.Dock="Right">
                 <TextBlock Text="{Binding ProjectText}" />
             </StatusBarItem>
@@ -205,6 +208,82 @@
                     </ItemsControl.ItemTemplate>
                 </ItemsControl>
             </StatusBarItem>
+        </StatusBar>-->
+
+        <StatusBar Grid.Row="4">
+            <!--  右一：项目（先 Dock=Right 的排在最右）  -->
+            <StatusBarItem DockPanel.Dock="Right">
+                <TextBlock Text="{Binding ProjectText}" Cursor="" />
+            </StatusBarItem>
+
+            <!--  右二：授权状态，点击打开授权对话框  -->
+            <StatusBarItem DockPanel.Dock="Right" Cursor="">
+                <Button
+                    Padding="4,0"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    Command="{Binding ShowLicenseCommand}"
+                    Cursor="Hand"
+                    ToolTip="{Binding LicenseTooltip}">
+                    <StackPanel Orientation="Horizontal">
+                        <Ellipse
+                            Width="10"
+                            Height="10"
+                            Margin="0,0,6,0"
+                            Fill="{Binding LicenseBrush}" />
+                        <TextBlock Text="{Binding LicenseText}" />
+                    </StackPanel>
+                </Button>
+            </StatusBarItem>
+
+            <!--  左侧：设备状态（保持最后，作为填充项）  -->
+            <StatusBarItem>
+                <ItemsControl ItemsSource="{Binding Devices}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel Orientation="Horizontal" />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel
+                                Margin="0,0,14,0"
+                                Orientation="Horizontal"
+                                ToolTip="{Binding Error}">
+                                <Ellipse
+                                    Width="10"
+                                    Height="10"
+                                    Margin="0,0,4,0">
+                                    <Ellipse.Style>
+                                        <Style TargetType="Ellipse">
+                                            <Setter Property="Fill" Value="#C8CCD1" />
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding State}" Value="Connected">
+                                                    <Setter Property="Fill" Value="#29A35A" />
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding State}" Value="Connecting">
+                                                    <Setter Property="Fill" Value="#E0A030" />
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding State}" Value="Disconnecting">
+                                                    <Setter Property="Fill" Value="#E0A030" />
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding State}" Value="Faulted">
+                                                    <Setter Property="Fill" Value="#B94A48" />
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </Ellipse.Style>
+                                </Ellipse>
+                                <TextBlock Text="{Binding Name}" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StatusBarItem>
         </StatusBar>
+
+
+
+
     </Grid>
 </Window>
