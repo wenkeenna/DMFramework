@@ -1,6 +1,8 @@
-﻿using Customer.X.Pack.Motion;
+﻿using Customer.X.Pack.Instruments;
+using Customer.X.Pack.Motion;
 using DM.Core.Common;
 using DM.Core.Shell;
+using DM.Motion.Leadshine;
 using DM.Motion.Models;
 using DM.Motion.Module;
 using DM.Motion.Sequence;
@@ -28,7 +30,7 @@ namespace Customer.X.Pack
         protected override void ConfigureCustomerModules(IModuleCatalog catalog)
         {
             catalog.AddModule<MotionModule>();
-            // c.AddModule<LeadshineMotionModule>();     // 雷赛驱动，待实现
+            catalog.AddModule<LeadshineMotionModule>();     // 雷赛驱动，待实现
             catalog.AddModule<ProcessModule>();
             catalog.AddModule<CustomerXPackModule>();
         }
@@ -56,6 +58,8 @@ namespace Customer.X.Pack
             r.RegisterSingleton<IDockLayoutProfile, XDockLayout>();
 
             r.RegisterSingleton<ISequenceProfile, XSequenceProfile>();
+
+            r.RegisterSingleton<XInstruments>();
         }
 
      

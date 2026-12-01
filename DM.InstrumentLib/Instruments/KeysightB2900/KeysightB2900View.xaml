@@ -1,0 +1,53 @@
+﻿<UserControl x:Class="DM.InstrumentLib.Instruments.KeysightB2900.KeysightB2900View"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:DM.InstrumentLib.Instruments.KeysightB2900"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <StackPanel Margin="12">
+        <GroupBox Header="Keysight B2900 连接配置" Padding="8" Margin="0,0,0,8">
+            <StackPanel>
+                <DockPanel Margin="0,0,0,6">
+                    <TextBlock Text="串口地址:" VerticalAlignment="Center" Width="75"/>
+                    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                        <Button Content="打开" Command="{Binding ConnectCommand}" Width="60" Margin="6,0,4,0"/>
+                        <Button Content="关闭" Command="{Binding DisconnectCommand}" Width="60"/>
+                    </StackPanel>
+                    <TextBox Text="{Binding ResourceAddress}" Height="24" VerticalContentAlignment="Center"/>
+                </DockPanel>
+                <DockPanel>
+                    <CheckBox Content="启用联动" IsChecked="{Binding Smu.EnableInterlock}" DockPanel.Dock="Right"/>
+                    <TextBlock Text="{Binding Smu.DeviceIdn}" Foreground="#555555" FontSize="12"/>
+                </DockPanel>
+            </StackPanel>
+        </GroupBox>
+
+        <GroupBox Header="源表参数设置" Padding="8" Margin="0,0,0,8">
+            <WrapPanel>
+                <TextBlock Text="模式:" VerticalAlignment="Center" Margin="0,0,4,0"/>
+                <ComboBox ItemsSource="{Binding AvailableModes}" SelectedItem="{Binding SelectedMode}" Width="90" Height="24" Margin="0,0,12,0"/>
+                <TextBlock Text="设定值:" VerticalAlignment="Center" Margin="0,0,4,0"/>
+                <TextBox Text="{Binding TargetValue}" Width="80" Height="24" VerticalContentAlignment="Center" Margin="0,0,12,0"/>
+                <TextBlock Text="限制值:" VerticalAlignment="Center" Margin="0,0,4,0"/>
+                <TextBox Text="{Binding ComplianceLimit}" Width="80" Height="24" VerticalContentAlignment="Center" Margin="0,0,12,0"/>
+                <Button Content="设置并输出" Command="{Binding ApplyAndOutputCommand}" Padding="10,3" Margin="0,0,6,0"/>
+                <Button Content="关闭输出" Command="{Binding OutputOffCommand}" Padding="10,3"/>
+            </WrapPanel>
+        </GroupBox>
+
+        <GroupBox Header="实时回读" Padding="8" Margin="0,0,0,8">
+            <DockPanel>
+                <Button DockPanel.Dock="Right" Content="启停循环采集" Command="{Binding TogglePollingCommand}" Padding="12,4"/>
+                <UniformGrid Columns="3">
+                    <TextBlock Text="{Binding Smu.IsOutputOn, StringFormat='输出状态: {0}'}" VerticalAlignment="Center" FontWeight="Bold"/>
+                    <TextBlock Text="{Binding Smu.CurrentVoltage, StringFormat='电压: {0:F6} V'}" FontSize="16" FontWeight="Bold" Foreground="#333333"/>
+                    <TextBlock Text="{Binding Smu.CurrentAmperage, StringFormat='电流: {0:F6} A'}" FontSize="16" FontWeight="Bold" Foreground="#333333"/>
+                </UniformGrid>
+            </DockPanel>
+        </GroupBox>
+
+        <TextBlock Text="{Binding StatusMessage}" Background="#E2E2E2" Padding="6,4" FontSize="12"/>
+    </StackPanel>
+</UserControl>

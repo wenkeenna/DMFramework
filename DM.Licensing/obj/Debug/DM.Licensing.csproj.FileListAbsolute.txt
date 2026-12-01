@@ -1,4 +1,3 @@
-C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Licensing\obj\Debug\DM.Licensing.csproj.AssemblyReference.cache
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Licensing\bin\Debug\DM.Licensing.dll
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Licensing\bin\Debug\DM.Licensing.pdb
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Licensing\bin\Debug\BouncyCastle.Cryptography.dll
@@ -26,6 +25,7 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Licensing\
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Licensing\bin\Debug\Prism.Wpf.pdb
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Licensing\bin\Debug\Prism.Wpf.xml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Licensing\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Licensing\obj\Debug\DM.Licensing.csproj.AssemblyReference.cache
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Licensing\obj\Debug\LicenseDialogView.g.cs
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Licensing\obj\Debug\DM.Licensing_MarkupCompile.cache
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Licensing\obj\Debug\DM.Licensing_MarkupCompile.lref

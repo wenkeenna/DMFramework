@@ -50,7 +50,9 @@ namespace DM.Engine.Hosting
         private readonly object _g = new object();
 
         public void Add(string module, Action attach)
-        { lock (_g) _items.Add(new KeyValuePair<string, Action>(module, attach)); }
+        { 
+            lock (_g) _items.Add(new KeyValuePair<string, Action>(module, attach)); 
+        }
 
         /// <summary>按模块加载顺序执行；某个模块失败不影响其他，返回所有失败项。</summary>
         public List<KeyValuePair<string, Exception>> RunAll()
