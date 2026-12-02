@@ -30,3 +30,5 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Instrument
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\obj\Debug\DM.InstrumentLib.pdb
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\bin\Debug\DM.Core.dll
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\bin\Debug\DM.Core.pdb
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\obj\Debug\Instruments\PressureSensor\PressureStatusView.g.cs
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\obj\Debug\Instruments\PressureSensor\PressureStatusView.baml

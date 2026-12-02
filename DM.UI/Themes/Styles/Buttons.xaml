@@ -1,4 +1,7 @@
-﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+﻿<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:convert="clr-namespace:DM.UI.Converters">
     <Style x:Key="LabViewButton" TargetType="{x:Type Button}">
         <Setter Property="FontSize" Value="15" />
         <Setter Property="FontWeight" Value="Bold" />
@@ -75,9 +78,6 @@
                         <DataTrigger Binding="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}" Value="">
                             <Setter TargetName="tagText" Property="Visibility" Value="Collapsed" />
                         </DataTrigger>
-                        <DataTrigger Binding="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}" Value="">
-                            <Setter TargetName="tagText" Property="Visibility" Value="Collapsed" />
-                        </DataTrigger>
 
 
                         <!--  悬浮：变浅  -->
@@ -114,6 +114,99 @@
             </Setter.Value>
         </Setter>
     </Style>
+
+    <convert:DoubleConverter x:Key="DoubleConverter" />
+    <Style x:Key="Button_Icon" TargetType="{x:Type Button}">
+        <Setter Property="FontSize" Value="15" />
+        <Setter Property="FontWeight" Value="Bold" />
+        <Setter Property="Foreground" Value="White" />
+        <Setter Property="Background" Value="#5D646E" />
+        <Setter Property="FontWeight" Value="Light" />
+        <Setter Property="Padding" Value="10,5" />
+        <Setter Property="Margin" Value="5" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="Height" Value="25" />
+        <Setter Property="Width" Value="80" />
+        <Setter Property="Effect">
+            <Setter.Value>
+
+                <DropShadowEffect
+                    BlurRadius="5"
+                    Opacity="0.4"
+                    ShadowDepth="2"
+                    Color="#444" />
+            </Setter.Value>
+        </Setter>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Grid>
+                        <!--  背景圆角  -->
+                        <Border
+                            x:Name="border"
+                            Background="{TemplateBinding Background}"
+                            BorderThickness="0"
+                            CornerRadius="3"
+                            SnapsToDevicePixels="True">
+
+
+                            <StackPanel
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"
+                                Orientation="Horizontal">
+                                <TextBlock
+                                    x:Name="tagText"
+                                    Margin="0,0,2,0"
+                                    FontSize="{Binding FontSize, RelativeSource={RelativeSource TemplatedParent}, Converter={StaticResource DoubleConverter}, ConverterParameter=2}"
+                                    Text="{TemplateBinding Tag}" />
+
+                                <TextBlock
+                                    VerticalAlignment="Center"
+                                    FontSize="{TemplateBinding FontSize}"
+                                    Text="{TemplateBinding Content}" />
+
+
+                            </StackPanel>
+
+
+                        </Border>
+
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <!--  Tag 为空时隐藏并折叠，不占空间  -->
+                        <DataTrigger Binding="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}" Value="">
+                            <Setter TargetName="tagText" Property="Visibility" Value="Collapsed" />
+                        </DataTrigger>
+
+
+                        <!--  悬浮：变浅  -->
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="border" Property="Background" Value="#6A737F" />
+                        </Trigger>
+                        <!--  按下：更深颜色 + 改变阴影方向  -->
+                        <Trigger Property="IsPressed" Value="True">
+                            <Setter TargetName="border" Property="Background" Value="#4E545C" />
+
+
+                            <Setter TargetName="border" Property="RenderTransform">
+                                <Setter.Value>
+                                    <ScaleTransform CenterX="0" CenterY="0" ScaleX="0.98" ScaleY="0.98" />
+                                </Setter.Value>
+                            </Setter>
+
+                        </Trigger>
+
+
+
+
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+
 
     <Style x:Key="LabViewButton_Top" TargetType="{x:Type Button}">
         <Setter Property="FontSize" Value="15" />

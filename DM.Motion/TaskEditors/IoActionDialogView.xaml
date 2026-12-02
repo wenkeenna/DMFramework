@@ -7,7 +7,7 @@
     xmlns:local="clr-namespace:DM.Motion.TaskEditors"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:prism="http://prismlibrary.com/"
-    d:DesignHeight="450"  
+    d:DesignHeight="650"
     d:DesignWidth="800"
     mc:Ignorable="d">
     <prism:Dialog.WindowStyle>
@@ -23,8 +23,8 @@
             <Setter Property="BorderThickness" Value="0" />
             <Setter Property="ShowInTaskbar" Value="False" />
             <Setter Property="SizeToContent" Value="Manual" />
-            <Setter Property="Height" Value="700" />
-            <Setter Property="Width" Value="1000" />
+            <Setter Property="Height" Value="650" />
+            <Setter Property="Width" Value="800" />
             <Setter Property="Background" Value="White" />
             <Setter Property="Topmost" Value="True" />
             <Setter Property="ShowInTaskbar" Value="False" />
@@ -34,33 +34,48 @@
         <Grid.RowDefinitions>
             <RowDefinition Height="*" />
             <RowDefinition Height="*" />
-            <RowDefinition Height="25" />
+            <RowDefinition Height="35" />
         </Grid.RowDefinitions>
 
         <ed:IoPhaseEditor
             Title="执行前输出动作"
-            IsEnabled="{Binding CanEdit}"
             AddCommand="{Binding AddBeforeCommand}"
             InputOptions="{Binding InputOptions}"
+            IsEnabled="{Binding CanEdit}"
             OutputOptions="{Binding OutputOptions}"
             RemoveCommand="{Binding RemoveBeforeCommand}"
             Selected="{Binding SelectedBefore, Mode=TwoWay}"
             Steps="{Binding Before}" />
 
         <ed:IoPhaseEditor
+            Title="执行后输出动作"
             Grid.Row="1"
             Margin="0,6,0,0"
-            Title="执行后输出动作"
-            IsEnabled="{Binding CanEdit}"
             AddCommand="{Binding AddAfterCommand}"
             InputOptions="{Binding InputOptions}"
+            IsEnabled="{Binding CanEdit}"
             OutputOptions="{Binding OutputOptions}"
             RemoveCommand="{Binding RemoveAfterCommand}"
             Selected="{Binding SelectedAfter, Mode=TwoWay}"
             Steps="{Binding After}" />
 
-        <DockPanel Grid.Row="2" Margin="0,8,0,0">
-            <!-- 保持不变 -->
+        <DockPanel
+            Grid.Row="2"
+            Margin="0"
+            LastChildFill="False">
+            <Button
+                Width="90"
+                Margin="0,0,8,0"
+                Command="{Binding ConfirmCommand}"
+                Content="确定"
+                DockPanel.Dock="Right"
+                Style="{DynamicResource LabViewButton}" />
+            <Button
+                Width="90"
+                Command="{Binding CancelCommand}"
+                Content="取消"
+                DockPanel.Dock="Right"
+                Style="{DynamicResource LabViewButton}" />
         </DockPanel>
     </Grid>
 </UserControl>

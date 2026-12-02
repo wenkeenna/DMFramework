@@ -19,74 +19,102 @@ namespace DM.Motion.TaskEditors
     /// <summary>运动类编辑器的公共基类：提供轴名、IO 名下拉列表（来自 machine.json）。</summary>
     public abstract class MotionEditorViewModel<TData> : TaskEditorViewModelBase<TData> where TData : BindableBase, new()
     {
-        protected MotionEditorViewModel(ITaskTypeRegistry types, string typeKey, IMotionService motion, IDialogService dialogService) : base(types, typeKey)
+        private readonly IMotionService _motion; 
+        private readonly IDialogService _dialogs; 
+        private readonly IParameterPicker _picker;
+        private string _status = "";
+        protected MotionEditorViewModel(ITaskTypeRegistry types, string typeKey, IMotionService motion, IDialogService dialogs, IParameterPicker picker) : base(types, typeKey)
         {
-            _dialogs = dialogService;
+            _motion = motion; _dialogs = dialogs; _picker = picker;
             AxisNames = motion.Axes.Select(a => a.Name).ToList();
             OutputNames = motion.Outputs.Select(o => o.Name).ToList();
             InputNames = motion.Inputs.Select(i => i.Name).ToList();
 
         }
 
-        private readonly IDialogService _dialogs;
+   
         public IReadOnlyList<string> AxisNames { get; }
         public IReadOnlyList<string> OutputNames { get; }
         public IReadOnlyList<string> InputNames { get; }
 
-        /// <summary>弹出“执行前/后 IO”对话框；确定后回写集合，ChangeTracker 会自动标脏。</summary>
-        protected void EditIo(string title, ObservableCollection<IoStep> before, ObservableCollection<IoStep> after)
+        public string Status { get { return _status; } protected set { SetProperty(ref _status, value); } }
+
+        /// <summary>弹出参数选择窗口（只列数值参数），取消返回 null。</summary>
+        protected string Pick(string current) { return _picker.Pick(current, true); }
+
+        /// <summary>读轴当前位置；失败（未连接等）把原因写到 Status。</summary>
+        protected bool TryReadPos(string axis, out double pos)
         {
-            IoEditor.Edit(_dialogs, title, before, after, OutputNames, InputNames, !IsEditable);
+            pos = 0; Status = "";
+            if (string.IsNullOrWhiteSpace(axis)) { Status = "请先选择轴。"; return false; }
+            try { pos = _motion.GetPosition(axis.Trim()); Status = "已获取 " + axis + " 当前位置：" + pos; return true; }
+            catch (System.Exception ex) { Status = "获取当前位置失败：" + ex.Message; return false; }
         }
 
-        /// <summary>列表里显示的摘要文本。</summary>
-        protected static string IoSummaryText(ObservableCollection<IoStep> before, ObservableCollection<IoStep> after)
-        {
-            return "前置 " + IoStepScript.CountEnabled(before) + " 条 / 后置 " + IoStepScript.CountEnabled(after) + " 条";
+        protected void EditIo(string title, ObservableCollection<IoStep> before, ObservableCollection<IoStep> after)
+        { 
+            IoEditor.Edit(_dialogs, title, before, after, OutputNames, InputNames, !IsEditable); 
         }
     }
+
 
     public sealed class SingleAxisEditorViewModel : MotionEditorViewModel<SingleAxisData>
     {
-        public SingleAxisEditorViewModel(ITaskTypeRegistry t, IMotionService m, IDialogService d)
-            : base(t, SingleAxisTaskType.TypeKey, m, d)
+        public SingleAxisEditorViewModel(ITaskTypeRegistry t, IMotionService m, IDialogService d, IParameterPicker p)
+            : base(t, SingleAxisTaskType.TypeKey, m, d, p)
         {
-            EditIoCommand = new DelegateCommand(() =>
+            PickBindCommand = new DelegateCommand(() => { string k = Pick(Data.BindKey); if (k != null) { Data.BindKey = k; Data.UseBinding = true; } },
+                                                  () => IsEditable).ObservesProperty(() => IsEditable);
+            ClearBindCommand = new DelegateCommand(() => { Data.BindKey = ""; Data.UseBinding = false; },
+                                                   () => IsEditable).ObservesProperty(() => IsEditable);
+            GetPosCommand = new DelegateCommand(() =>
             {
-                EditIo("单轴运动 — 执行前/后 IO", Data.Before, Data.After);
-                RaisePropertyChanged(nameof(IoSummary));
+                double v;
+                if (!TryReadPos(Data.Axis, out v)) return;
+                Data.Position = v; Data.UseBinding = false;
+                if (Data.Mode != AxisMoveMode.Absolute) Data.Mode = AxisMoveMode.Absolute;      // 当前位置只对绝对运动有意义
             }, () => IsEditable).ObservesProperty(() => IsEditable);
+            EditIoCommand = new DelegateCommand(() => EditIo("单轴前后IO - " + Data.Axis, Data.Before, Data.After));
         }
 
         public Array Modes { get; } = Enum.GetValues(typeof(AxisMoveMode));
-
+        public DelegateCommand PickBindCommand { get; }
+        public DelegateCommand ClearBindCommand { get; }
+        public DelegateCommand GetPosCommand { get; }
         public DelegateCommand EditIoCommand { get; }
-
-        /// <summary>按钮旁显示的摘要。</summary>
-        public string IoSummary { get { return IoSummaryText(Data.Before, Data.After); } }
     }
-
     public sealed class Line2EditorViewModel : MotionEditorViewModel<Line2Data>
     {
-        public Line2EditorViewModel(ITaskTypeRegistry t, IMotionService m, IDialogService d)
-              : base(t, Line2TaskType.TypeKey, m, d)
+        public Line2EditorViewModel(ITaskTypeRegistry t, IMotionService m, IDialogService d, IParameterPicker p)
+            : base(t, Line2TaskType.TypeKey, m, d, p)
         {
-            EditIoCommand = new DelegateCommand(() =>
+            PickBindACommand = new DelegateCommand(() => { string k = Pick(Data.KeyA); if (k != null) { Data.KeyA = k; Data.BindA = true; } }, () => IsEditable).ObservesProperty(() => IsEditable);
+            PickBindBCommand = new DelegateCommand(() => { string k = Pick(Data.KeyB); if (k != null) { Data.KeyB = k; Data.BindB = true; } }, () => IsEditable).ObservesProperty(() => IsEditable);
+            ClearBindACommand = new DelegateCommand(() => { Data.KeyA = ""; Data.BindA = false; }, () => IsEditable).ObservesProperty(() => IsEditable);
+            ClearBindBCommand = new DelegateCommand(() => { Data.KeyB = ""; Data.BindB = false; }, () => IsEditable).ObservesProperty(() => IsEditable);
+            ReadPosCommand = new DelegateCommand(() =>
             {
-                EditIo("直线插补 — 执行前/后 IO", Data.Before, Data.After);
-                RaisePropertyChanged(nameof(IoSummary));
+                double a, b;
+                if (!TryReadPos(Data.AxisA, out a) || !TryReadPos(Data.AxisB, out b)) return;
+                Data.TargetA = a; Data.TargetB = b; Data.BindA = Data.BindB = false; Data.IsAbsolute = true;
+                Status = "已读取：" + Data.AxisA + "=" + a + "，" + Data.AxisB + "=" + b;
             }, () => IsEditable).ObservesProperty(() => IsEditable);
+            EditIoCommand = new DelegateCommand(() => EditIo("直线插补前后IO - " + Data.AxisA + "," + Data.AxisB, Data.Before, Data.After));
         }
 
+        public DelegateCommand PickBindACommand { get; }
+        public DelegateCommand PickBindBCommand { get; }
+        public DelegateCommand ClearBindACommand { get; }
+        public DelegateCommand ClearBindBCommand { get; }
+        public DelegateCommand ReadPosCommand { get; }
         public DelegateCommand EditIoCommand { get; }
-
-        public string IoSummary { get { return IoSummaryText(Data.Before, Data.After); } }
     }
+
 
     public sealed class IoExecutionEditorViewModel : MotionEditorViewModel<IoExecutionData>
     {
-        public IoExecutionEditorViewModel(ITaskTypeRegistry t, IMotionService m, IDialogService d)
-           : base(t, IoExecutionTaskType.TypeKey, m, d) { }
+        public IoExecutionEditorViewModel(ITaskTypeRegistry t, IMotionService m, IDialogService d, IParameterPicker p)
+           : base(t, IoExecutionTaskType.TypeKey, m, d, p) { }
     }
 
 
@@ -97,10 +125,11 @@ namespace DM.Motion.TaskEditors
         private readonly IParameterPicker _picker;
         private MultiAxisItem _sel;
 
-        public MultiAxisEditorViewModel(ITaskTypeRegistry t, IMotionService m, IParameterPicker picker, IDialogService d)
-            : base(t, MultiAxisTaskType.TypeKey, m, d)
+        public MultiAxisEditorViewModel(ITaskTypeRegistry t, IMotionService m, IDialogService d, IParameterPicker p)
+            : base(t, MultiAxisTaskType.TypeKey, m, d, p)
         {
-            _motion = m; _picker = picker;
+            _motion = m;
+            _picker = p;
 
             AddCommand = new DelegateCommand(() =>
             {
@@ -128,36 +157,21 @@ namespace DM.Motion.TaskEditors
                 () => IsEditable && Selected != null && Data.Items.IndexOf(Selected) < Data.Items.Count - 1)
                 .ObservesProperty(() => Selected);
 
-            PickCommand = new DelegateCommand(() =>
-            {
-                string k = _picker.Pick(Selected.BindKey, true);
-                if (k != null) { Selected.BindKey = k; Selected.UseBinding = true; }
-            }, () => IsEditable && Selected != null).ObservesProperty(() => Selected);
 
             ClearBindCommand = new DelegateCommand(() =>
             {
                 Selected.BindKey = ""; Selected.UseBinding = false;
             }, () => IsEditable && Selected != null).ObservesProperty(() => Selected);
 
+            PickCommand = new DelegateCommand(() => { string k = Pick(Selected.BindKey); if (k != null) { Selected.BindKey = k; Selected.UseBinding = true; } },
+                                        () => IsEditable && Selected != null).ObservesProperty(() => Selected);
             GetPosCommand = new DelegateCommand(() =>
             {
-                try
-                {
-                    Selected.Position = _motion.GetPosition(Selected.Axis);
-                    Selected.IsAbsolute = true; Selected.UseBinding = false;
-                }
-                catch (Exception ex) { PosError = ex.Message; }
-            }, () => IsEditable && Selected != null && !string.IsNullOrWhiteSpace(Selected.Axis))
-                .ObservesProperty(() => Selected);
-
-            // ★ 新增：当前选中轴的前后 IO
-            EditIoCommand = new DelegateCommand(() =>
-            {
-                var it = Selected; if (it == null) return;
-                EditIo("轴 " + it.Axis + " — 执行前/后 IO", it.Before, it.After);
-                it.NotifyIoChanged();                 // 让卡片上的 IoSummary 刷新
-            }, () => IsEditable && Selected != null)
-                .ObservesProperty(() => IsEditable).ObservesProperty(() => Selected);
+                double v; if (!TryReadPos(Selected.Axis, out v)) return;
+                Selected.Position = v; Selected.IsAbsolute = true; Selected.UseBinding = false;
+            }, () => IsEditable && Selected != null && !string.IsNullOrWhiteSpace(Selected.Axis)).ObservesProperty(() => Selected);
+            EditIoCommand = new DelegateCommand(() => EditIo("轴动作前后IO - " + Selected.Axis, Selected.Before, Selected.After),
+                                                () => Selected != null).ObservesProperty(() => Selected);
         }
 
         public MultiAxisItem Selected { get { return _sel; } set { SetProperty(ref _sel, value); } }
@@ -173,7 +187,7 @@ namespace DM.Motion.TaskEditors
         public DelegateCommand ClearBindCommand { get; }
         public DelegateCommand GetPosCommand { get; }
 
-        /// <summary>★ 新增：编辑当前轴的前后 IO。</summary>
+        /// <summary>编辑当前轴的前后 IO。</summary>
         public DelegateCommand EditIoCommand { get; }
 
         private void Move(int d)

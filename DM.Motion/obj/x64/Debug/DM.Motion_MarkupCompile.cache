@@ -10,11 +10,11 @@ none
 false
 DEBUG;TRACE
 
-11426643377
+12-1309242443
 
 3934201613
-23-1100670519
-Manual\Views\AxisIoMonitorView.xaml;Manual\Views\IOBoardMonitorView.xaml;Manual\Views\ManualMotionView.xaml;Sequence\MachineControlView.xaml;TaskEditors\IoActionDialogView.xaml;TaskEditors\IoExecutionEditorView.xaml;TaskEditors\IoPhaseEditor.xaml;TaskEditors\IoStepListEditorView.xaml;TaskEditors\Line2EditorView.xaml;TaskEditors\MultiAxisEditorView.xaml;TaskEditors\SingleAxisEditorView.xaml;
+2480536226
+Manual\Views\AxisIoMonitorView.xaml;Manual\Views\IOBoardMonitorView.xaml;Manual\Views\ManualMotionView.xaml;Sequence\MachineControlView.xaml;TaskEditors\IoActionDialogView.xaml;TaskEditors\IoExecutionEditorView.xaml;TaskEditors\IoPhaseEditor.xaml;TaskEditors\IoStepListEditorView.xaml;TaskEditors\Line2EditorView.xaml;TaskEditors\MotionEditorStyles.xaml;TaskEditors\MultiAxisEditorView.xaml;TaskEditors\SingleAxisEditorView.xaml;
 
 False
 

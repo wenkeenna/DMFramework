@@ -186,10 +186,11 @@
                     Padding="10,2"
                     Command="{Binding OpenProjectCommand}"
                     Content="打开"
+                    Cursor="Hand"
                     FontFamily="{StaticResource Iconfont}"
                     FontSize="12"
                     Style="{DynamicResource LabViewButton}"
-                    Tag="&#xe64d;" Cursor="Hand" />
+                    Tag="&#xe64d;" />
                 <Button
                     Margin="4,0,0,0"
                     Padding="5,2"

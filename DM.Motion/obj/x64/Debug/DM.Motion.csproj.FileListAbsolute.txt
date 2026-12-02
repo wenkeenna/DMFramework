@@ -151,3 +151,4 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\DM.Motion.csproj.Up2Date
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\DM.Motion.dll
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\DM.Motion.pdb
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Debug\TaskEditors\MotionEditorStyles.baml

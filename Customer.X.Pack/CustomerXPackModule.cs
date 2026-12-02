@@ -51,6 +51,22 @@ namespace Customer.X.Pack
                 DataContext = new Keithley2400ViewModel(inst.SmuB) { ResourceAddress = inst.SmuBAddress }
             });
 
+
+            // 压力监控：登记为设备（启动后台自动连接）
+            //var pressure = s.Resolve<DM.InstrumentLib.Instruments.PressureSensor.PressureMonitorService>();
+            //devices.Register(pressure);
+
+
+            //var statusVm = s.Resolve<DM.InstrumentLib.Instruments.PressureSensor.PressureStatusViewModel>();
+
+            //rm.RegisterViewWithRegion("ShellStatusRegion", () => new DM.InstrumentLib.Instruments.PressureSensor.PressureStatusView
+            //{
+            //    DataContext = statusVm
+            //});
+
+            // 状态栏视图
+           // rm.RegisterViewWithRegion("ShellStatusRegion", typeof(DM.InstrumentLib.Instruments.PressureSensor.PressureStatusView));
+
         }
     }
 }

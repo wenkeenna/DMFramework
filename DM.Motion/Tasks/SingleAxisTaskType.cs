@@ -6,6 +6,7 @@ using DM.Engine.TaskList;
 using DM.Motion.Services;
 using DM.Scripting;
 using DM.Scripting.Commands;
+using Newtonsoft.Json;
 using Prism.Mvvm;
 using System;
 using System.Collections.Generic;
@@ -34,6 +35,13 @@ namespace DM.Motion.Tasks
         public string BindKey { get { return _bindKey; } set { SetProperty(ref _bindKey, value ?? ""); } }
         public ObservableCollection<IoStep> Before { get; } = new ObservableCollection<IoStep>();
         public ObservableCollection<IoStep> After { get; } = new ObservableCollection<IoStep>();
+
+        public SingleAxisData()
+        {
+            Before.CollectionChanged += (s, e) => RaisePropertyChanged(nameof(IoSummary));
+            After.CollectionChanged += (s, e) => RaisePropertyChanged(nameof(IoSummary));
+        }
+        [JsonIgnore] public string IoSummary => "前:" + IoStepScript.CountEnabled(Before) + " / 后:" + IoStepScript.CountEnabled(After);
     }
 
     public sealed class SingleAxisTaskType : JsonTaskType<SingleAxisData>, ITaskConvertible

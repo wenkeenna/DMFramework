@@ -11,6 +11,7 @@ using DM.Log;
 using DM.Parameters.Module;
 using DM.Scripting.Commands;
 using DM.Scripting.UI.Module;
+using DM.Shell.Pressure;
 using DM.Shell.Properties;
 using DM.Shell.ViewModels;
 using DM.Shell.Views;
@@ -45,7 +46,14 @@ namespace DM.Shell
 
         protected abstract AppPaths CreatePaths();
         protected abstract void ConfigureCustomerModules(IModuleCatalog catalog);
-        protected virtual void RegisterCustomerTypes(IContainerRegistry registry) { }
+        protected virtual void RegisterCustomerTypes(IContainerRegistry registry) 
+        {
+            // ───── 压力传感器 ─────
+            //registry.RegisterSingleton<DM.InstrumentLib.Instruments.PressureSensor.PressureMonitorService>();
+            //registry.RegisterSingleton<DM.InstrumentLib.Core.IPressureMonitor>(
+            //   c => c.Resolve<DM.InstrumentLib.Instruments.PressureSensor.PressureMonitorService>());
+            //registry.RegisterSingleton<DM.InstrumentLib.Instruments.PressureSensor.PressureStatusViewModel>();
+        }
         protected virtual string AppTitle => "设备控制系统";
         protected virtual Type ShellType => typeof(MainWindow);
 
@@ -99,6 +107,8 @@ namespace DM.Shell
         protected override void ConfigureModuleCatalog(IModuleCatalog c)
         {
             c.AddModule<EngineModule>();            // 必须第一个：注册 AttachQueue
+            c.AddModule<PressureModule>();          // ★ Shell 级压力监控
+
             c.AddModule<LogModule>();               // 靠前，启动日志不会丢
             c.AddModule<AuditModule>();
             c.AddModule<IdentityModule>();
@@ -139,17 +149,14 @@ namespace DM.Shell
 
         private void StartShell()
         {
-            //var shell = (Window)Container.Resolve(ShellType);
-            //RegionManager.SetRegionManager(shell, Container.Resolve<IRegionManager>());
-            //RegionManager.UpdateRegions();
-            //MainWindow = shell;
-            //shell.Show();
-
-            //SessionEnding += (s, e) => ShellExit.Run(Container);                    // Windows 注销、关机：尽力保存
-            //Container.Resolve<IDeviceHub>().ConnectAllInBackground();               // 后台连设备，不阻塞界面
-            //OpenLastProject();
+        
 
             Container.Resolve<IRegionManager>().RegisterViewWithRegion("LogRegion", typeof(Views.LogPanel));
+
+            // 压力状态栏：用工厂 + 显式 DataContext
+            var pressureVm = Container.Resolve<DM.InstrumentLib.Instruments.PressureSensor.PressureStatusViewModel>();
+            Container.Resolve<IRegionManager>().RegisterViewWithRegion("ShellStatusRegion",
+                () => new DM.InstrumentLib.Instruments.PressureSensor.PressureStatusView { DataContext = pressureVm });
 
             Window shell;
             try { shell = (Window)Container.Resolve(ShellType); }

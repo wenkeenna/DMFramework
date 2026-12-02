@@ -87,6 +87,7 @@
     </Compile>
     <Compile Include="Controls\DmButton.cs" />
     <Compile Include="Controls\DmStateLight.cs" />
+    <Compile Include="Converters\DoubleConverter.cs" />
     <Compile Include="Prompt.cs" />
     <Compile Include="Properties\AssemblyInfo.cs">
       <SubType>Code</SubType>

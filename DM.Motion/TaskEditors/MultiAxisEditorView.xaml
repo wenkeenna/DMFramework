@@ -240,12 +240,16 @@
                                 </StackPanel>
 
                                 <StackPanel Margin="0,10,0,0" Orientation="Horizontal">
-                                    <Button Width="160" Height="28"
-                                            Command="{Binding DataContext.EditIoCommand,
-                                                      RelativeSource={RelativeSource AncestorType=UserControl}}"
-                                            Content="执行前/后 IO 设置…" />
+                                    <Button
+                                        Width="160"
+                                        Height="28"
+                                        Command="{Binding DataContext.EditIoCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                        Content="执行前/后 IO 设置…" />
                                 </StackPanel>
-                                <TextBlock Margin="0,4,0,0" Foreground="#666" Text="{Binding IoSummary}" />
+                                <TextBlock
+                                    Margin="0,4,0,0"
+                                    Foreground="#666"
+                                    Text="{Binding IoSummary}" />
                             </StackPanel>
                         </ScrollViewer>
                     </Grid>

@@ -6,6 +6,7 @@ using DM.Engine.TaskList;
 using DM.Motion.Services;
 using DM.Scripting;
 using DM.Scripting.Commands;
+using Newtonsoft.Json;
 using Prism.Mvvm;
 using System;
 using System.Collections.Generic;
@@ -20,7 +21,7 @@ namespace DM.Motion.Tasks
     public sealed class Line2Data : BindableBase
     {
         private string _axisA = "", _axisB = "", _keyA = "", _keyB = "";
-        private double _targetA, _targetB, _velocity = 50;
+        private double _targetA, _targetB, _velocity = 10;
         private bool _bindA, _bindB;
 
         public string AxisA { get { return _axisA; } set { SetProperty(ref _axisA, value ?? ""); } }
@@ -34,6 +35,18 @@ namespace DM.Motion.Tasks
         public double Velocity { get { return _velocity; } set { SetProperty(ref _velocity, value); } }      // 合成速度
         public ObservableCollection<IoStep> Before { get; } = new ObservableCollection<IoStep>();
         public ObservableCollection<IoStep> After { get; } = new ObservableCollection<IoStep>();
+
+
+        private bool _abs = true;
+        public bool IsAbsolute { get { return _abs; } set { SetProperty(ref _abs, value); } }
+        [JsonIgnore] public bool IsRelative { get { return !_abs; } set { IsAbsolute = !value; RaisePropertyChanged(); } }   // 给"相对位移"单选用
+
+        [JsonIgnore] public string IoSummary => "前:" + IoStepScript.CountEnabled(Before) + " / 后:" + IoStepScript.CountEnabled(After);
+        public Line2Data()
+        {
+            Before.CollectionChanged += (s, e) => RaisePropertyChanged(nameof(IoSummary));
+            After.CollectionChanged += (s, e) => RaisePropertyChanged(nameof(IoSummary));
+        }
     }
 
     public sealed class Line2TaskType : JsonTaskType<Line2Data>, ITaskConvertible
@@ -64,6 +77,8 @@ namespace DM.Motion.Tasks
             double tb = d.BindB ? MotionBinding.Read(data, d.KeyB.Trim()) : d.TargetB;
             double v = d.Velocity;
 
+            if (!d.IsAbsolute) { ta += motion.GetPosition(a); tb += motion.GetPosition(b); }     // 相对：目标 = 当前位置 + 位移
+
             await IoStepRunner.RunAsync(d.Before, motion, gate, ct);
             ctx.Log("LINE2 " + a + " " + ScriptText.Num(ta) + " " + b + " " + ScriptText.Num(tb));
             await gate.RunAutoAsync("LINE2", a + "," + b, () => motion.Line2Async(a, ta, b, tb, v, ct));
@@ -72,6 +87,9 @@ namespace DM.Motion.Tasks
 
         private static string Build(Line2Data d)
         {
+
+            if (!d.IsAbsolute) throw new InvalidOperationException("相对插补不能转换为脚本任务。");
+
             string a = MotionScript.Need(d.AxisA, "轴A"), b = MotionScript.Need(d.AxisB, "轴B");
             var lines = new List<string>();
             IoStepScript.Append(lines, d.Before, "插补前动作");

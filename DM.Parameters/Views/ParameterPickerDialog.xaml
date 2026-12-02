@@ -8,51 +8,119 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:prism="http://prismlibrary.com/"
     d:DesignHeight="520"
-    d:DesignWidth="420"
+    d:DesignWidth="320"
     mc:Ignorable="d">
-    <prism:Dialog.WindowStyle>
-        <Style TargetType="Window">
-            <Setter Property="prism:Dialog.WindowStartupLocation" Value="CenterOwner" />
-            <Setter Property="Width" Value="420" />
-            <Setter Property="Height" Value="520" />
-            <Setter Property="ShowInTaskbar" Value="False" />
-        </Style>
-    </prism:Dialog.WindowStyle>
     <UserControl.Resources>
-        <HierarchicalDataTemplate DataType="{x:Type m:ParamGroupNode}" ItemsSource="{Binding Children}">
-            <StackPanel Orientation="Horizontal">
-                <TextBlock FontWeight="SemiBold" Text="{Binding Name}" />
-                <TextBlock
-                    Margin="6,0,0,0"
-                    Opacity="0.55"
-                    Text="{Binding CountText}" />
-            </StackPanel>
-        </HierarchicalDataTemplate>
-        <DataTemplate DataType="{x:Type m:ParamLeafNode}">
-            <StackPanel Orientation="Horizontal">
-                <TextBlock MinWidth="150" Text="{Binding Name}" />
-                <TextBlock
-                    Margin="8,0"
-                    FontFamily="Consolas"
-                    Foreground="#2E7D32"
-                    Text="{Binding Display}" />
-                <TextBlock Opacity="0.5" Text="{Binding Kind}" />
-            </StackPanel>
-        </DataTemplate>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/DM.UI;component/Themes/Themes.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+
+            <HierarchicalDataTemplate DataType="{x:Type m:ParamGroupNode}" ItemsSource="{Binding Children}">
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock FontWeight="SemiBold" Text="{Binding Name}" />
+                    <TextBlock
+                        Margin="6,0,0,0"
+                        Opacity="0.55"
+                        Text="{Binding CountText}" />
+                </StackPanel>
+            </HierarchicalDataTemplate>
+            <DataTemplate DataType="{x:Type m:ParamLeafNode}">
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock MinWidth="150" Text="{Binding Name}" />
+                    <TextBlock
+                        Margin="8,0"
+                        FontFamily="Consolas"
+                        Foreground="#2E7D32"
+                        Text="{Binding Display}" />
+                    <TextBlock Opacity="0.5" Text="{Binding Kind}" />
+                </StackPanel>
+            </DataTemplate>
+
+        </ResourceDictionary>
     </UserControl.Resources>
 
-    <Grid>
+    <prism:Dialog.WindowStyle>
+        <Style TargetType="Window">
+            <Setter Property="prism:Dialog.WindowStartupLocation" Value="CenterScreen" />
+            <Setter Property="WindowChrome.WindowChrome">
+                <Setter.Value>
+                    <WindowChrome CaptionHeight="0" ResizeBorderThickness="0" />
+                </Setter.Value>
+            </Setter>
+            <Setter Property="ResizeMode" Value="NoResize" />
+            <Setter Property="WindowStyle" Value="None" />
+            <Setter Property="AllowDrop" Value="True" />
+            <Setter Property="BorderThickness" Value="0" />
 
-        <DockPanel Margin="8">
-            <TextBox
-                Margin="0,0,0,6"
-                DockPanel.Dock="Top"
-                Text="{Binding Filter, UpdateSourceTrigger=PropertyChanged}"
-                ToolTip="按名称或值搜索" />
-            <StackPanel Margin="0,6,0,0" DockPanel.Dock="Bottom">
+            <Setter Property="SizeToContent" Value="Manual" />
+            <Setter Property="Height" Value="600" />
+            <Setter Property="Width" Value="400" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Topmost" Value="True" />
+            <Setter Property="ShowInTaskbar" Value="False" />
+            <Setter Property="AllowsTransparency" Value="True" />
+        </Style>
+    </prism:Dialog.WindowStyle>
+    <Border
+        Margin="15"
+        Background="{StaticResource Color.Neutral.Gray.Light}"
+        BorderBrush="{StaticResource Color.Neutral.Gray.Darker}"
+        BorderThickness="0"
+        CornerRadius="5">
+        <Border.Effect>
+            <DropShadowEffect
+                BlurRadius="18"
+                Direction="270"
+                Opacity="0.8"
+                ShadowDepth="4"
+                Color="Black" />
+        </Border.Effect>
+
+
+        <Grid>
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="25" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="60" />
+            </Grid.RowDefinitions>
+            <TextBlock
+                Margin="10,0,0,0"
+                VerticalAlignment="Center"
+                Text="添加任务" />
+
+
+            <DockPanel Grid.Row="1" Margin="0">
+                <TextBox
+                    Margin="0,0,0,6"
+                    DockPanel.Dock="Top"
+                    Text="{Binding Filter, UpdateSourceTrigger=PropertyChanged}"
+                    ToolTip="按名称或值搜索" />
+
+                <TreeView
+                    ItemsSource="{Binding Groups}"
+                    MouseDoubleClick="TreeView_MouseDoubleClick"
+                    SelectedItemChanged="TreeView_SelectedItemChanged">
+                    <TreeView.ItemContainerStyle>
+                        <Style TargetType="TreeViewItem">
+                            <Setter Property="IsExpanded" Value="{Binding IsExpanded, Mode=TwoWay}" />
+                            <Setter Property="IsSelected" Value="{Binding IsSelected, Mode=TwoWay}" />
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding IsVisible}" Value="False">
+                                    <Setter Property="Visibility" Value="Collapsed" />
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </TreeView.ItemContainerStyle>
+                </TreeView>
+            </DockPanel>
+
+            <StackPanel Grid.Row="2" Margin="0,6,0,0">
                 <TextBlock Opacity="0.6" Text="{Binding Status}" />
                 <StackPanel
-                    Margin="0,6,0,0"
+                    Margin="0"
                     HorizontalAlignment="Right"
                     Orientation="Horizontal">
                     <Button
@@ -60,30 +128,18 @@
                         Margin="0,0,8,0"
                         Command="{Binding ChooseCommand}"
                         Content="选择"
-                        IsDefault="True" />
+                        IsDefault="True"
+                        Style="{DynamicResource LabViewButton}" />
                     <Button
                         Width="80"
                         Command="{Binding CancelCommand}"
                         Content="取消"
-                        IsCancel="True" />
+                        IsCancel="True"
+                        Style="{DynamicResource LabViewButton}" />
                 </StackPanel>
             </StackPanel>
-            <TreeView
-                ItemsSource="{Binding Groups}"
-                MouseDoubleClick="TreeView_MouseDoubleClick"
-                SelectedItemChanged="TreeView_SelectedItemChanged">
-                <TreeView.ItemContainerStyle>
-                    <Style TargetType="TreeViewItem">
-                        <Setter Property="IsExpanded" Value="{Binding IsExpanded, Mode=TwoWay}" />
-                        <Setter Property="IsSelected" Value="{Binding IsSelected, Mode=TwoWay}" />
-                        <Style.Triggers>
-                            <DataTrigger Binding="{Binding IsVisible}" Value="False">
-                                <Setter Property="Visibility" Value="Collapsed" />
-                            </DataTrigger>
-                        </Style.Triggers>
-                    </Style>
-                </TreeView.ItemContainerStyle>
-            </TreeView>
-        </DockPanel>
-    </Grid>
+
+
+        </Grid>
+    </Border>
 </UserControl>

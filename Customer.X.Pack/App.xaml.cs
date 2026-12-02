@@ -60,6 +60,12 @@ namespace Customer.X.Pack
             r.RegisterSingleton<ISequenceProfile, XSequenceProfile>();
 
             r.RegisterSingleton<XInstruments>();
+
+            // ───── 压力传感器 ─────
+            //r.RegisterSingleton<DM.InstrumentLib.Instruments.PressureSensor.PressureMonitorService>();
+            //r.RegisterSingleton<DM.InstrumentLib.Core.IPressureMonitor>(
+            //    c => c.Resolve<DM.InstrumentLib.Instruments.PressureSensor.PressureMonitorService>());
+            //r.RegisterSingleton<DM.InstrumentLib.Instruments.PressureSensor.PressureStatusViewModel>();
         }
 
      

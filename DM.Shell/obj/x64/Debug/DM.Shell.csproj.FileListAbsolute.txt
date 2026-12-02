@@ -105,3 +105,5 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Shell\obj\
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Shell\obj\x64\Debug\DM.Shell.csproj.Up2Date
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Shell\obj\x64\Debug\DM.Shell.exe
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Shell\obj\x64\Debug\DM.Shell.pdb
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Shell\bin\x64\Debug\DM.InstrumentLib.dll
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Shell\bin\x64\Debug\DM.InstrumentLib.pdb

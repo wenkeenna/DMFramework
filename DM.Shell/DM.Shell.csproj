@@ -130,6 +130,8 @@
     </ApplicationDefinition>
     <Compile Include="DockHost.cs" />
     <Compile Include="LoginFlow.cs" />
+    <Compile Include="Pressure\PressureDefaultsSeeder.cs" />
+    <Compile Include="Pressure\PressureModule.cs" />
     <Compile Include="ShellExit.cs" />
     <Compile Include="ShellOptions.cs" />
     <Compile Include="ViewModels\AuditViewDialogViewModel.cs" />
@@ -192,6 +194,10 @@
     <ProjectReference Include="..\DM.Identity\DM.Identity.csproj">
       <Project>{40E81073-BF91-4417-8E7B-3C2506D3ED60}</Project>
       <Name>DM.Identity</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DM.InstrumentLib\DM.InstrumentLib.csproj">
+      <Project>{5a383cbd-cfe9-4800-b2f9-09fa59c05e1b}</Project>
+      <Name>DM.InstrumentLib</Name>
     </ProjectReference>
     <ProjectReference Include="..\DM.Licensing\DM.Licensing.csproj">
       <Project>{0ff7e481-8ae8-4f5e-a196-0792fb14d3ec}</Project>

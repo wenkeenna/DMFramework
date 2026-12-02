@@ -76,6 +76,7 @@
     <Compile Include="Core\IInstrumentService.cs" />
     <Compile Include="Core\InstrumentOptions.cs" />
     <Compile Include="Core\InstrumentServiceBase.cs" />
+    <Compile Include="Core\IPressureMonitor.cs" />
     <Compile Include="Core\ISmuService.cs" />
     <Compile Include="Instruments\Keithley2400\IKeithley2400Service.cs" />
     <Compile Include="Instruments\Keithley2400\Keithley2400Driver.cs" />
@@ -91,8 +92,18 @@
       <DependentUpon>KeysightB2900View.xaml</DependentUpon>
     </Compile>
     <Compile Include="Instruments\KeysightB2900\KeysightB2900ViewModel.cs" />
+    <Page Include="Instruments\PressureSensor\PressureStatusView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Instruments\PressureSensor\PressureMonitorService.cs" />
+    <Compile Include="Instruments\PressureSensor\PressureSensorDriver.cs" />
+    <Compile Include="Instruments\PressureSensor\PressureStatusView.xaml.cs">
+      <DependentUpon>PressureStatusView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Instruments\PressureSensor\PressureStatusViewModel.cs" />
     <Compile Include="Properties\AssemblyInfo.cs">
       <SubType>Code</SubType>
     </Compile>

@@ -106,7 +106,6 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\bin\x64
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\bin\x64\Debug\Newtonsoft.Json.xml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\DM.UI.csproj.AssemblyReference.cache
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\Controls\ConvertPreviewPanel.baml
-C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\Themes\Styles\Buttons.baml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\Themes\Styles\Colors.baml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\Themes\Styles\DataGrid.baml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\Themes\Styles\Expanders.baml
@@ -120,6 +119,7 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\DM.UI_MarkupCompile.cache
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\DM.UI_MarkupCompile.lref
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\Themes\Generic.baml
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\Themes\Styles\Buttons.baml
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\DM.UI.g.resources
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\DM.UI.Properties.Resources.resources
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.UI\obj\x64\Debug\DM.UI.csproj.GenerateResource.cache

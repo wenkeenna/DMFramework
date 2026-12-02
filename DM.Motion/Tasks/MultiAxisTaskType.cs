@@ -95,7 +95,9 @@ namespace DM.Motion.Tasks
         protected override async Task RunAsync(MultiAxisData d, IRunContext ctx, CancellationToken ct)
         {
             var groups = Plan(d);
-            var motion = ctx.Get<IMotionService>(); var gate = ctx.Get<IActionGateway>(); var data = ctx.Get<IDataContainer>();
+            var motion = ctx.Get<IMotionService>(); 
+            var gate = ctx.Get<IActionGateway>(); 
+            var data = ctx.Get<IDataContainer>();
 
             foreach (var g in groups)
             {
