@@ -1,0 +1,18 @@
+﻿<!-- IoExecutionEditorView.xaml -->
+<UserControl x:Class="DM.Motion.TaskEditors.IoExecutionEditorView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:prism="http://prismlibrary.com/"
+    xmlns:ed="clr-namespace:DM.Motion.TaskEditors"
+    xmlns:ui="clr-namespace:DM.UI.Controls;assembly=DM.UI"
+    prism:ViewModelLocator.AutoWireViewModel="True" IsEnabled="{Binding IsEditable}">
+    <Grid Margin="6">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="130" />
+        </Grid.RowDefinitions>
+        <Button Width="160" Height="30" HorizontalAlignment="Left"
+        Command="{Binding EditIoStepsCommand}" Content="编辑 IO 步骤…" />
+    </Grid>
+</UserControl>
