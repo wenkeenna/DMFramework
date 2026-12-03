@@ -3,75 +3,138 @@
   "WorkspaceRootPath": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\xdocklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\xdocklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\tasks\\gettraypointtasktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\tasks\\gettraypointtasktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\modules\\traymapmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\modules\\traymapmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\customerxpackmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\customerxpackmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\docklayout\\xdocklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\docklayout\\xdocklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\views\\trayview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\views\\trayview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\views\\gettraypointeditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\views\\gettraypointeditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\tasks\\gettraypointdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\tasks\\gettraypointdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\viewmodels\\gettraypointeditorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\viewmodels\\gettraypointeditorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\viewmodels\\trayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\viewmodels\\trayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\models\\trayviewmodelitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\models\\trayviewmodelitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\models\\gridpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\models\\gridpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\services\\traygridservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\services\\traygridservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\AppData\\Local\\Temp\\.vsdbgsrc\\5479c5d4f2e8116841ce2cacdac2da393ef7976a8e35049a81df03bcc8f9dfcd\\SafeNativeMethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\charts\\xchartprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\models\\trayconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\models\\trayconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\events\\trayremovedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\events\\trayremovedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\events\\trayconfigchangedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\events\\trayconfigchangedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.traymap\\services\\itraygridservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B25530-52DC-402B-9851-A876FA2F7A8C}|DM.TrayMap\\DM.TrayMap.csproj|solutionrelative:dm.traymap\\services\\itraygridservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\packages\\Prism.DryIoc.8.1.97\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:packages\\Prism.DryIoc.8.1.97\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\charts\\xchartprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\charts\\xchartprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\readpowertasktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\readpowertasktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\readpowertasktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\readpowereditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\readpowereditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\readpowereditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\readpowereditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\readpowereditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\readpowereditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\powermeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\powermeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\powermeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\pmcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\pmcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\pmcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\customerxpackmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\customerxpackmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\instruments\\xinstruments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\instruments\\xinstruments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\instruments\\xinstruments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.charts\\chartview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.charts\\chartview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|solutionrelative:dm.charts\\chartview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.charts\\chartview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.charts\\chartview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|solutionrelative:dm.charts\\chartview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.charts\\chartsmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.charts\\chartsmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|solutionrelative:dm.charts\\chartsmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.charts\\chartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.charts\\chartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|solutionrelative:dm.charts\\chartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.charts\\chartregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.charts\\chartregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|solutionrelative:dm.charts\\chartregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.charts\\chartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.charts\\chartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|solutionrelative:dm.charts\\chartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -86,20 +149,226 @@
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetTrayPointEditorView.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Views\\GetTrayPointEditorView.xaml",
+              "RelativeDocumentMoniker": "DM.TrayMap\\Views\\GetTrayPointEditorView.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Views\\GetTrayPointEditorView.xaml",
+              "RelativeToolTip": "DM.TrayMap\\Views\\GetTrayPointEditorView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T10:01:38.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetTrayPointEditorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\ViewModels\\GetTrayPointEditorViewModel.cs",
+              "RelativeDocumentMoniker": "DM.TrayMap\\ViewModels\\GetTrayPointEditorViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\ViewModels\\GetTrayPointEditorViewModel.cs",
+              "RelativeToolTip": "DM.TrayMap\\ViewModels\\GetTrayPointEditorViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwCYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:01:19.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetTrayPointTaskType.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Tasks\\GetTrayPointTaskType.cs",
+              "RelativeDocumentMoniker": "DM.TrayMap\\Tasks\\GetTrayPointTaskType.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Tasks\\GetTrayPointTaskType.cs",
+              "RelativeToolTip": "DM.TrayMap\\Tasks\\GetTrayPointTaskType.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwC4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:00:23.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetTrayPointData.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Tasks\\GetTrayPointData.cs",
+              "RelativeDocumentMoniker": "DM.TrayMap\\Tasks\\GetTrayPointData.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Tasks\\GetTrayPointData.cs",
+              "RelativeToolTip": "DM.TrayMap\\Tasks\\GetTrayPointData.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:00:07.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SafeNativeMethods.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\.vsdbgsrc\\5479c5d4f2e8116841ce2cacdac2da393ef7976a8e35049a81df03bcc8f9dfcd\\SafeNativeMethods.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\5479c5d4f2e8116841ce2cacdac2da393ef7976a8e35049a81df03bcc8f9dfcd\\SafeNativeMethods.cs",
+              "ToolTip": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\.vsdbgsrc\\5479c5d4f2e8116841ce2cacdac2da393ef7976a8e35049a81df03bcc8f9dfcd\\SafeNativeMethods.cs [\u53EA\u8BFB]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\5479c5d4f2e8116841ce2cacdac2da393ef7976a8e35049a81df03bcc8f9dfcd\\SafeNativeMethods.cs [\u53EA\u8BFB]",
+              "ViewState": "AgIAAKYBAAAAAAAAAAAQwMYBAAATAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:22:10.585Z",
+              "EditorCaption": " [\u53EA\u8BFB]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TrayView.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Views\\TrayView.xaml",
+              "RelativeDocumentMoniker": "DM.TrayMap\\Views\\TrayView.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Views\\TrayView.xaml",
+              "RelativeToolTip": "DM.TrayMap\\Views\\TrayView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T09:14:36.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TrayViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\ViewModels\\TrayViewModel.cs",
+              "RelativeDocumentMoniker": "DM.TrayMap\\ViewModels\\TrayViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\ViewModels\\TrayViewModel.cs",
+              "RelativeToolTip": "DM.TrayMap\\ViewModels\\TrayViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:14:15.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TrayGridService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Services\\TrayGridService.cs",
+              "RelativeDocumentMoniker": "DM.TrayMap\\Services\\TrayGridService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Services\\TrayGridService.cs",
+              "RelativeToolTip": "DM.TrayMap\\Services\\TrayGridService.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAIAzwJ8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:13:13.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ITrayGridService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Services\\ITrayGridService.cs",
+              "RelativeDocumentMoniker": "DM.TrayMap\\Services\\ITrayGridService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Services\\ITrayGridService.cs",
+              "RelativeToolTip": "DM.TrayMap\\Services\\ITrayGridService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:12:52.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "TrayMapModule.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Modules\\TrayMapModule.cs",
+              "RelativeDocumentMoniker": "DM.TrayMap\\Modules\\TrayMapModule.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Modules\\TrayMapModule.cs",
+              "RelativeToolTip": "DM.TrayMap\\Modules\\TrayMapModule.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAIAxwCwAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:11:39.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TrayViewModelItem.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Models\\TrayViewModelItem.cs",
+              "RelativeDocumentMoniker": "DM.TrayMap\\Models\\TrayViewModelItem.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Models\\TrayViewModelItem.cs",
+              "RelativeToolTip": "DM.TrayMap\\Models\\TrayViewModelItem.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAywDwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:11:15.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TrayConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Models\\TrayConfig.cs",
+              "RelativeDocumentMoniker": "DM.TrayMap\\Models\\TrayConfig.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Models\\TrayConfig.cs",
+              "RelativeToolTip": "DM.TrayMap\\Models\\TrayConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:10:58.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GridPoint.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Models\\GridPoint.cs",
+              "RelativeDocumentMoniker": "DM.TrayMap\\Models\\GridPoint.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Models\\GridPoint.cs",
+              "RelativeToolTip": "DM.TrayMap\\Models\\GridPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:10:31.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TrayConfigChangedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Events\\TrayConfigChangedEvent.cs",
+              "RelativeDocumentMoniker": "DM.TrayMap\\Events\\TrayConfigChangedEvent.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Events\\TrayConfigChangedEvent.cs",
+              "RelativeToolTip": "DM.TrayMap\\Events\\TrayConfigChangedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:10:11.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "readme.txt",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\packages\\Prism.DryIoc.8.1.97\\readme.txt",
+              "RelativeDocumentMoniker": "packages\\Prism.DryIoc.8.1.97\\readme.txt",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\packages\\Prism.DryIoc.8.1.97\\readme.txt",
+              "RelativeToolTip": "packages\\Prism.DryIoc.8.1.97\\readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-03T09:09:53.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TrayRemovedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Events\\TrayRemovedEvent.cs",
+              "RelativeDocumentMoniker": "DM.TrayMap\\Events\\TrayRemovedEvent.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.TrayMap\\Events\\TrayRemovedEvent.cs",
+              "RelativeToolTip": "DM.TrayMap\\Events\\TrayRemovedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:09:07.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\App.xaml.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\App.xaml.cs",
               "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\App.xaml.cs",
               "RelativeToolTip": "Customer.X.Pack\\App.xaml.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAywCgAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwCwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T06:32:12.112Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 19,
               "Title": "XChartProfile.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\Charts\\XChartProfile.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\Charts\\XChartProfile.cs",
@@ -112,20 +381,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "XDockLayout.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\XDockLayout.cs",
-              "RelativeDocumentMoniker": "Customer.X.Pack\\XDockLayout.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\XDockLayout.cs",
-              "RelativeToolTip": "Customer.X.Pack\\XDockLayout.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\DockLayout\\XDockLayout.cs",
+              "RelativeDocumentMoniker": "Customer.X.Pack\\DockLayout\\XDockLayout.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\DockLayout\\XDockLayout.cs",
+              "RelativeToolTip": "Customer.X.Pack\\DockLayout\\XDockLayout.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T06:31:02.377Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 20,
               "Title": "ReadPowerTaskType.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\ReadPowerTaskType.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\ReadPowerTaskType.cs",
@@ -138,7 +407,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 21,
               "Title": "ReadPowerEditorView.xaml",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\ReadPowerEditorView.xaml",
               "RelativeDocumentMoniker": "Customer.X.Pack\\ReadPowerEditorView.xaml",
@@ -150,7 +419,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 22,
               "Title": "ReadPowerEditor.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\ReadPowerEditor.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\ReadPowerEditor.cs",
@@ -163,7 +432,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 23,
               "Title": "PowerMeter.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\PowerMeter.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\PowerMeter.cs",
@@ -176,7 +445,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 24,
               "Title": "PmCommands.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\PmCommands.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\PmCommands.cs",
@@ -189,7 +458,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 25,
               "Title": "packages.config",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\packages.config",
               "RelativeDocumentMoniker": "Customer.X.Pack\\packages.config",
@@ -202,7 +471,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 26,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\MainWindow.xaml",
               "RelativeDocumentMoniker": "Customer.X.Pack\\MainWindow.xaml",
@@ -214,20 +483,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 2,
               "Title": "CustomerXPackModule.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\CustomerXPackModule.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\CustomerXPackModule.cs",
               "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\CustomerXPackModule.cs",
               "RelativeToolTip": "Customer.X.Pack\\CustomerXPackModule.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAIAwwDUAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T06:30:39.639Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 27,
               "Title": "XInstruments.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\Instruments\\XInstruments.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\Instruments\\XInstruments.cs",
@@ -240,7 +509,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 30,
               "Title": "ChartsModule.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartsModule.cs",
               "RelativeDocumentMoniker": "DM.Charts\\ChartsModule.cs",
@@ -253,7 +522,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 29,
               "Title": "ChartView.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartView.xaml.cs",
               "RelativeDocumentMoniker": "DM.Charts\\ChartView.xaml.cs",
@@ -266,7 +535,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 28,
               "Title": "ChartView.xaml",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartView.xaml",
               "RelativeDocumentMoniker": "DM.Charts\\ChartView.xaml",
@@ -278,7 +547,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 33,
               "Title": "ChartViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartViewModel.cs",
               "RelativeDocumentMoniker": "DM.Charts\\ChartViewModel.cs",
@@ -291,7 +560,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 32,
               "Title": "ChartRegistry.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartRegistry.cs",
               "RelativeDocumentMoniker": "DM.Charts\\ChartRegistry.cs",
@@ -304,7 +573,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 31,
               "Title": "ChartService.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartService.cs",
               "RelativeDocumentMoniker": "DM.Charts\\ChartService.cs",

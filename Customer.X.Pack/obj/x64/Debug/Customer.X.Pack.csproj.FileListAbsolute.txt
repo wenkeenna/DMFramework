@@ -110,3 +110,5 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pa
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Debug\ScottPlot.dll
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Debug\DM.Charts.pdb
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Debug\ScottPlot.xml
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Debug\DM.TrayMap.dll
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Debug\DM.TrayMap.pdb

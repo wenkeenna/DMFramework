@@ -1,0 +1,131 @@
+﻿<UserControl
+    x:Class="DM.TrayMap.Views.TrayView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:DM.TrayMap.Views"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:prism="http://prismlibrary.com/"
+    d:DesignHeight="450"
+    d:DesignWidth="800"
+    mc:Ignorable="d">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/DM.UI;component/Themes/Themes.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+
+    <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+        <ItemsControl ItemsSource="{Binding Trays}">
+            <ItemsControl.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <WrapPanel Orientation="Horizontal" />
+                </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                    <GroupBox Margin="6" Header="{Binding TrayId}">
+                        <StackPanel>
+
+                            <Button
+                                Margin="0,0,0,5"
+                                Padding="0"
+                                Command="{Binding DataContext.ResetIndexCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                CommandParameter="{Binding TrayId}"
+                                Content="复位"
+                                FontFamily="{StaticResource Iconfont}"
+                                FontSize="11"
+                                FontWeight="Light"
+                                Style="{StaticResource LabViewButton}"
+                                Tag="&#xe609;" />
+
+                            <!--  固定托盘矩阵区域大小  -->
+                            <Border
+                                Width="{Binding PanelWidth}"
+                                Height="{Binding PanelHeight}"
+                                Padding="4"
+                                BorderBrush="#FF606060"
+                                BorderThickness="1"
+                                CornerRadius="3">
+                                <ItemsControl ItemsSource="{Binding Points}">
+                                    <ItemsControl.ItemsPanel>
+                                        <ItemsPanelTemplate>
+                                            <UniformGrid Columns="{Binding GridColumns}" Rows="{Binding GridRows}" />
+                                        </ItemsPanelTemplate>
+                                    </ItemsControl.ItemsPanel>
+
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+
+
+                                            <!--<Rectangle
+                                                Width="{Binding DataContext.ButtonWidth, RelativeSource={RelativeSource AncestorType=GroupBox}}"
+                                                Height="{Binding DataContext.ButtonHeight, RelativeSource={RelativeSource AncestorType=GroupBox}}"
+                                                RadiusX="2"
+                                                RadiusY="2">
+                                                <Rectangle.InputBindings>
+                                                    <MouseBinding
+                                                        Command="{Binding DataContext.PointClickCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                        CommandParameter="{Binding}"
+                                                        MouseAction="LeftClick" />
+                                                </Rectangle.InputBindings>
+                                                <Rectangle.Style>
+                                                    <Style TargetType="Rectangle">
+                                                        <Setter Property="Fill" Value="#229954" />
+                                                        <Style.Triggers>
+                                                            <DataTrigger Binding="{Binding IsOccupied}" Value="True">
+                                                                <Setter Property="Fill" Value="#A93226" />
+                                                            </DataTrigger>
+
+                                                            <DataTrigger Binding="{Binding IsSelect}" Value="True">
+                                                                <Setter Property="Fill" Value="#F5B041" />
+                                                            </DataTrigger>
+
+                                                        </Style.Triggers>
+                                                    </Style>
+                                                </Rectangle.Style>
+                                            </Rectangle>-->
+
+
+
+                                            <Rectangle
+                                                Margin="{Binding DataContext.CellMargin, RelativeSource={RelativeSource AncestorType=GroupBox}}"
+                                                RadiusX="2"
+                                                RadiusY="2">
+                                                <Rectangle.InputBindings>
+                                                    <MouseBinding
+                                                        Command="{Binding DataContext.PointClickCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                        CommandParameter="{Binding}"
+                                                        MouseAction="LeftClick" />
+                                                </Rectangle.InputBindings>
+                                                <Rectangle.Style>
+                                                    <Style TargetType="Rectangle">
+                                                        <Setter Property="Fill" Value="#229954" />
+                                                        <Style.Triggers>
+                                                            <DataTrigger Binding="{Binding IsOccupied}" Value="True">
+                                                                <Setter Property="Fill" Value="#A93226" />
+                                                            </DataTrigger>
+                                                            <DataTrigger Binding="{Binding IsSelect}" Value="True">
+                                                                <Setter Property="Fill" Value="#F5B041" />
+                                                            </DataTrigger>
+                                                        </Style.Triggers>
+                                                    </Style>
+                                                </Rectangle.Style>
+                                            </Rectangle>
+
+
+
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                            </Border>
+                        </StackPanel>
+                    </GroupBox>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+    </ScrollViewer>
+</UserControl>

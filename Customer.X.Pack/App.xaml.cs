@@ -1,4 +1,5 @@
 ﻿using Customer.X.Pack.Charts;
+using Customer.X.Pack.DockLayout;
 using Customer.X.Pack.Instruments;
 using Customer.X.Pack.Motion;
 using DM.Charts;
@@ -11,6 +12,7 @@ using DM.Motion.Module;
 using DM.Motion.Sequence;
 using DM.Process.Module;
 using DM.Shell;
+using DM.TrayMap.Modules;
 using Prism.Ioc;
 using Prism.Modularity;
 using System;
@@ -35,6 +37,8 @@ namespace Customer.X.Pack
             catalog.AddModule<MotionModule>();
             catalog.AddModule<LeadshineMotionModule>();     // 雷赛驱动，待实现
             catalog.AddModule<ProcessModule>();
+            catalog.AddModule<TrayMapModule>();
+
             catalog.AddModule<CustomerXPackModule>();
 
             catalog.AddModule<ChartsModule>();

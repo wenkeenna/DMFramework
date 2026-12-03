@@ -4,6 +4,8 @@ using DM.Engine.Hosting;
 using DM.InstrumentLib.Core;
 using DM.InstrumentLib.Instruments.Keithley2400;
 using DM.Scripting.Commands;
+using DM.TrayMap.Models;
+using DM.TrayMap.Services;
 using Prism.Ioc;
 using Prism.Regions;
 using System;
@@ -49,6 +51,46 @@ namespace Customer.X.Pack
             });
 
 
+            var trays = s.Resolve<ITrayGridService>();
+
+            if (trays.GetAllTrays().Count == 0)     // 只初始化一次，避免重启后重复添加
+            {
+                trays.AddTray(new TrayConfig
+                {
+                    Id = "TrayA",                    // 上料盘
+                    Rows = 5,
+                    Columns = 6,
+                    CellWidth = 28,
+                    CellHeight = 28,
+                    OriginX = 0,
+                    OriginY = 0
+                });
+
+                trays.AddTray(new TrayConfig
+                {
+                    Id = "TrayB",                    // 下料盘
+                    Rows = 4,
+                    Columns = 8,
+                    CellWidth = 24,
+                    CellHeight = 24,
+                    OriginX = 0,                   // 机械坐标原点可以不同
+                    OriginY = 0
+                });
+
+                trays.AddTray(new TrayConfig
+                {
+                    Id = "TrayC",                    // NG 盘
+                    Rows = 3,
+                    Columns = 3,
+                    CellWidth = 24,
+                    CellHeight = 24,
+                    OriginX = 0,
+                    OriginY = 0
+                });
+            }
+
+
+
             // 压力监控：登记为设备（启动后台自动连接）
             //var pressure = s.Resolve<DM.InstrumentLib.Instruments.PressureSensor.PressureMonitorService>();
             //devices.Register(pressure);
@@ -62,7 +104,7 @@ namespace Customer.X.Pack
             //});
 
             // 状态栏视图
-           // rm.RegisterViewWithRegion("ShellStatusRegion", typeof(DM.InstrumentLib.Instruments.PressureSensor.PressureStatusView));
+            // rm.RegisterViewWithRegion("ShellStatusRegion", typeof(DM.InstrumentLib.Instruments.PressureSensor.PressureStatusView));
 
         }
     }

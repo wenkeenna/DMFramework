@@ -131,7 +131,7 @@
       <DependentUpon>ReadPowerEditorView.xaml</DependentUpon>
     </Compile>
     <Compile Include="ReadPowerTaskType.cs" />
-    <Compile Include="XDockLayout.cs" />
+    <Compile Include="DockLayout\XDockLayout.cs" />
     <Page Include="MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
@@ -214,6 +214,10 @@
     <ProjectReference Include="..\DM.Shell\DM.Shell.csproj">
       <Project>{80ff8fe9-ae86-43fe-9685-2800e69bcd63}</Project>
       <Name>DM.Shell</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DM.TrayMap\DM.TrayMap.csproj">
+      <Project>{75b25530-52dc-402b-9851-a876fa2f7a8c}</Project>
+      <Name>DM.TrayMap</Name>
     </ProjectReference>
     <ProjectReference Include="..\DM.UI\DM.UI.csproj">
       <Project>{f8e6927b-bb1e-4455-aeb5-3e8717ece028}</Project>

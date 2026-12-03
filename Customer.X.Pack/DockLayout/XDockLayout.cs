@@ -15,8 +15,7 @@ namespace Customer.X.Pack.DockLayout
         {
             new DockPanelSpec { Id = "tasks",  Title = "任务列表", Region = "TaskListRegion",     Side = DockSide.Left,   Size = 440, CanClose = false },
 
-            new DockPanelSpec { Id = "plot_1",   Title = "耦合1",     Region = "PlotRegion_1",         Side = DockSide.Center },
-            new DockPanelSpec { Id = "plot_2",   Title = "耦合2",     Region = "PlotRegion_2",         Side = DockSide.Center },
+        
 
             new DockPanelSpec { Id = "manual", Title = "手动",     Region = "ManualMotionRegion", Side = DockSide.Right,  Size = 520, Order = 1 },
 
@@ -27,7 +26,17 @@ namespace Customer.X.Pack.DockLayout
             new DockPanelSpec { Id = "machinecontrol",    Title = "整机控制",     Region = "MachineControlRegion",          Side = DockSide.Bottom, Size = 190 },
 
             new DockPanelSpec { Id="scan1", Title="耦合曲线1", Region=ChartsModule.RegionOf("scan1"), Side=DockSide.Center },
-            new DockPanelSpec { Id="scan2", Title="耦合曲线2", Region=ChartsModule.RegionOf("scan2"), Side=DockSide.Center }
+            new DockPanelSpec { Id="scan2", Title="耦合曲线2", Region=ChartsModule.RegionOf("scan2"), Side=DockSide.Center },
+
+            new DockPanelSpec
+            {
+                Id = "tray",
+                Title = "托盘",
+                Region = "TrayRegion",
+                Side = DockSide.Right,     // 或 DockSide.Center 作为主工作区
+                Size = 420,
+                Order = 4
+            }
         };
     }
 }
