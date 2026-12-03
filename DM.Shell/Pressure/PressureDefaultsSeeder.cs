@@ -18,6 +18,9 @@ namespace DM.Shell.Pressure
 
             if (!d.Contains("Pressure.采样周期"))
                 d.Set("Pressure.采样周期", 100, DataScope.Machine);
+
+            if (!d.Contains("Pressure.采样周期"))
+                d.Set("Pressure.采样周期", 100, DataScope.Machine);
         }
     }
 }

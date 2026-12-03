@@ -39,6 +39,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DM.LicenseIssuer", "DM.Lice
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DM.InstrumentLib", "DM.InstrumentLib\DM.InstrumentLib.csproj", "{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DM.Charts", "DM.Charts\DM.Charts.csproj", "{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -191,6 +193,14 @@ Global
 		{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}.Release|Any CPU.Build.0 = Release|Any CPU
 		{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}.Release|x64.ActiveCfg = Release|Any CPU
 		{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}.Release|x64.Build.0 = Release|Any CPU
+		{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}.Debug|x64.Build.0 = Debug|Any CPU
+		{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}.Release|x64.ActiveCfg = Release|Any CPU
+		{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}.Release|x64.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

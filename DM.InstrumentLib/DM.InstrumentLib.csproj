@@ -104,6 +104,8 @@
       <DependentUpon>PressureStatusView.xaml</DependentUpon>
     </Compile>
     <Compile Include="Instruments\PressureSensor\PressureStatusViewModel.cs" />
+    <Compile Include="Instruments\PressureSensor\SDK\Ad8622Client.cs" />
+    <Compile Include="Instruments\PressureSensor\SDK\PCIE8622_64.cs" />
     <Compile Include="Properties\AssemblyInfo.cs">
       <SubType>Code</SubType>
     </Compile>

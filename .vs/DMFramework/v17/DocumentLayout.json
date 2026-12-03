@@ -3,196 +3,76 @@
   "WorkspaceRootPath": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\customerxpackmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\customerxpackmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.shell\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|solutionrelative:dm.shell\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\docklayout\\xdocklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\docklayout\\xdocklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.shell\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|solutionrelative:dm.shell\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\charts\\xchartprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\charts\\xchartprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.shell\\pressure\\pressuremodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|solutionrelative:dm.shell\\pressure\\pressuremodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\readpowertasktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\readpowertasktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.shell\\pressure\\pressuredefaultsseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|solutionrelative:dm.shell\\pressure\\pressuredefaultsseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\readpowereditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\readpowereditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\instruments\\pressuresensor\\pressurestatusviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\instruments\\pressuresensor\\pressurestatusviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\readpowereditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\readpowereditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\instruments\\pressuresensor\\pressurestatusview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\instruments\\pressuresensor\\pressurestatusview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\powermeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\powermeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\instruments\\pressuresensor\\pressuremonitorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\instruments\\pressuresensor\\pressuremonitorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\pmcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\pmcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4383560A-776C-4758-A092-6F0134C7884F}|DM.Core\\DM.Core.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.core\\common\\common.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4383560A-776C-4758-A092-6F0134C7884F}|DM.Core\\DM.Core.csproj|solutionrelative:dm.core\\common\\common.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\core\\ipressuremonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\core\\ipressuremonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\instruments\\pressuresensor\\pressuresensordriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\instruments\\pressuresensor\\pressuresensordriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\customerxpackmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\customerxpackmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.shell\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|solutionrelative:dm.shell\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\instruments\\xinstruments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\instruments\\xinstruments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\instruments\\keysightb2900\\keysightb2900view.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\instruments\\keysightb2900\\keysightb2900view.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.charts\\chartview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|solutionrelative:dm.charts\\chartview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\sequence\\machinecontrolview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\sequence\\machinecontrolview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.charts\\chartview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|solutionrelative:dm.charts\\chartview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8E6927B-BB1E-4455-AEB5-3E8717ECE028}|DM.UI\\DM.UI.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.ui\\themes\\styles\\buttons.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F8E6927B-BB1E-4455-AEB5-3E8717ECE028}|DM.UI\\DM.UI.csproj|solutionrelative:dm.ui\\themes\\styles\\buttons.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.charts\\chartsmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|solutionrelative:dm.charts\\chartsmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8E6927B-BB1E-4455-AEB5-3E8717ECE028}|DM.UI\\DM.UI.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.ui\\converters\\doubleconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8E6927B-BB1E-4455-AEB5-3E8717ECE028}|DM.UI\\DM.UI.csproj|solutionrelative:dm.ui\\converters\\doubleconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.charts\\chartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|solutionrelative:dm.charts\\chartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\module\\motionmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\module\\motionmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.charts\\chartregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|solutionrelative:dm.charts\\chartregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\xdocklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\xdocklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\manual\\views\\ioboardmonitorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\manual\\views\\ioboardmonitorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\manual\\views\\manualmotionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\manual\\views\\manualmotionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\taskeditors\\line2editorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\taskeditors\\line2editorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\taskeditors\\motioneditorstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\taskeditors\\motioneditorstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\taskeditors\\motioneditorviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\taskeditors\\motioneditorviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FB8829F-0DD1-4545-AFD8-D8F1146B1D3C}|DM.Process\\DM.Process.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.process\\editors\\probelaneeditor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{7FB8829F-0DD1-4545-AFD8-D8F1146B1D3C}|DM.Process\\DM.Process.csproj|solutionrelative:dm.process\\editors\\probelaneeditor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FB8829F-0DD1-4545-AFD8-D8F1146B1D3C}|DM.Process\\DM.Process.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.process\\editors\\glueeditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{7FB8829F-0DD1-4545-AFD8-D8F1146B1D3C}|DM.Process\\DM.Process.csproj|solutionrelative:dm.process\\editors\\glueeditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E3B01EC8-D408-4B51-9BA8-0027189CA578}|DM.Scripting.UI\\DM.Scripting.UI.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.scripting.ui\\views\\scripteditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{E3B01EC8-D408-4B51-9BA8-0027189CA578}|DM.Scripting.UI\\DM.Scripting.UI.csproj|solutionrelative:dm.scripting.ui\\views\\scripteditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E3833C3D-6F05-4194-9944-FEB6425E813A}|DM.Workbench\\DM.Workbench.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.workbench\\views\\tasktypepickerdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{E3833C3D-6F05-4194-9944-FEB6425E813A}|DM.Workbench\\DM.Workbench.csproj|solutionrelative:dm.workbench\\views\\tasktypepickerdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E3833C3D-6F05-4194-9944-FEB6425E813A}|DM.Workbench\\DM.Workbench.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.workbench\\views\\tasklistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{E3833C3D-6F05-4194-9944-FEB6425E813A}|DM.Workbench\\DM.Workbench.csproj|solutionrelative:dm.workbench\\views\\tasklistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E3833C3D-6F05-4194-9944-FEB6425E813A}|DM.Workbench\\DM.Workbench.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.workbench\\views\\taskeditdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{E3833C3D-6F05-4194-9944-FEB6425E813A}|DM.Workbench\\DM.Workbench.csproj|solutionrelative:dm.workbench\\views\\taskeditdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E3833C3D-6F05-4194-9944-FEB6425E813A}|DM.Workbench\\DM.Workbench.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.workbench\\views\\openprojectdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{E3833C3D-6F05-4194-9944-FEB6425E813A}|DM.Workbench\\DM.Workbench.csproj|solutionrelative:dm.workbench\\views\\openprojectdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E3833C3D-6F05-4194-9944-FEB6425E813A}|DM.Workbench\\DM.Workbench.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.workbench\\views\\newprojectdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{E3833C3D-6F05-4194-9944-FEB6425E813A}|DM.Workbench\\DM.Workbench.csproj|solutionrelative:dm.workbench\\views\\newprojectdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.shell\\views\\logpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|solutionrelative:dm.shell\\views\\logpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.shell\\views\\auditviewdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{80FF8FE9-AE86-43FE-9685-2800E69BCD63}|DM.Shell\\DM.Shell.csproj|solutionrelative:dm.shell\\views\\auditviewdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\taskeditors\\singleaxiseditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\taskeditors\\singleaxiseditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\taskeditors\\multiaxiseditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\taskeditors\\multiaxiseditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.motion\\taskeditors\\iosteplisteditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\taskeditors\\iosteplisteditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\taskeditors\\iophaseeditor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\taskeditors\\iophaseeditor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\taskeditors\\ioexecutioneditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\taskeditors\\ioexecutioneditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\manual\\views\\axisiomonitorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\manual\\views\\axisiomonitorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40E81073-BF91-4417-8E7B-3C2506D3ED60}|DM.Identity\\DM.Identity.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.identity\\views\\signindialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{40E81073-BF91-4417-8E7B-3C2506D3ED60}|DM.Identity\\DM.Identity.csproj|solutionrelative:dm.identity\\views\\signindialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40E81073-BF91-4417-8E7B-3C2506D3ED60}|DM.Identity\\DM.Identity.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.identity\\views\\accountmanagementdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{40E81073-BF91-4417-8E7B-3C2506D3ED60}|DM.Identity\\DM.Identity.csproj|solutionrelative:dm.identity\\views\\accountmanagementdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40E81073-BF91-4417-8E7B-3C2506D3ED60}|DM.Identity\\DM.Identity.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.identity\\views\\changepassworddialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{40E81073-BF91-4417-8E7B-3C2506D3ED60}|DM.Identity\\DM.Identity.csproj|solutionrelative:dm.identity\\views\\changepassworddialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\taskeditors\\ioactiondialogview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\taskeditors\\ioactiondialogview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\taskeditors\\ioactiondialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\taskeditors\\ioactiondialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8E6927B-BB1E-4455-AEB5-3E8717ECE028}|DM.UI\\DM.UI.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.ui\\controls\\convertpreviewpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F8E6927B-BB1E-4455-AEB5-3E8717ECE028}|DM.UI\\DM.UI.csproj|solutionrelative:dm.ui\\controls\\convertpreviewpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.motion\\taskeditors\\iophaseeditor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1480B3D-34EE-4FAD-8505-57C8DF7DFF09}|DM.Motion\\DM.Motion.csproj|solutionrelative:dm.motion\\taskeditors\\iophaseeditor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40E81073-BF91-4417-8E7B-3C2506D3ED60}|DM.Identity\\DM.Identity.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.identity\\viewmodels\\signindialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{40E81073-BF91-4417-8E7B-3C2506D3ED60}|DM.Identity\\DM.Identity.csproj|solutionrelative:dm.identity\\viewmodels\\signindialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.charts\\chartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}|DM.Charts\\DM.Charts.csproj|solutionrelative:dm.charts\\chartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -202,598 +82,237 @@
       "DocumentGroups": [
         {
           "DockedHeight": 88,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "PressureDefaultsSeeder.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\Pressure\\PressureDefaultsSeeder.cs",
-              "RelativeDocumentMoniker": "DM.Shell\\Pressure\\PressureDefaultsSeeder.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\Pressure\\PressureDefaultsSeeder.cs",
-              "RelativeToolTip": "DM.Shell\\Pressure\\PressureDefaultsSeeder.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T08:29:29.457Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "PressureModule.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\Pressure\\PressureModule.cs",
-              "RelativeDocumentMoniker": "DM.Shell\\Pressure\\PressureModule.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\Pressure\\PressureModule.cs",
-              "RelativeToolTip": "DM.Shell\\Pressure\\PressureModule.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T08:28:47.526Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Common.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Core\\Common\\Common.cs",
-              "RelativeDocumentMoniker": "DM.Core\\Common\\Common.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Core\\Common\\Common.cs",
-              "RelativeToolTip": "DM.Core\\Common\\Common.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T02:16:05.305Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\App.xaml.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\App.xaml.cs",
               "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\App.xaml.cs",
               "RelativeToolTip": "Customer.X.Pack\\App.xaml.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAiwEMAAABpAAAAAAAAAA==",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA7wCkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T08:01:07.384Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CustomerXPackModule.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\CustomerXPackModule.cs",
-              "RelativeDocumentMoniker": "Customer.X.Pack\\CustomerXPackModule.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\CustomerXPackModule.cs",
-              "RelativeToolTip": "Customer.X.Pack\\CustomerXPackModule.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAywEAAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T07:55:11.903Z",
+              "WhenOpened": "2026-12-03T06:32:12.112Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\App.xaml.cs",
-              "RelativeDocumentMoniker": "DM.Shell\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\App.xaml.cs",
-              "RelativeToolTip": "DM.Shell\\App.xaml.cs",
-              "ViewState": "AgIAAJQAAAAAAAAAAAAiwKIAAAAgAAAAAAAAAA==",
+              "Title": "XChartProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\Charts\\XChartProfile.cs",
+              "RelativeDocumentMoniker": "Customer.X.Pack\\Charts\\XChartProfile.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\Charts\\XChartProfile.cs",
+              "RelativeToolTip": "Customer.X.Pack\\Charts\\XChartProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T07:52:23.78Z",
+              "WhenOpened": "2026-12-03T06:31:24.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "XDockLayout.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\DockLayout\\XDockLayout.cs",
+              "RelativeDocumentMoniker": "Customer.X.Pack\\DockLayout\\XDockLayout.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\DockLayout\\XDockLayout.cs",
+              "RelativeToolTip": "Customer.X.Pack\\DockLayout\\XDockLayout.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T06:31:02.377Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\App.xaml",
-              "RelativeDocumentMoniker": "DM.Shell\\App.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\App.xaml",
-              "RelativeToolTip": "DM.Shell\\App.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T07:52:21.47Z",
+              "Title": "ReadPowerTaskType.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\ReadPowerTaskType.cs",
+              "RelativeDocumentMoniker": "Customer.X.Pack\\ReadPowerTaskType.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\ReadPowerTaskType.cs",
+              "RelativeToolTip": "Customer.X.Pack\\ReadPowerTaskType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T06:31:00.488Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "KeysightB2900View.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\KeysightB2900\\KeysightB2900View.xaml",
-              "RelativeDocumentMoniker": "DM.InstrumentLib\\Instruments\\KeysightB2900\\KeysightB2900View.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\KeysightB2900\\KeysightB2900View.xaml",
-              "RelativeToolTip": "DM.InstrumentLib\\Instruments\\KeysightB2900\\KeysightB2900View.xaml",
+              "DocumentIndex": 4,
+              "Title": "ReadPowerEditorView.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\ReadPowerEditorView.xaml",
+              "RelativeDocumentMoniker": "Customer.X.Pack\\ReadPowerEditorView.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\ReadPowerEditorView.xaml",
+              "RelativeToolTip": "Customer.X.Pack\\ReadPowerEditorView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T07:49:14.763Z",
+              "WhenOpened": "2026-12-03T06:30:57.722Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "PressureStatusView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\PressureSensor\\PressureStatusView.xaml",
-              "RelativeDocumentMoniker": "DM.InstrumentLib\\Instruments\\PressureSensor\\PressureStatusView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\PressureSensor\\PressureStatusView.xaml",
-              "RelativeToolTip": "DM.InstrumentLib\\Instruments\\PressureSensor\\PressureStatusView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T07:47:52.86Z",
+              "DocumentIndex": 5,
+              "Title": "ReadPowerEditor.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\ReadPowerEditor.cs",
+              "RelativeDocumentMoniker": "Customer.X.Pack\\ReadPowerEditor.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\ReadPowerEditor.cs",
+              "RelativeToolTip": "Customer.X.Pack\\ReadPowerEditor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T06:30:55.832Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "PressureStatusViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\PressureSensor\\PressureStatusViewModel.cs",
-              "RelativeDocumentMoniker": "DM.InstrumentLib\\Instruments\\PressureSensor\\PressureStatusViewModel.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\PressureSensor\\PressureStatusViewModel.cs",
-              "RelativeToolTip": "DM.InstrumentLib\\Instruments\\PressureSensor\\PressureStatusViewModel.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAAAwwHAAAAAFAAAAAAAAAA==",
+              "Title": "PowerMeter.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\PowerMeter.cs",
+              "RelativeDocumentMoniker": "Customer.X.Pack\\PowerMeter.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\PowerMeter.cs",
+              "RelativeToolTip": "Customer.X.Pack\\PowerMeter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T07:47:09.347Z",
+              "WhenOpened": "2026-12-03T06:30:54.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PmCommands.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\PmCommands.cs",
+              "RelativeDocumentMoniker": "Customer.X.Pack\\PmCommands.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\PmCommands.cs",
+              "RelativeToolTip": "Customer.X.Pack\\PmCommands.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T06:30:54.072Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "PressureMonitorService.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\PressureSensor\\PressureMonitorService.cs",
-              "RelativeDocumentMoniker": "DM.InstrumentLib\\Instruments\\PressureSensor\\PressureMonitorService.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\PressureSensor\\PressureMonitorService.cs",
-              "RelativeToolTip": "DM.InstrumentLib\\Instruments\\PressureSensor\\PressureMonitorService.cs",
-              "ViewState": "AgIAAFYAAAAAAAAAAAAqwBoBAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T07:45:47.756Z",
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\packages.config",
+              "RelativeDocumentMoniker": "Customer.X.Pack\\packages.config",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\packages.config",
+              "RelativeToolTip": "Customer.X.Pack\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-12-03T06:30:53.552Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "PressureSensorDriver.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\PressureSensor\\PressureSensorDriver.cs",
-              "RelativeDocumentMoniker": "DM.InstrumentLib\\Instruments\\PressureSensor\\PressureSensorDriver.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\PressureSensor\\PressureSensorDriver.cs",
-              "RelativeToolTip": "DM.InstrumentLib\\Instruments\\PressureSensor\\PressureSensorDriver.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAADgvxUAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T07:45:20.344Z",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Customer.X.Pack\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\MainWindow.xaml",
+              "RelativeToolTip": "Customer.X.Pack\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T06:30:52.307Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "IPressureMonitor.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Core\\IPressureMonitor.cs",
-              "RelativeDocumentMoniker": "DM.InstrumentLib\\Core\\IPressureMonitor.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Core\\IPressureMonitor.cs",
-              "RelativeToolTip": "DM.InstrumentLib\\Core\\IPressureMonitor.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAowCMAAAAZAAAAAAAAAA==",
+              "Title": "CustomerXPackModule.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\CustomerXPackModule.cs",
+              "RelativeDocumentMoniker": "Customer.X.Pack\\CustomerXPackModule.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\CustomerXPackModule.cs",
+              "RelativeToolTip": "Customer.X.Pack\\CustomerXPackModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T07:40:53.303Z",
+              "WhenOpened": "2026-12-03T06:30:39.639Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "DoubleConverter.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.UI\\Converters\\DoubleConverter.cs",
-              "RelativeDocumentMoniker": "DM.UI\\Converters\\DoubleConverter.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.UI\\Converters\\DoubleConverter.cs",
-              "RelativeToolTip": "DM.UI\\Converters\\DoubleConverter.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAZAAAAAAAAAA==",
+              "DocumentIndex": 11,
+              "Title": "XInstruments.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\Instruments\\XInstruments.cs",
+              "RelativeDocumentMoniker": "Customer.X.Pack\\Instruments\\XInstruments.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\Instruments\\XInstruments.cs",
+              "RelativeToolTip": "Customer.X.Pack\\Instruments\\XInstruments.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T02:57:29.259Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Buttons.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.UI\\Themes\\Styles\\Buttons.xaml",
-              "RelativeDocumentMoniker": "DM.UI\\Themes\\Styles\\Buttons.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.UI\\Themes\\Styles\\Buttons.xaml",
-              "RelativeToolTip": "DM.UI\\Themes\\Styles\\Buttons.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:40:54.432Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "MotionModule.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\Module\\MotionModule.cs",
-              "RelativeDocumentMoniker": "DM.Motion\\Module\\MotionModule.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\Module\\MotionModule.cs",
-              "RelativeToolTip": "DM.Motion\\Module\\MotionModule.cs",
-              "ViewState": "AgIAAEAAAAAAAAAAAAAowFoAAABUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T02:38:03.306Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "XDockLayout.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\XDockLayout.cs",
-              "RelativeDocumentMoniker": "Customer.X.Pack\\XDockLayout.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\XDockLayout.cs",
-              "RelativeToolTip": "Customer.X.Pack\\XDockLayout.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T02:37:34.893Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "ProbeLaneEditor.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Process\\Editors\\ProbeLaneEditor.xaml",
-              "RelativeDocumentMoniker": "DM.Process\\Editors\\ProbeLaneEditor.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Process\\Editors\\ProbeLaneEditor.xaml",
-              "RelativeToolTip": "DM.Process\\Editors\\ProbeLaneEditor.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:35:57.621Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "GlueEditorView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Process\\Editors\\GlueEditorView.xaml",
-              "RelativeDocumentMoniker": "DM.Process\\Editors\\GlueEditorView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Process\\Editors\\GlueEditorView.xaml",
-              "RelativeToolTip": "DM.Process\\Editors\\GlueEditorView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:35:54.346Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "TaskTypePickerDialog.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Workbench\\Views\\TaskTypePickerDialog.xaml",
-              "RelativeDocumentMoniker": "DM.Workbench\\Views\\TaskTypePickerDialog.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Workbench\\Views\\TaskTypePickerDialog.xaml",
-              "RelativeToolTip": "DM.Workbench\\Views\\TaskTypePickerDialog.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:35:32.636Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "TaskListView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Workbench\\Views\\TaskListView.xaml",
-              "RelativeDocumentMoniker": "DM.Workbench\\Views\\TaskListView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Workbench\\Views\\TaskListView.xaml",
-              "RelativeToolTip": "DM.Workbench\\Views\\TaskListView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:35:30.523Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "OpenProjectDialog.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Workbench\\Views\\OpenProjectDialog.xaml",
-              "RelativeDocumentMoniker": "DM.Workbench\\Views\\OpenProjectDialog.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Workbench\\Views\\OpenProjectDialog.xaml",
-              "RelativeToolTip": "DM.Workbench\\Views\\OpenProjectDialog.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:35:27.579Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "NewProjectDialog.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Workbench\\Views\\NewProjectDialog.xaml",
-              "RelativeDocumentMoniker": "DM.Workbench\\Views\\NewProjectDialog.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Workbench\\Views\\NewProjectDialog.xaml",
-              "RelativeToolTip": "DM.Workbench\\Views\\NewProjectDialog.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:35:25.82Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\Views\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "DM.Shell\\Views\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\Views\\MainWindow.xaml",
-              "RelativeToolTip": "DM.Shell\\Views\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:35:18.46Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "LogPanel.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\Views\\LogPanel.xaml",
-              "RelativeDocumentMoniker": "DM.Shell\\Views\\LogPanel.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\Views\\LogPanel.xaml",
-              "RelativeToolTip": "DM.Shell\\Views\\LogPanel.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:35:17.187Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "AuditViewDialog.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\Views\\AuditViewDialog.xaml",
-              "RelativeDocumentMoniker": "DM.Shell\\Views\\AuditViewDialog.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Shell\\Views\\AuditViewDialog.xaml",
-              "RelativeToolTip": "DM.Shell\\Views\\AuditViewDialog.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:35:15.678Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "AxisIoMonitorView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\Manual\\Views\\AxisIoMonitorView.xaml",
-              "RelativeDocumentMoniker": "DM.Motion\\Manual\\Views\\AxisIoMonitorView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\Manual\\Views\\AxisIoMonitorView.xaml",
-              "RelativeToolTip": "DM.Motion\\Manual\\Views\\AxisIoMonitorView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:33:31.281Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "IOBoardMonitorView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\Manual\\Views\\IOBoardMonitorView.xaml",
-              "RelativeDocumentMoniker": "DM.Motion\\Manual\\Views\\IOBoardMonitorView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\Manual\\Views\\IOBoardMonitorView.xaml",
-              "RelativeToolTip": "DM.Motion\\Manual\\Views\\IOBoardMonitorView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:33:30.052Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "IoActionDialogViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\IoActionDialogViewModel.cs",
-              "RelativeDocumentMoniker": "DM.Motion\\TaskEditors\\IoActionDialogViewModel.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\IoActionDialogViewModel.cs",
-              "RelativeToolTip": "DM.Motion\\TaskEditors\\IoActionDialogViewModel.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T02:30:34.259Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "TaskEditDialog.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Workbench\\Views\\TaskEditDialog.xaml",
-              "RelativeDocumentMoniker": "DM.Workbench\\Views\\TaskEditDialog.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Workbench\\Views\\TaskEditDialog.xaml",
-              "RelativeToolTip": "DM.Workbench\\Views\\TaskEditDialog.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:21:54.079Z",
+              "WhenOpened": "2026-12-03T06:30:25.984Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "MachineControlView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\Sequence\\MachineControlView.xaml",
-              "RelativeDocumentMoniker": "DM.Motion\\Sequence\\MachineControlView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\Sequence\\MachineControlView.xaml",
-              "RelativeToolTip": "DM.Motion\\Sequence\\MachineControlView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:21:31.41Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "ManualMotionView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\Manual\\Views\\ManualMotionView.xaml",
-              "RelativeDocumentMoniker": "DM.Motion\\Manual\\Views\\ManualMotionView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\Manual\\Views\\ManualMotionView.xaml",
-              "RelativeToolTip": "DM.Motion\\Manual\\Views\\ManualMotionView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:21:25.63Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "ScriptEditorView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Scripting.UI\\Views\\ScriptEditorView.xaml",
-              "RelativeDocumentMoniker": "DM.Scripting.UI\\Views\\ScriptEditorView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Scripting.UI\\Views\\ScriptEditorView.xaml",
-              "RelativeToolTip": "DM.Scripting.UI\\Views\\ScriptEditorView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:20:50.797Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "ConvertPreviewPanel.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.UI\\Controls\\ConvertPreviewPanel.xaml",
-              "RelativeDocumentMoniker": "DM.UI\\Controls\\ConvertPreviewPanel.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.UI\\Controls\\ConvertPreviewPanel.xaml",
-              "RelativeToolTip": "DM.UI\\Controls\\ConvertPreviewPanel.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:20:39.388Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Line2EditorView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\Line2EditorView.xaml",
-              "RelativeDocumentMoniker": "DM.Motion\\TaskEditors\\Line2EditorView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\Line2EditorView.xaml",
-              "RelativeToolTip": "DM.Motion\\TaskEditors\\Line2EditorView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:20:16.257Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "MultiAxisEditorView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\MultiAxisEditorView.xaml",
-              "RelativeDocumentMoniker": "DM.Motion\\TaskEditors\\MultiAxisEditorView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\MultiAxisEditorView.xaml",
-              "RelativeToolTip": "DM.Motion\\TaskEditors\\MultiAxisEditorView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:20:08.447Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "IoActionDialogView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\IoActionDialogView.xaml",
-              "RelativeDocumentMoniker": "DM.Motion\\TaskEditors\\IoActionDialogView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\IoActionDialogView.xaml",
-              "RelativeToolTip": "DM.Motion\\TaskEditors\\IoActionDialogView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:19:21.119Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "MotionEditorViewModels.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\MotionEditorViewModels.cs",
-              "RelativeDocumentMoniker": "DM.Motion\\TaskEditors\\MotionEditorViewModels.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\MotionEditorViewModels.cs",
-              "RelativeToolTip": "DM.Motion\\TaskEditors\\MotionEditorViewModels.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAIA5wDcAAAAZAAAAAAAAAA==",
+              "Title": "ChartsModule.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartsModule.cs",
+              "RelativeDocumentMoniker": "DM.Charts\\ChartsModule.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartsModule.cs",
+              "RelativeToolTip": "DM.Charts\\ChartsModule.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIA0wCYAAABPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T02:17:55.473Z",
+              "WhenOpened": "2026-12-03T06:20:55.782Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "SingleAxisEditorView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\SingleAxisEditorView.xaml",
-              "RelativeDocumentMoniker": "DM.Motion\\TaskEditors\\SingleAxisEditorView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\SingleAxisEditorView.xaml",
-              "RelativeToolTip": "DM.Motion\\TaskEditors\\SingleAxisEditorView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:17:44.765Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "MotionEditorStyles.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\MotionEditorStyles.xaml",
-              "RelativeDocumentMoniker": "DM.Motion\\TaskEditors\\MotionEditorStyles.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\MotionEditorStyles.xaml",
-              "RelativeToolTip": "DM.Motion\\TaskEditors\\MotionEditorStyles.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:17:43.191Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "IoPhaseEditor.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\IoPhaseEditor.xaml.cs",
-              "RelativeDocumentMoniker": "DM.Motion\\TaskEditors\\IoPhaseEditor.xaml.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\IoPhaseEditor.xaml.cs",
-              "RelativeToolTip": "DM.Motion\\TaskEditors\\IoPhaseEditor.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 13,
+              "Title": "ChartView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartView.xaml.cs",
+              "RelativeDocumentMoniker": "DM.Charts\\ChartView.xaml.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartView.xaml.cs",
+              "RelativeToolTip": "DM.Charts\\ChartView.xaml.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAuwGYAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T02:17:28.427Z",
+              "WhenOpened": "2026-12-03T06:17:24.639Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "IoPhaseEditor.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\IoPhaseEditor.xaml",
-              "RelativeDocumentMoniker": "DM.Motion\\TaskEditors\\IoPhaseEditor.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\IoPhaseEditor.xaml",
-              "RelativeToolTip": "DM.Motion\\TaskEditors\\IoPhaseEditor.xaml",
+              "DocumentIndex": 12,
+              "Title": "ChartView.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartView.xaml",
+              "RelativeDocumentMoniker": "DM.Charts\\ChartView.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartView.xaml",
+              "RelativeToolTip": "DM.Charts\\ChartView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:17:15.215Z",
+              "WhenOpened": "2026-12-03T06:13:38.27Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "IoExecutionEditorView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\IoExecutionEditorView.xaml",
-              "RelativeDocumentMoniker": "DM.Motion\\TaskEditors\\IoExecutionEditorView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\IoExecutionEditorView.xaml",
-              "RelativeToolTip": "DM.Motion\\TaskEditors\\IoExecutionEditorView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:17:00.398Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "ChangePasswordDialog.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Identity\\Views\\ChangePasswordDialog.xaml",
-              "RelativeDocumentMoniker": "DM.Identity\\Views\\ChangePasswordDialog.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Identity\\Views\\ChangePasswordDialog.xaml",
-              "RelativeToolTip": "DM.Identity\\Views\\ChangePasswordDialog.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T02:00:14.079Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "AccountManagementDialog.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Identity\\Views\\AccountManagementDialog.xaml",
-              "RelativeDocumentMoniker": "DM.Identity\\Views\\AccountManagementDialog.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Identity\\Views\\AccountManagementDialog.xaml",
-              "RelativeToolTip": "DM.Identity\\Views\\AccountManagementDialog.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T01:59:57.77Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "SignInDialogViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Identity\\ViewModels\\SignInDialogViewModel.cs",
-              "RelativeDocumentMoniker": "DM.Identity\\ViewModels\\SignInDialogViewModel.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Identity\\ViewModels\\SignInDialogViewModel.cs",
-              "RelativeToolTip": "DM.Identity\\ViewModels\\SignInDialogViewModel.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAZAAAAAAAAAA==",
+              "DocumentIndex": 17,
+              "Title": "ChartViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartViewModel.cs",
+              "RelativeDocumentMoniker": "DM.Charts\\ChartViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartViewModel.cs",
+              "RelativeToolTip": "DM.Charts\\ChartViewModel.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA4wEkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T01:57:51.729Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "SignInDialog.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Identity\\Views\\SignInDialog.xaml",
-              "RelativeDocumentMoniker": "DM.Identity\\Views\\SignInDialog.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Identity\\Views\\SignInDialog.xaml",
-              "RelativeToolTip": "DM.Identity\\Views\\SignInDialog.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T01:40:47.385Z",
+              "WhenOpened": "2026-12-03T06:11:53.532Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "IoStepListEditorView.xaml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\IoStepListEditorView.xaml",
-              "RelativeDocumentMoniker": "DM.Motion\\TaskEditors\\IoStepListEditorView.xaml",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Motion\\TaskEditors\\IoStepListEditorView.xaml",
-              "RelativeToolTip": "DM.Motion\\TaskEditors\\IoStepListEditorView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T01:31:58.335Z",
+              "DocumentIndex": 16,
+              "Title": "ChartRegistry.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartRegistry.cs",
+              "RelativeDocumentMoniker": "DM.Charts\\ChartRegistry.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartRegistry.cs",
+              "RelativeToolTip": "DM.Charts\\ChartRegistry.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA6wDQAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T06:11:07.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ChartService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartService.cs",
+              "RelativeDocumentMoniker": "DM.Charts\\ChartService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Charts\\ChartService.cs",
+              "RelativeToolTip": "DM.Charts\\ChartService.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAqwB0AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T06:10:17.094Z",
               "EditorCaption": ""
             }
           ]

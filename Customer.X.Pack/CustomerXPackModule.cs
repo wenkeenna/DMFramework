@@ -1,6 +1,4 @@
 ﻿using Customer.X.Pack.Instruments;
-using Customer.X.Pack.ViewModels;
-using Customer.X.Pack.Views;
 using DM.Core.Devices;
 using DM.Engine.Hosting;
 using DM.InstrumentLib.Core;
@@ -24,8 +22,7 @@ namespace Customer.X.Pack
             r.RegisterSingleton<ReadPowerTaskType>();
             r.RegisterForNavigation<ReadPowerEditorView, ReadPowerEditorViewModel>("ReadPowerEditorView");
 
-            // 源表面板
-            r.RegisterForNavigation<SmuPanelView, SmuPanelViewModel>("SmuPanelView");
+        
         }
 
         protected override void Attach(ModuleScope s)

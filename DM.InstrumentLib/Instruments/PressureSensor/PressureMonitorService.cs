@@ -60,7 +60,7 @@ namespace DM.InstrumentLib.Instruments.PressureSensor
             IAppLogger log)
         {
             _opt = machine.Get<PressureOptions>("Pressure") ?? new PressureOptions();
-            _driver = new PressureSensorDriver(_opt);
+            _driver = new PressureSensorDriver(_opt, events);
             _data = data;
             _events = events;
             _log = log;
@@ -120,7 +120,7 @@ namespace DM.InstrumentLib.Instruments.PressureSensor
         async Task IDeviceSession.DisconnectAsync()
         {
             await StopLoopAsync();
-            _driver.Close();
+           await _driver.CloseAsync();
             IsConnected = false;
         }
 
@@ -233,15 +233,23 @@ namespace DM.InstrumentLib.Instruments.PressureSensor
         {
             double t = Threshold;
 
-            bool over =
+            bool overByAvg =
                 Math.Abs(s.LeftX) >= t || Math.Abs(s.LeftY) >= t || Math.Abs(s.LeftZ) >= t ||
                 Math.Abs(s.RightX) >= t || Math.Abs(s.RightY) >= t || Math.Abs(s.RightZ) >= t;
+
+            // ★ 平均值没超，但窗口内出现过冲击 → 也算超限
+            bool overByPeak = s.PeakAbs >= t;
+
+            bool over = overByAvg || overByPeak;
 
             if (over && !IsAlarmActive)
             {
                 IsAlarmActive = true;
 
-                Log(LogLevel.Error, "压力报警：" + Describe(s) + "（阈值 " + t.ToString("F4") + "）");
+                Log(LogLevel.Error,
+                    "压力报警（" + (overByPeak && !overByAvg ? "峰值" : "均值") + "）："
+                    + Describe(s) + " 峰值=" + s.PeakAbs.ToString("F4")
+                    + "（阈值 " + t.ToString("F4") + "）");
 
                 try
                 {

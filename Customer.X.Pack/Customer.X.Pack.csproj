@@ -119,6 +119,7 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
+    <Compile Include="Charts\XChartProfile.cs" />
     <Compile Include="CustomerXPackModule.cs" />
     <Compile Include="Instruments\XInstruments.cs" />
     <Compile Include="Motion\XLeadshineOptions.cs" />
@@ -130,10 +131,6 @@
       <DependentUpon>ReadPowerEditorView.xaml</DependentUpon>
     </Compile>
     <Compile Include="ReadPowerTaskType.cs" />
-    <Compile Include="ViewModels\SmuPanelViewModel.cs" />
-    <Compile Include="Views\SmuPanelView.xaml.cs">
-      <DependentUpon>SmuPanelView.xaml</DependentUpon>
-    </Compile>
     <Compile Include="XDockLayout.cs" />
     <Page Include="MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
@@ -148,10 +145,6 @@
       <SubType>Code</SubType>
     </Compile>
     <Page Include="ReadPowerEditorView.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Views\SmuPanelView.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
@@ -186,6 +179,10 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\DM.Charts\DM.Charts.csproj">
+      <Project>{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}</Project>
+      <Name>DM.Charts</Name>
+    </ProjectReference>
     <ProjectReference Include="..\DM.Core\DM.Core.csproj">
       <Project>{4383560a-776c-4758-a092-6f0134c7884f}</Project>
       <Name>DM.Core</Name>

@@ -105,5 +105,8 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pa
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\obj\x64\Debug\Customer.X.Pack.pdb
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Debug\DM.InstrumentLib.dll
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Debug\DM.InstrumentLib.pdb
-C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\obj\x64\Debug\Views\SmuPanelView.g.cs
-C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\obj\x64\Debug\Views\SmuPanelView.baml
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Debug\DM.Charts.dll
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Debug\ScottPlot.WPF.dll
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Debug\ScottPlot.dll
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Debug\DM.Charts.pdb
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Debug\ScottPlot.xml

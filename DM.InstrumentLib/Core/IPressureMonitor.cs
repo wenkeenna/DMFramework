@@ -20,6 +20,9 @@ namespace DM.InstrumentLib.Core
 
         public double GlueZ { get; set; }
 
+        /// <summary>窗口内 6 个监测通道的最大偏差（已去零点），用于捕捉瞬时冲击。</summary>
+        public double PeakAbs { get; set; }
+
         public DateTime LastUpdatedLocal { get; set; }
     }
 
@@ -34,6 +37,12 @@ namespace DM.InstrumentLib.Core
 
         /// <summary>快照刷新周期（毫秒）。</summary>
         public int PollMs { get; set; } = 100;
+
+        /// <summary>平均组数：0 = 用满一次读到的全部组（约 90 组）。</summary>
+        public int AverageGroups { get; set; } = 0;
+
+        /// <summary>采集卡逻辑 ID（一台机器两张卡时区分）。</summary>
+        public int DeviceIndex { get; set; } = 0;
     }
 
     /// <summary>压力监控契约：界面只依赖它，不依赖具体驱动。</summary>

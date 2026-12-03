@@ -1,4 +1,6 @@
 ﻿using DM.InstrumentLib.Core;
+using DM.InstrumentLib.Instruments.PressureSensor.SDK;
+using Prism.Events;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,23 +10,31 @@ using System.Threading.Tasks;
 namespace DM.InstrumentLib.Instruments.PressureSensor
 {
     /// <summary>
-    /// 压电/应变式压力采集驱动。
-    /// 目前 SIM 模式可跑；接真卡时把 AD8622 的调用填进 ReadCore。
+    /// 压力采集驱动：
+    /// - Mode = "SIM"    → 内置仿真（开发/无卡时用）
+    /// - Mode = "AD8622" → 真实 PCIE8622 采集卡
     /// </summary>
     public sealed class PressureSensorDriver : IDisposable
     {
         private readonly PressureOptions _opt;
+        private readonly IEventAggregator _events;
         private readonly Random _rnd = new Random(20251202);
+
+        private Ad8622Client _client;
         private double _phase;
         private bool _opened;
         private bool _simulation;
 
-        public PressureSensorDriver(PressureOptions options)
+        public PressureSensorDriver(PressureOptions options, IEventAggregator events)
         {
             _opt = options ?? new PressureOptions();
+            _events = events;
         }
 
         public bool IsOpen => _opened;
+
+        /// <summary>最近一次打开/读取失败的原因。</summary>
+        public string LastError { get; private set; } = "";
 
         public bool Open()
         {
@@ -38,17 +48,45 @@ namespace DM.InstrumentLib.Instruments.PressureSensor
                 return true;
             }
 
-            // ───── 真卡 AD8622 ─────
-            // 1) 把 E:\DM.Framework\DM.Framework.Instrument\SDK\PCIE8622_64.cs
-            //    和 Protocols\Ad8622\Ad8622Client.cs 复制到本项目
-            // 2) 在这里 new Ad8622Client(...) 并 Init(...)
-            // 3) ReadCore 里改成读取 client 的 LeftX..GlueZ
-            throw new NotSupportedException(
-                "压力采集卡模式尚未接入（Mode=" + _opt.Mode + "）。请先移植 Ad8622Client，或把 machine.json 的 Pressure.Mode 改成 \"SIM\"。");
+            try
+            {
+                _client = new Ad8622Client
+                {
+                    DeviceIndex = _opt.DeviceIndex,
+                    AverageGroups = _opt.AverageGroups
+                };
+
+                if (!_client.Init(_events))
+                {
+                    LastError = _client.LastError;
+                    _client.Dispose();
+                    _client = null;
+                    return false;
+                }
+
+                _opened = true;
+                return true;
+            }
+            catch (Exception ex)
+            {
+                LastError = "打开采集卡异常：" + ex.Message;
+                try { _client?.Dispose(); } catch (Exception) { }
+                _client = null;
+                return false;
+            }
         }
 
-        public void Close()
+        public async Task CloseAsync()
         {
+            if (_client != null)
+            {
+                try { await _client.CloseAsync(); }
+                catch (Exception ex) { LastError = "关闭采集卡异常：" + ex.Message; }
+
+                try { _client.Dispose(); } catch (Exception) { }
+                _client = null;
+            }
+
             _opened = false;
         }
 
@@ -60,43 +98,67 @@ namespace DM.InstrumentLib.Instruments.PressureSensor
 
             try
             {
-                snapshot = ReadCore();
-                return snapshot != null;
+                if (_simulation)
+                {
+                    snapshot = Simulate();
+                    return snapshot != null;
+                }
+
+                if (_client == null || !_client.Status)
+                {
+                    LastError = _client == null ? "采集卡未初始化" : _client.LastError;
+                    return false;
+                }
+
+                snapshot = new PressureSnapshot
+                {
+                    LeftX = _client.LeftX,
+                    LeftY = _client.LeftY,
+                    LeftZ = _client.LeftZ,
+
+                    RightX = _client.RightX,
+                    RightY = _client.RightY,
+                    RightZ = _client.RightZ,
+
+                    GlueZ = _client.GlueZ,
+
+                    PeakAbs = _client.PeakAbs,
+                    LastUpdatedLocal = DateTime.Now
+                };
+
+                return true;
             }
-            catch (Exception)
+            catch (Exception ex)
             {
+                LastError = "读取异常：" + ex.Message;
                 return false;
             }
         }
 
-        private PressureSnapshot ReadCore()
+        private PressureSnapshot Simulate()
         {
-            if (_simulation)
+            _phase += 0.05;
+            double a = Math.Sin(_phase) * 0.08 + (_rnd.NextDouble() - 0.5) * 0.004;
+
+            return new PressureSnapshot
             {
-                // 慢速正弦 + 小噪声，方便在状态栏/曲线上看到变化
-                _phase += 0.05;
-                double a = Math.Sin(_phase) * 0.08 + (_rnd.NextDouble() - 0.5) * 0.004;
-
-                return new PressureSnapshot
-                {
-                    LeftX = a,
-                    LeftY = a * 0.8,
-                    LeftZ = a * 0.6,
-                    RightX = -a,
-                    RightY = -a * 0.8,
-                    RightZ = -a * 0.6,
-                    GlueZ = a * 0.3,
-                    LastUpdatedLocal = DateTime.Now
-                };
-            }
-
-            // 真卡：接 Ad8622Client 后在这里返回真实值
-            return null;
+                LeftX = a,
+                LeftY = a * 0.8,
+                LeftZ = a * 0.6,
+                RightX = -a,
+                RightY = -a * 0.8,
+                RightZ = -a * 0.6,
+                GlueZ = a * 0.3,
+                PeakAbs = Math.Abs(a) * 1.05,
+                LastUpdatedLocal = DateTime.Now
+            };
         }
 
         public void Dispose()
         {
-            Close();
+            try { _client?.Dispose(); } catch (Exception) { }
+            _client = null;
+            _opened = false;
         }
     }
 }

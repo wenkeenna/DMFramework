@@ -1,5 +1,8 @@
-﻿using Customer.X.Pack.Instruments;
+﻿using Customer.X.Pack.Charts;
+using Customer.X.Pack.Instruments;
 using Customer.X.Pack.Motion;
+using DM.Charts;
+using DM.Core.Charts;
 using DM.Core.Common;
 using DM.Core.Shell;
 using DM.Motion.Leadshine;
@@ -33,6 +36,8 @@ namespace Customer.X.Pack
             catalog.AddModule<LeadshineMotionModule>();     // 雷赛驱动，待实现
             catalog.AddModule<ProcessModule>();
             catalog.AddModule<CustomerXPackModule>();
+
+            catalog.AddModule<ChartsModule>();
         }
 
         /// <summary>所有落盘位置的根目录；其下 Config、Logs、Projects 自动创建。</summary>
@@ -66,6 +71,9 @@ namespace Customer.X.Pack
             //r.RegisterSingleton<DM.InstrumentLib.Core.IPressureMonitor>(
             //    c => c.Resolve<DM.InstrumentLib.Instruments.PressureSensor.PressureMonitorService>());
             //r.RegisterSingleton<DM.InstrumentLib.Instruments.PressureSensor.PressureStatusViewModel>();
+
+            r.RegisterSingleton<IChartProfile, XChartProfile>();
+
         }
 
      

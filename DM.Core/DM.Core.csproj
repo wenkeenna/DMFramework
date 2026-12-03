@@ -81,6 +81,7 @@
   <ItemGroup>
     <Compile Include="Actions\Actions.cs" />
     <Compile Include="Audit\Audit.cs" />
+    <Compile Include="Charts\Charts.cs" />
     <Compile Include="Common\Common.cs" />
     <Compile Include="Data\Data.cs" />
     <Compile Include="Data\IParameterPicker.cs" />
