@@ -30,13 +30,35 @@ namespace DM.Log
     {
         public LogFileSink(IEventAggregator events, AppPaths paths)
         {
-            Configure(paths.Logs);
+            Configure(paths);
             events.GetEvent<AppLogEvent>().Subscribe(Write, ThreadOption.PublisherThread, true);
         }
 
-        private static void Configure(string dir)
+        private static void Configure(AppPaths paths)
         {
-            Directory.CreateDirectory(dir);
+            Directory.CreateDirectory(paths.Logs);
+
+            // 给 NLog.config 里的 ${gdc:item=LogRoot} 用
+            GlobalDiagnosticsContext.Set("LogRoot", paths.Logs.Replace("\\", "/"));
+
+            string cfgPath = Path.Combine(paths.Config, "NLog.config");
+
+            if (File.Exists(cfgPath))
+            {
+                // autoReload="true" 只在从文件加载时生效
+                LogManager.Configuration = new XmlLoggingConfiguration(cfgPath);
+            }
+            else
+            {
+                FallbackConfigure(paths.Logs);
+            }
+
+            LogManager.ReconfigExistingLoggers();
+        }
+
+        /// <summary>没放 NLog.config 时的兜底，保证日志不会因为缺文件而丢失。</summary>
+        private static void FallbackConfigure(string dir)
+        {
             var file = new FileTarget("file")
             {
                 FileName = Path.Combine(dir, "app-${shortdate}.log"),
@@ -46,8 +68,12 @@ namespace DM.Log
                 MaxArchiveFiles = 60,
                 KeepFileOpen = true
             };
+
             var async = new AsyncTargetWrapper("async", file)
-            { QueueLimit = 10000, OverflowAction = AsyncTargetWrapperOverflowAction.Discard };
+            {
+                QueueLimit = 10000,
+                OverflowAction = AsyncTargetWrapperOverflowAction.Discard
+            };
 
             var cfg = new LoggingConfiguration();
             cfg.AddTarget(async);
