@@ -60,6 +60,9 @@ namespace DM.Core.Vision
         IReadOnlyList<string> GetProcessNames();
         Task<VisionResult> RunAsync(string processName, CancellationToken ct);
         Task<bool> SetRealtimeEnabledAsync(bool enabled, CancellationToken ct);
+
+        /// <summary>加载完成（成功或失败）都会触发。可能在任意线程，订阅方自行切 UI。</summary>
+        event EventHandler<VisionLoadEventArgs> Loaded;
     }
 
 

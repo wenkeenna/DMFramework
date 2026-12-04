@@ -4,7 +4,7 @@
 library
 C#
 .cs
-D:\项目\DMFramework\DM.Process\obj\x64\Release\
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Process\obj\x64\Release\
 DM.Process
 none
 false
@@ -13,7 +13,7 @@ TRACE
 31969364503
 
 17184407633
-241664032976
+241929128040
 Editors\GlueEditorView.xaml;Editors\ProbeLaneEditor.xaml;Editors\TouchProbeEditorView.xaml;
 
 False

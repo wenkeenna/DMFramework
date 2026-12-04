@@ -3,87 +3,111 @@
   "WorkspaceRootPath": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\instruments\\tcm1031\\tcm1031driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\instruments\\tcm1031\\tcm1031driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\instruments\\tcm1031\\tcm1031driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\instruments\\keithley2400\\keithley2400driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\instruments\\keithley2400\\keithley2400driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{135E305A-4560-4AFD-A58D-111C6F6B2B90}|DM.Vision.VisionMaster\\DM.Vision.VisionMaster.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.vision.visionmaster\\viewmodels\\visionprocessviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135E305A-4560-4AFD-A58D-111C6F6B2B90}|DM.Vision.VisionMaster\\DM.Vision.VisionMaster.csproj|solutionrelative:dm.vision.visionmaster\\viewmodels\\visionprocessviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\instruments\\keithley2400\\keithley2400view.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\instruments\\keithley2400\\keithley2400view.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{135E305A-4560-4AFD-A58D-111C6F6B2B90}|DM.Vision.VisionMaster\\DM.Vision.VisionMaster.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.vision.visionmaster\\viewmodels\\visionrealtimeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135E305A-4560-4AFD-A58D-111C6F6B2B90}|DM.Vision.VisionMaster\\DM.Vision.VisionMaster.csproj|solutionrelative:dm.vision.visionmaster\\viewmodels\\visionrealtimeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\docklayout\\xdocklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\docklayout\\xdocklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{135E305A-4560-4AFD-A58D-111C6F6B2B90}|DM.Vision.VisionMaster\\DM.Vision.VisionMaster.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.vision.visionmaster\\visionmastersolution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{135E305A-4560-4AFD-A58D-111C6F6B2B90}|DM.Vision.VisionMaster\\DM.Vision.VisionMaster.csproj|solutionrelative:dm.vision.visionmaster\\visionmastersolution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\customerxpackmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4383560A-776C-4758-A092-6F0134C7884F}|DM.Core\\DM.Core.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.core\\vision\\ivisionsolution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4383560A-776C-4758-A092-6F0134C7884F}|DM.Core\\DM.Core.csproj|solutionrelative:dm.core\\vision\\ivisionsolution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4383560A-776C-4758-A092-6F0134C7884F}|DM.Core\\DM.Core.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.core\\vision\\visionloadeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4383560A-776C-4758-A092-6F0134C7884F}|DM.Core\\DM.Core.csproj|solutionrelative:dm.core\\vision\\visionloadeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135E305A-4560-4AFD-A58D-111C6F6B2B90}|DM.Vision.VisionMaster\\DM.Vision.VisionMaster.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.vision.visionmaster\\views\\visionprocessview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{135E305A-4560-4AFD-A58D-111C6F6B2B90}|DM.Vision.VisionMaster\\DM.Vision.VisionMaster.csproj|solutionrelative:dm.vision.visionmaster\\views\\visionprocessview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135E305A-4560-4AFD-A58D-111C6F6B2B90}|DM.Vision.VisionMaster\\DM.Vision.VisionMaster.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.vision.visionmaster\\views\\visionrealtimeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{135E305A-4560-4AFD-A58D-111C6F6B2B90}|DM.Vision.VisionMaster\\DM.Vision.VisionMaster.csproj|solutionrelative:dm.vision.visionmaster\\views\\visionrealtimeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\customerxpackmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\customerxpackmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\instruments\\xinstruments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\instruments\\keithley2400\\keithley2400view.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\instruments\\keithley2400\\keithley2400view.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\docklayout\\xdocklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\docklayout\\xdocklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\instruments\\xinstruments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\instruments\\xinstruments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\instruments\\keysightb2900\\keysightb2900view.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\instruments\\keysightb2900\\keysightb2900view.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\instruments\\keysightb2900\\keysightb2900view.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\core\\instrumentservicebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\core\\instrumentservicebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\core\\instrumentservicebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\instruments\\instrumentdefaultsseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\instruments\\instrumentdefaultsseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\instruments\\instrumentdefaultsseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4383560A-776C-4758-A092-6F0134C7884F}|DM.Core\\DM.Core.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.core\\common\\common.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4383560A-776C-4758-A092-6F0134C7884F}|DM.Core\\DM.Core.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.core\\common\\common.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4383560A-776C-4758-A092-6F0134C7884F}|DM.Core\\DM.Core.csproj|solutionrelative:dm.core\\common\\common.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\instruments\\keithley2400\\keithley2400service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\instruments\\keithley2400\\keithley2400service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\instruments\\keithley2400\\keithley2400service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\core\\ismuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\core\\ismuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\core\\ismuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\core\\itcm1031service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\core\\itcm1031service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\core\\itcm1031service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\core\\lampchannelitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\core\\lampchannelitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\core\\lampchannelitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\core\\instrumentoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\core\\instrumentoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\core\\instrumentoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\core\\iinstrumentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\core\\iinstrumentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\core\\iinstrumentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\core\\iinstrumentinterlock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\core\\iinstrumentinterlock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\core\\iinstrumentinterlock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\core\\idc65lampservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\core\\idc65lampservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\core\\idc65lampservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\customer.x.pack\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\customer.x.pack\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42698A49-E97C-44C4-9E46-031BC1720614}|Customer.X.Pack\\Customer.X.Pack.csproj|solutionrelative:customer.x.pack\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.instrumentlib\\instruments\\tcm1031\\tcm1031service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.instrumentlib\\instruments\\tcm1031\\tcm1031service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5A383CBD-CFE9-4800-B2F9-09FA59C05E1B}|DM.InstrumentLib\\DM.InstrumentLib.csproj|solutionrelative:dm.instrumentlib\\instruments\\tcm1031\\tcm1031service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{84A5B8D3-1F6C-4717-9E34-B569659B2E88}|DM.Calibration\\DM.Calibration.csproj|c:\\users\\administrator\\downloads\\dmframework-main\\dmframework-main\\dm.calibration\\calibrationview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{84A5B8D3-1F6C-4717-9E34-B569659B2E88}|DM.Calibration\\DM.Calibration.csproj|C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\dm.calibration\\calibrationview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{84A5B8D3-1F6C-4717-9E34-B569659B2E88}|DM.Calibration\\DM.Calibration.csproj|solutionrelative:dm.calibration\\calibrationview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
@@ -94,11 +118,100 @@
       "DocumentGroups": [
         {
           "DockedHeight": 88,
-          "SelectedChildIndex": 20,
+          "SelectedChildIndex": 26,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IVisionSolution.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Core\\Vision\\IVisionSolution.cs",
+              "RelativeDocumentMoniker": "DM.Core\\Vision\\IVisionSolution.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Core\\Vision\\IVisionSolution.cs",
+              "RelativeToolTip": "DM.Core\\Vision\\IVisionSolution.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAEAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:10:06.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VisionLoadEventArgs.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Core\\Vision\\VisionLoadEventArgs.cs",
+              "RelativeDocumentMoniker": "DM.Core\\Vision\\VisionLoadEventArgs.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Core\\Vision\\VisionLoadEventArgs.cs",
+              "RelativeToolTip": "DM.Core\\Vision\\VisionLoadEventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:09:39.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VisionProcessView.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Vision.VisionMaster\\Views\\VisionProcessView.xaml",
+              "RelativeDocumentMoniker": "DM.Vision.VisionMaster\\Views\\VisionProcessView.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Vision.VisionMaster\\Views\\VisionProcessView.xaml",
+              "RelativeToolTip": "DM.Vision.VisionMaster\\Views\\VisionProcessView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T11:06:11.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VisionProcessViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Vision.VisionMaster\\ViewModels\\VisionProcessViewModel.cs",
+              "RelativeDocumentMoniker": "DM.Vision.VisionMaster\\ViewModels\\VisionProcessViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Vision.VisionMaster\\ViewModels\\VisionProcessViewModel.cs",
+              "RelativeToolTip": "DM.Vision.VisionMaster\\ViewModels\\VisionProcessViewModel.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAzwJEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:05:12.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VisionRealTimeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Vision.VisionMaster\\ViewModels\\VisionRealTimeViewModel.cs",
+              "RelativeDocumentMoniker": "DM.Vision.VisionMaster\\ViewModels\\VisionRealTimeViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Vision.VisionMaster\\ViewModels\\VisionRealTimeViewModel.cs",
+              "RelativeToolTip": "DM.Vision.VisionMaster\\ViewModels\\VisionRealTimeViewModel.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAxwIsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:03:12.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VisionRealTimeView.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Vision.VisionMaster\\Views\\VisionRealTimeView.xaml",
+              "RelativeDocumentMoniker": "DM.Vision.VisionMaster\\Views\\VisionRealTimeView.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Vision.VisionMaster\\Views\\VisionRealTimeView.xaml",
+              "RelativeToolTip": "DM.Vision.VisionMaster\\Views\\VisionRealTimeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T11:02:57.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "VisionMasterSolution.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Vision.VisionMaster\\VisionMasterSolution.cs",
+              "RelativeDocumentMoniker": "DM.Vision.VisionMaster\\VisionMasterSolution.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Vision.VisionMaster\\VisionMasterSolution.cs",
+              "RelativeToolTip": "DM.Vision.VisionMaster\\VisionMasterSolution.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAxwJUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:38:18.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "XDockLayout.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\DockLayout\\XDockLayout.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\DockLayout\\XDockLayout.cs",
@@ -106,36 +219,33 @@
               "RelativeToolTip": "Customer.X.Pack\\DockLayout\\XDockLayout.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAgwDgAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:46:00.881Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:46:00.881Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "KeysightB2900View.xaml",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\KeysightB2900\\KeysightB2900View.xaml",
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Instruments\\KeysightB2900\\KeysightB2900View.xaml",
               "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\KeysightB2900\\KeysightB2900View.xaml",
               "RelativeToolTip": "DM.InstrumentLib\\Instruments\\KeysightB2900\\KeysightB2900View.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-04T09:45:35.707Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:45:35.707Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 9,
               "Title": "Keithley2400View.xaml",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\Keithley2400\\Keithley2400View.xaml",
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Instruments\\Keithley2400\\Keithley2400View.xaml",
               "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\Keithley2400\\Keithley2400View.xaml",
               "RelativeToolTip": "DM.InstrumentLib\\Instruments\\Keithley2400\\Keithley2400View.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-04T09:45:16.239Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:45:16.239Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 13,
               "Title": "InstrumentServiceBase.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Core\\InstrumentServiceBase.cs",
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Core\\InstrumentServiceBase.cs",
@@ -143,12 +253,11 @@
               "RelativeToolTip": "DM.InstrumentLib\\Core\\InstrumentServiceBase.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAAACwAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:44:38.397Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:44:38.397Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 14,
               "Title": "InstrumentDefaultsSeeder.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\Instruments\\InstrumentDefaultsSeeder.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\Instruments\\InstrumentDefaultsSeeder.cs",
@@ -156,12 +265,11 @@
               "RelativeToolTip": "Customer.X.Pack\\Instruments\\InstrumentDefaultsSeeder.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:40:36.905Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:40:36.905Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "ISmuService.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Core\\ISmuService.cs",
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Core\\ISmuService.cs",
@@ -169,12 +277,11 @@
               "RelativeToolTip": "DM.InstrumentLib\\Core\\ISmuService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:36:18.967Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:36:18.967Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 18,
               "Title": "ITcm1031Service.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Core\\ITcm1031Service.cs",
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Core\\ITcm1031Service.cs",
@@ -182,12 +289,11 @@
               "RelativeToolTip": "DM.InstrumentLib\\Core\\ITcm1031Service.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:36:18.448Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:36:18.448Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 19,
               "Title": "LampChannelItem.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Core\\LampChannelItem.cs",
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Core\\LampChannelItem.cs",
@@ -195,12 +301,11 @@
               "RelativeToolTip": "DM.InstrumentLib\\Core\\LampChannelItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:36:16.453Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:36:16.453Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 20,
               "Title": "InstrumentOptions.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Core\\InstrumentOptions.cs",
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Core\\InstrumentOptions.cs",
@@ -208,12 +313,11 @@
               "RelativeToolTip": "DM.InstrumentLib\\Core\\InstrumentOptions.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:36:13.168Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:36:13.168Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "IInstrumentService.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Core\\IInstrumentService.cs",
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Core\\IInstrumentService.cs",
@@ -221,12 +325,11 @@
               "RelativeToolTip": "DM.InstrumentLib\\Core\\IInstrumentService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:36:10.26Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:36:10.26Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 22,
               "Title": "IInstrumentInterlock.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Core\\IInstrumentInterlock.cs",
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Core\\IInstrumentInterlock.cs",
@@ -234,12 +337,11 @@
               "RelativeToolTip": "DM.InstrumentLib\\Core\\IInstrumentInterlock.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:36:08.204Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:36:08.204Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 23,
               "Title": "IDc65LampService.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Core\\IDc65LampService.cs",
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Core\\IDc65LampService.cs",
@@ -247,12 +349,11 @@
               "RelativeToolTip": "DM.InstrumentLib\\Core\\IDc65LampService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:36:07.215Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:36:07.215Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 24,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\App.xaml.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\App.xaml.cs",
@@ -260,25 +361,23 @@
               "RelativeToolTip": "Customer.X.Pack\\App.xaml.cs",
               "ViewState": "AgIAADMAAAAAAAAAAAAywE0AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:30:47.239Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:30:47.239Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "CustomerXPackModule.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\CustomerXPackModule.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\CustomerXPackModule.cs",
               "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\CustomerXPackModule.cs",
               "RelativeToolTip": "Customer.X.Pack\\CustomerXPackModule.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAcwDkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADgAAAAAAAAAAAAqwFkAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:30:36.387Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:30:36.387Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 25,
               "Title": "Tcm1031Service.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\Tcm1031\\Tcm1031Service.cs",
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Instruments\\Tcm1031\\Tcm1031Service.cs",
@@ -286,12 +385,11 @@
               "RelativeToolTip": "DM.InstrumentLib\\Instruments\\Tcm1031\\Tcm1031Service.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:29:56.344Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:29:56.344Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
               "Title": "XInstruments.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\Customer.X.Pack\\Instruments\\XInstruments.cs",
               "RelativeDocumentMoniker": "Customer.X.Pack\\Instruments\\XInstruments.cs",
@@ -299,25 +397,11 @@
               "RelativeToolTip": "Customer.X.Pack\\Instruments\\XInstruments.cs",
               "ViewState": "AgIAABQAAAAAAAAAAIA+wDcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:29:16.921Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:29:16.921Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Keithley2400Driver.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\Keithley2400\\Keithley2400Driver.cs",
-              "RelativeDocumentMoniker": "DM.InstrumentLib\\Instruments\\Keithley2400\\Keithley2400Driver.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\Keithley2400\\Keithley2400Driver.cs",
-              "RelativeToolTip": "DM.InstrumentLib\\Instruments\\Keithley2400\\Keithley2400Driver.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAUwCwAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:02:15.607Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 15,
               "Title": "Common.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Core\\Common\\Common.cs",
               "RelativeDocumentMoniker": "DM.Core\\Common\\Common.cs",
@@ -325,12 +409,11 @@
               "RelativeToolTip": "DM.Core\\Common\\Common.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAABYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:01:59.395Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:01:59.395Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 16,
               "Title": "Keithley2400Service.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\Keithley2400\\Keithley2400Service.cs",
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Instruments\\Keithley2400\\Keithley2400Service.cs",
@@ -338,20 +421,18 @@
               "RelativeToolTip": "DM.InstrumentLib\\Instruments\\Keithley2400\\Keithley2400Service.cs",
               "ViewState": "AgIAACkAAAAAAAAAAAA7wBwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:28:43.272Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T09:28:43.272Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 26,
               "Title": "CalibrationView.xaml",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Calibration\\CalibrationView.xaml",
               "RelativeDocumentMoniker": "DM.Calibration\\CalibrationView.xaml",
               "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.Calibration\\CalibrationView.xaml",
               "RelativeToolTip": "DM.Calibration\\CalibrationView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-04T08:59:49.57Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T08:59:49.57Z"
             },
             {
               "$type": "Document",
@@ -361,7 +442,7 @@
               "RelativeDocumentMoniker": "DM.InstrumentLib\\Instruments\\Tcm1031\\Tcm1031Driver.cs",
               "ToolTip": "C:\\Users\\Administrator\\Downloads\\DMFramework-main\\DMFramework-main\\DM.InstrumentLib\\Instruments\\Tcm1031\\Tcm1031Driver.cs",
               "RelativeToolTip": "DM.InstrumentLib\\Instruments\\Tcm1031\\Tcm1031Driver.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T07:55:16.99Z",
               "EditorCaption": ""

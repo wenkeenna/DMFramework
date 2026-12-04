@@ -96,6 +96,7 @@
     <Compile Include="Shell\DockLayout.cs" />
     <Compile Include="TaskList\TaskList.cs" />
     <Compile Include="Vision\IVisionSolution.cs" />
+    <Compile Include="Vision\VisionLoadEventArgs.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />

@@ -1,0 +1,1929 @@
+2026-12-04 18:30:28.138 INFO  [47152] [CTimerProxy::Regitser@64] Register timer event,Handle[0],pUserData[00000230F0F0F9E0]
+
+2026-12-04 18:30:28.138 INFO  [47152] [CCommFactory::SetLogPath@83] set log---call register timer,timer id[0],this[00000230F0F0F9E0],pLogPath[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release\log\SDK],m_enumDefultLogLevel[2]
+
+2026-12-04 18:30:28.138 INFO  [47152] [CCommFactory::UpdateLogPath@236] current Path[C]
+
+2026-12-04 18:30:28.258 INFO  [47152] [CMemPool::CMemPool@23] index i[0]---size[1024]
+
+2026-12-04 18:30:28.258 INFO  [47152] [CMemPool::CMemPool@23] index i[1]---size[2048]
+
+2026-12-04 18:30:28.258 INFO  [47152] [CMemPool::CMemPool@23] index i[2]---size[10240]
+
+2026-12-04 18:30:28.258 INFO  [47152] [CMemPool::CMemPool@23] index i[3]---size[65536]
+
+2026-12-04 18:30:28.258 INFO  [47152] [CMemPool::CMemPool@23] index i[4]---size[524288]
+
+2026-12-04 18:30:28.258 INFO  [47152] [CMemPool::CMemPool@23] index i[5]---size[1048576]
+
+2026-12-04 18:30:28.258 INFO  [47152] [CMemPool::CMemPool@23] index i[6]---size[2097152]
+
+2026-12-04 18:30:28.259 INFO  [47152] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:30:28.259 INFO  [47152] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:30:28.259 INFO  [47152] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:30:28.259 INFO  [47152] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:30:28.259 INFO  [47152] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:30:28.259 INFO  [47152] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:30:28.259 INFO  [47152] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:30:28.259 INFO  [47152] [CMQCommBaseClient::BindPort@210] bind localip[127.0.0.1],port[65022]
+
+2026-12-04 18:30:28.259 INFO  [47152] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:30:28.259 INFO  [47152] [CMQCommBaseClient::BindPort@210] bind localip[127.0.0.1],port[65023]
+
+2026-12-04 18:30:28.259 INFO  [47152] [CMQCommRequire::Connect@211] want connect to server[tcp://127.0.0.1:5556],nConnTimeout[10000],client type[Require],m_dwSpliceSendBufSize[10240]
+
+2026-12-04 18:30:28.259 INFO  [47152] [CMQCommBaseClient::Connect@245] mq client type[5]---connect server[127.0.0.1:5556], nLoopTimes[2000],nConnTimeout[10000]
+
+2026-12-04 18:30:28.265 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.270 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.275 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.280 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.285 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.291 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.297 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.302 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.308 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.313 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.319 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.325 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.330 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.335 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.340 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.346 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.351 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.356 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.362 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.367 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.373 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.379 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.385 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.391 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.397 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.403 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.408 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.414 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.419 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.424 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.430 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.436 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.441 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.446 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.452 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.458 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.464 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.469 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.474 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.479 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.484 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.491 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.496 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.502 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.507 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.512 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.517 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.523 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.528 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.533 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.538 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.543 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.549 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.554 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.559 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.564 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.569 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.575 WARN  [47152] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EE0],error[10060]
+
+2026-12-04 18:30:28.575 INFO  [47152] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:30:28.575 INFO  [47152] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:5556] success,socket id[3808]-[0000000000000EE0],local ipaddr[127.0.0.1:65023],pIocp[00000230F0F84C20]
+
+2026-12-04 18:30:28.575 INFO  [47152] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[3808]
+
+2026-12-04 18:30:28.583 INFO  [47152] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3808],m_strServerAddr[tcp://127.0.0.1:5556]
+
+2026-12-04 18:30:28.583 INFO  [47152] [CTimerProxy::Regitser@64] Register timer event,Handle[1],pUserData[00000230E08FB0E0]
+
+2026-12-04 18:30:28.583 INFO  [47152] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[1],client[00000230E08FB0E0]---nClientType[5]
+
+2026-12-04 18:30:28.583 INFO  [47152] [CMQCommRequire::Connect@243] want connect to server[tcp://127.0.0.1:5556] succ,client type[Require]
+
+2026-12-04 18:30:29.403 INFO  [47152] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:64846],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:30:29.403 INFO  [47152] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:64846], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:30:29.415 INFO  [47152] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:30:29.415 INFO  [47152] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:64846] success,socket id[3568]-[0000000000000DF0],local ipaddr[127.0.0.1:65466],pIocp[00000230F0F84EC0]
+
+2026-12-04 18:30:29.415 INFO  [47152] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[3568]
+
+2026-12-04 18:30:29.415 INFO  [47152] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3568],m_strServerAddr[tcp://127.0.0.1:64846]
+
+2026-12-04 18:30:29.415 INFO  [47152] [CTimerProxy::Regitser@64] Register timer event,Handle[2],pUserData[00000230E742A150]
+
+2026-12-04 18:30:29.415 INFO  [47152] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[2],client[00000230E742A150]---nClientType[3]
+
+2026-12-04 18:30:29.415 INFO  [47152] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:64846],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:30:29.415 INFO  [47152] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:64848],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:30:29.415 INFO  [47152] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:64848], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:64848] success,socket id[4060]-[0000000000000FDC],local ipaddr[127.0.0.1:65471],pIocp[00000230F0F848A0]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[4060]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[4060],m_strServerAddr[tcp://127.0.0.1:64848]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CTimerProxy::Regitser@64] Register timer event,Handle[3],pUserData[00000230E742A370]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[3],client[00000230E742A370]---nClientType[3]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:64848],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:65441],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:65441], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:65441] success,socket id[4012]-[0000000000000FAC],local ipaddr[127.0.0.1:65475],pIocp[00000230F0F84A60]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[4012]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[4012],m_strServerAddr[tcp://127.0.0.1:65441]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CTimerProxy::Regitser@64] Register timer event,Handle[4],pUserData[00000230E74263B0]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[4],client[00000230E74263B0]---nClientType[3]
+
+2026-12-04 18:30:29.426 INFO  [47152] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:65441],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:30:29.437 INFO  [47152] [CMQCommRequire::Connect@211] want connect to server[tcp://127.0.0.1:64847],nConnTimeout[0],client type[Require],m_dwSpliceSendBufSize[10240]
+
+2026-12-04 18:30:29.437 INFO  [47152] [CMQCommBaseClient::Connect@245] mq client type[5]---connect server[127.0.0.1:64847], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:30:29.447 INFO  [47152] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:30:29.447 INFO  [47152] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:64847] success,socket id[3700]-[0000000000000E74],local ipaddr[127.0.0.1:65022],pIocp[00000230F0F84B40]
+
+2026-12-04 18:30:29.447 INFO  [47152] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[3700]
+
+2026-12-04 18:30:29.447 INFO  [47152] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3700],m_strServerAddr[tcp://127.0.0.1:64847]
+
+2026-12-04 18:30:29.447 INFO  [47152] [CTimerProxy::Regitser@64] Register timer event,Handle[5],pUserData[00000230E08FB330]
+
+2026-12-04 18:30:29.447 INFO  [47152] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[5],client[00000230E08FB330]---nClientType[5]
+
+2026-12-04 18:30:29.447 INFO  [47152] [CMQCommRequire::Connect@243] want connect to server[tcp://127.0.0.1:64847] succ,client type[Require]
+
+2026-12-04 18:30:29.449 INFO  [47152] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:30:29.449 INFO  [47152] [CMQCommPairClient::Connect@50] want to connect to server [tcp://127.0.0.1:65443],client type[PairC], connect timeout is[5000]ms,this[00000230F0978FD0]
+
+2026-12-04 18:30:29.449 INFO  [47152] [CMQCommBaseClient::Connect@245] mq client type[0]---connect server[127.0.0.1:65443], nLoopTimes[1000],nConnTimeout[5000]
+
+2026-12-04 18:30:29.450 INFO  [47152] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:30:29.450 INFO  [47152] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:65443] success,socket id[4136]-[0000000000001028],local ipaddr[127.0.0.1:65479],pIocp[00000230F12B41A0]
+
+2026-12-04 18:30:29.450 INFO  [47152] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[4136]
+
+2026-12-04 18:30:29.450 INFO  [47152] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[4136],m_strServerAddr[tcp://127.0.0.1:65443]
+
+2026-12-04 18:30:29.450 INFO  [47152] [CTimerProxy::Regitser@64] Register timer event,Handle[6],pUserData[00000230F0978FD0]
+
+2026-12-04 18:30:29.450 INFO  [47152] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[6],client[00000230F0978FD0]---nClientType[0]
+
+2026-12-04 18:30:29.450 INFO  [47152] [CMQCommPairClient::Connect@86] want to connect to server [tcp://127.0.0.1:65443],client type[PairC],send register cmd ret[0]
+
+2026-12-04 18:32:23.266 INFO  [32384] [CTimerProxy::Regitser@64] Register timer event,Handle[0],pUserData[00000250D0CB4B80]
+
+2026-12-04 18:32:23.266 INFO  [32384] [CCommFactory::SetLogPath@83] set log---call register timer,timer id[0],this[00000250D0CB4B80],pLogPath[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release\log\SDK],m_enumDefultLogLevel[2]
+
+2026-12-04 18:32:23.266 INFO  [32384] [CCommFactory::UpdateLogPath@236] current Path[C]
+
+2026-12-04 18:32:23.295 INFO  [32384] [CMemPool::CMemPool@23] index i[0]---size[1024]
+
+2026-12-04 18:32:23.295 INFO  [32384] [CMemPool::CMemPool@23] index i[1]---size[2048]
+
+2026-12-04 18:32:23.295 INFO  [32384] [CMemPool::CMemPool@23] index i[2]---size[10240]
+
+2026-12-04 18:32:23.295 INFO  [32384] [CMemPool::CMemPool@23] index i[3]---size[65536]
+
+2026-12-04 18:32:23.295 INFO  [32384] [CMemPool::CMemPool@23] index i[4]---size[524288]
+
+2026-12-04 18:32:23.295 INFO  [32384] [CMemPool::CMemPool@23] index i[5]---size[1048576]
+
+2026-12-04 18:32:23.295 INFO  [32384] [CMemPool::CMemPool@23] index i[6]---size[2097152]
+
+2026-12-04 18:32:23.296 INFO  [32384] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:32:23.296 INFO  [32384] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:32:23.296 INFO  [32384] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:32:23.296 INFO  [32384] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommBaseClient::BindPort@210] bind localip[127.0.0.1],port[62085]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommBaseClient::BindPort@210] bind localip[127.0.0.1],port[62086]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommRequire::Connect@211] want connect to server[tcp://127.0.0.1:5556],nConnTimeout[10000],client type[Require],m_dwSpliceSendBufSize[10240]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommBaseClient::Connect@245] mq client type[5]---connect server[127.0.0.1:5556], nLoopTimes[2000],nConnTimeout[10000]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:5556] success,socket id[3980]-[0000000000000F8C],local ipaddr[127.0.0.1:62086],pIocp[00000250D13214B0]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[3980]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3980],m_strServerAddr[tcp://127.0.0.1:5556]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CTimerProxy::Regitser@64] Register timer event,Handle[1],pUserData[00000250D1224790]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[1],client[00000250D1224790]---nClientType[5]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CMQCommRequire::Connect@243] want connect to server[tcp://127.0.0.1:5556] succ,client type[Require]
+
+2026-12-04 18:32:23.298 INFO  [32384] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:64846],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:32:23.298 INFO  [32384] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:64846], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:32:23.311 INFO  [32384] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:32:23.311 INFO  [32384] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:64846] success,socket id[4024]-[0000000000000FB8],local ipaddr[127.0.0.1:62087],pIocp[00000250D1321050]
+
+2026-12-04 18:32:23.311 INFO  [32384] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[4024]
+
+2026-12-04 18:32:23.311 INFO  [32384] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[4024],m_strServerAddr[tcp://127.0.0.1:64846]
+
+2026-12-04 18:32:23.311 INFO  [32384] [CTimerProxy::Regitser@64] Register timer event,Handle[2],pUserData[00000250D0F8EAD0]
+
+2026-12-04 18:32:23.311 INFO  [32384] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[2],client[00000250D0F8EAD0]---nClientType[3]
+
+2026-12-04 18:32:23.311 INFO  [32384] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:64846],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:32:23.311 INFO  [32384] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:64848],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:32:23.311 INFO  [32384] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:64848], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:64848] success,socket id[3996]-[0000000000000F9C],local ipaddr[127.0.0.1:62091],pIocp[00000250D1321130]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[3996]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3996],m_strServerAddr[tcp://127.0.0.1:64848]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CTimerProxy::Regitser@64] Register timer event,Handle[3],pUserData[00000250D0F8EF10]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[3],client[00000250D0F8EF10]---nClientType[3]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:64848],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:65441],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:65441], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:65441] success,socket id[3828]-[0000000000000EF4],local ipaddr[127.0.0.1:62092],pIocp[00000250D1321210]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[3828]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3828],m_strServerAddr[tcp://127.0.0.1:65441]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CTimerProxy::Regitser@64] Register timer event,Handle[4],pUserData[00000250D0F8F350]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[4],client[00000250D0F8F350]---nClientType[3]
+
+2026-12-04 18:32:23.324 INFO  [32384] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:65441],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:32:23.340 INFO  [32384] [CMQCommRequire::Connect@211] want connect to server[tcp://127.0.0.1:64847],nConnTimeout[0],client type[Require],m_dwSpliceSendBufSize[10240]
+
+2026-12-04 18:32:23.340 INFO  [32384] [CMQCommBaseClient::Connect@245] mq client type[5]---connect server[127.0.0.1:64847], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:32:23.341 INFO  [32384] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:32:23.341 INFO  [32384] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:64847] success,socket id[4032]-[0000000000000FC0],local ipaddr[127.0.0.1:62085],pIocp[00000250D13213D0]
+
+2026-12-04 18:32:23.341 INFO  [32384] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[4032]
+
+2026-12-04 18:32:23.341 INFO  [32384] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[4032],m_strServerAddr[tcp://127.0.0.1:64847]
+
+2026-12-04 18:32:23.341 INFO  [32384] [CTimerProxy::Regitser@64] Register timer event,Handle[5],pUserData[00000250D1224C30]
+
+2026-12-04 18:32:23.341 INFO  [32384] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[5],client[00000250D1224C30]---nClientType[5]
+
+2026-12-04 18:32:23.341 INFO  [32384] [CMQCommRequire::Connect@243] want connect to server[tcp://127.0.0.1:64847] succ,client type[Require]
+
+2026-12-04 18:32:23.343 INFO  [32384] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:32:23.343 INFO  [32384] [CMQCommPairClient::Connect@50] want to connect to server [tcp://127.0.0.1:65443],client type[PairC], connect timeout is[5000]ms,this[00000250D0ED4170]
+
+2026-12-04 18:32:23.343 INFO  [32384] [CMQCommBaseClient::Connect@245] mq client type[0]---connect server[127.0.0.1:65443], nLoopTimes[1000],nConnTimeout[5000]
+
+2026-12-04 18:32:23.353 INFO  [32384] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:32:23.353 INFO  [32384] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:65443] success,socket id[4112]-[0000000000001010],local ipaddr[127.0.0.1:62100],pIocp[00000250C712EB60]
+
+2026-12-04 18:32:23.353 INFO  [32384] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[4112]
+
+2026-12-04 18:32:23.353 INFO  [32384] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[4112],m_strServerAddr[tcp://127.0.0.1:65443]
+
+2026-12-04 18:32:23.353 INFO  [32384] [CTimerProxy::Regitser@64] Register timer event,Handle[6],pUserData[00000250D0ED4170]
+
+2026-12-04 18:32:23.353 INFO  [32384] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[6],client[00000250D0ED4170]---nClientType[0]
+
+2026-12-04 18:32:23.353 INFO  [32384] [CMQCommPairClient::Connect@86] want to connect to server [tcp://127.0.0.1:65443],client type[PairC],send register cmd ret[0]
+
+2026-12-04 18:34:37.526 INFO  [40264] [CTimerProxy::Regitser@64] Register timer event,Handle[0],pUserData[0000019D0479D1A0]
+
+2026-12-04 18:34:37.526 INFO  [40264] [CCommFactory::SetLogPath@83] set log---call register timer,timer id[0],this[0000019D0479D1A0],pLogPath[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release\log\SDK],m_enumDefultLogLevel[2]
+
+2026-12-04 18:34:37.526 INFO  [40264] [CCommFactory::UpdateLogPath@236] current Path[C]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMemPool::CMemPool@23] index i[0]---size[1024]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMemPool::CMemPool@23] index i[1]---size[2048]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMemPool::CMemPool@23] index i[2]---size[10240]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMemPool::CMemPool@23] index i[3]---size[65536]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMemPool::CMemPool@23] index i[4]---size[524288]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMemPool::CMemPool@23] index i[5]---size[1048576]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMemPool::CMemPool@23] index i[6]---size[2097152]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMQCommBaseClient::BindPort@210] bind localip[127.0.0.1],port[64664]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMQCommBaseClient::BindPort@210] bind localip[127.0.0.1],port[64665]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMQCommRequire::Connect@211] want connect to server[tcp://127.0.0.1:5556],nConnTimeout[10000],client type[Require],m_dwSpliceSendBufSize[10240]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CMQCommBaseClient::Connect@245] mq client type[5]---connect server[127.0.0.1:5556], nLoopTimes[2000],nConnTimeout[10000]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:5556] success,socket id[3816]-[0000000000000EE8],local ipaddr[127.0.0.1:64665],pIocp[0000019D782DA180]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[3816]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3816],m_strServerAddr[tcp://127.0.0.1:5556]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CTimerProxy::Regitser@64] Register timer event,Handle[1],pUserData[0000019D04A20100]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[1],client[0000019D04A20100]---nClientType[5]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CMQCommRequire::Connect@243] want connect to server[tcp://127.0.0.1:5556] succ,client type[Require]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:64846],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:34:37.574 INFO  [40264] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:64846], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:64846] success,socket id[3452]-[0000000000000D7C],local ipaddr[127.0.0.1:64667],pIocp[0000019D782D9700]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[3452]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3452],m_strServerAddr[tcp://127.0.0.1:64846]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CTimerProxy::Regitser@64] Register timer event,Handle[2],pUserData[0000019D04AFDA90]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[2],client[0000019D04AFDA90]---nClientType[3]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:64846],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:64848],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:64848], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:64848] success,socket id[3840]-[0000000000000F00],local ipaddr[127.0.0.1:64668],pIocp[0000019D782D90E0]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[3840]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3840],m_strServerAddr[tcp://127.0.0.1:64848]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CTimerProxy::Regitser@64] Register timer event,Handle[3],pUserData[0000019D04AFDCB0]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[3],client[0000019D04AFDCB0]---nClientType[3]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:64848],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:65441],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:34:37.584 INFO  [40264] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:65441], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:34:37.594 INFO  [40264] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:34:37.594 INFO  [40264] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:65441] success,socket id[3844]-[0000000000000F04],local ipaddr[127.0.0.1:64669],pIocp[0000019D782D9B60]
+
+2026-12-04 18:34:37.594 INFO  [40264] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[3844]
+
+2026-12-04 18:34:37.594 INFO  [40264] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3844],m_strServerAddr[tcp://127.0.0.1:65441]
+
+2026-12-04 18:34:37.594 INFO  [40264] [CTimerProxy::Regitser@64] Register timer event,Handle[4],pUserData[0000019D04B00D90]
+
+2026-12-04 18:34:37.594 INFO  [40264] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[4],client[0000019D04B00D90]---nClientType[3]
+
+2026-12-04 18:34:37.594 INFO  [40264] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:65441],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:34:37.614 INFO  [40264] [CMQCommRequire::Connect@211] want connect to server[tcp://127.0.0.1:64847],nConnTimeout[0],client type[Require],m_dwSpliceSendBufSize[10240]
+
+2026-12-04 18:34:37.614 INFO  [40264] [CMQCommBaseClient::Connect@245] mq client type[5]---connect server[127.0.0.1:64847], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:34:37.625 INFO  [40264] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:34:37.625 INFO  [40264] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:64847] success,socket id[3412]-[0000000000000D54],local ipaddr[127.0.0.1:64664],pIocp[0000019D782DA500]
+
+2026-12-04 18:34:37.625 INFO  [40264] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[3412]
+
+2026-12-04 18:34:37.625 INFO  [40264] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3412],m_strServerAddr[tcp://127.0.0.1:64847]
+
+2026-12-04 18:34:37.625 INFO  [40264] [CTimerProxy::Regitser@64] Register timer event,Handle[5],pUserData[0000019D04A20C90]
+
+2026-12-04 18:34:37.625 INFO  [40264] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[5],client[0000019D04A20C90]---nClientType[5]
+
+2026-12-04 18:34:37.625 INFO  [40264] [CMQCommRequire::Connect@243] want connect to server[tcp://127.0.0.1:64847] succ,client type[Require]
+
+2026-12-04 18:34:37.625 INFO  [40264] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:34:37.625 INFO  [40264] [CMQCommPairClient::Connect@50] want to connect to server [tcp://127.0.0.1:65443],client type[PairC], connect timeout is[5000]ms,this[0000019D04840C50]
+
+2026-12-04 18:34:37.625 INFO  [40264] [CMQCommBaseClient::Connect@245] mq client type[0]---connect server[127.0.0.1:65443], nLoopTimes[1000],nConnTimeout[5000]
+
+2026-12-04 18:34:37.635 INFO  [40264] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:34:37.635 INFO  [40264] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:65443] success,socket id[3952]-[0000000000000F70],local ipaddr[127.0.0.1:64670],pIocp[0000019D782D9C40]
+
+2026-12-04 18:34:37.635 INFO  [40264] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[3952]
+
+2026-12-04 18:34:37.635 INFO  [40264] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3952],m_strServerAddr[tcp://127.0.0.1:65443]
+
+2026-12-04 18:34:37.635 INFO  [40264] [CTimerProxy::Regitser@64] Register timer event,Handle[6],pUserData[0000019D04840C50]
+
+2026-12-04 18:34:37.635 INFO  [40264] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[6],client[0000019D04840C50]---nClientType[0]
+
+2026-12-04 18:34:37.635 INFO  [40264] [CMQCommPairClient::Connect@86] want to connect to server [tcp://127.0.0.1:65443],client type[PairC],send register cmd ret[0]
+
+2026-12-04 18:35:24.174 WARN  [48780] [CMemPool::PopMemFromPool@127] 222pop buffer from Pool,want buffer size[5031123]---Index[-1],this[0000019D71B5E790].pBufTemp[0000019D084B5040]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommRequire::Disconnect@252] call disconnect to server,socket id[3412]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3412]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[6],Reconnect Event id[7],--client[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[5],client[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CTimerProxy::Unregister@73] Unegister timer event,Handle[5]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CTimerProxy::Unregister@78] erase timer event,Handle[5] succ!!!
+
+2026-12-04 18:35:59.115 INFO  [46892] [CTimerProxy::Unregister@86] Unegister timer event,Handle[5]---end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommRequire::~CMQCommRequire@19] call ~CMQCommRequire,this[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommRequire::Disconnect@252] call disconnect to server,socket id[3412]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommRequire::~CMQCommRequire@21] call ~CMQCommRequire,this[0000019D04A20C90]---end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[0000019D04A20C90]xxxx
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000019D04A20C90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[0000019D04A20C90]---end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3840]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[2],Reconnect Event id[3],--client[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[3],client[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CTimerProxy::Unregister@73] Unegister timer event,Handle[3]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CTimerProxy::Unregister@78] erase timer event,Handle[3] succ!!!
+
+2026-12-04 18:35:59.115 INFO  [46892] [CTimerProxy::Unregister@86] Unegister timer event,Handle[3]---end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommSubject::~CMQCommSubject@19] call ~CMQCommSubject,this[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommSubject::~CMQCommSubject@22] call ~CMQCommSubject,this[0000019D04AFDCB0]---end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[0000019D04AFDCB0]xxxx
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000019D04AFDCB0]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[0000019D04AFDCB0]---end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3452]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[0],Reconnect Event id[1],--client[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[2],client[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CTimerProxy::Unregister@73] Unegister timer event,Handle[2]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CTimerProxy::Unregister@78] erase timer event,Handle[2] succ!!!
+
+2026-12-04 18:35:59.115 INFO  [46892] [CTimerProxy::Unregister@86] Unegister timer event,Handle[2]---end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommSubject::~CMQCommSubject@19] call ~CMQCommSubject,this[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommSubject::~CMQCommSubject@22] call ~CMQCommSubject,this[0000019D04AFDA90]---end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[0000019D04AFDA90]xxxx
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000019D04AFDA90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[0000019D04AFDA90]---end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04B00D90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04B00D90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3844]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[4],Reconnect Event id[5],--client[0000019D04B00D90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[4],client[0000019D04B00D90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CTimerProxy::Unregister@73] Unegister timer event,Handle[4]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CTimerProxy::Unregister@78] erase timer event,Handle[4] succ!!!
+
+2026-12-04 18:35:59.115 INFO  [46892] [CTimerProxy::Unregister@86] Unegister timer event,Handle[4]---end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommSubject::~CMQCommSubject@19] call ~CMQCommSubject,this[0000019D04B00D90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04B00D90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04B00D90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000019D04B00D90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000019D04B00D90]
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommSubject::~CMQCommSubject@22] call ~CMQCommSubject,this[0000019D04B00D90]---end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[0000019D04B00D90]
+
+2026-12-04 18:35:59.116 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[0000019D04B00D90]xxxx
+
+2026-12-04 18:35:59.116 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04B00D90]
+
+2026-12-04 18:35:59.116 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04B00D90]
+
+2026-12-04 18:35:59.116 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000019D04B00D90]
+
+2026-12-04 18:35:59.116 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000019D04B00D90]
+
+2026-12-04 18:35:59.116 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[0000019D04B00D90]---end
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommRequire::Disconnect@252] call disconnect to server,socket id[3816]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3816]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[8],Reconnect Event id[9],--client[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[1],client[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CTimerProxy::Unregister@73] Unegister timer event,Handle[1]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CTimerProxy::Unregister@78] erase timer event,Handle[1] succ!!!
+
+2026-12-04 18:35:59.123 INFO  [46892] [CTimerProxy::Unregister@86] Unegister timer event,Handle[1]---end
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommRequire::~CMQCommRequire@19] call ~CMQCommRequire,this[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommRequire::Disconnect@252] call disconnect to server,socket id[3816]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommRequire::~CMQCommRequire@21] call ~CMQCommRequire,this[0000019D04A20100]---end
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[0000019D04A20100]xxxx
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000019D04A20100]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[0000019D04A20100]---end
+
+2026-12-04 18:35:59.123 INFO  [6816] [CMQCommPairClient::DoSendDataInList@214] Exit DoSendDataInList thread,m_bCallConn[0],m_pIocp[0000019D782D9C40]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3952]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[10],Reconnect Event id[11],--client[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[6],client[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CTimerProxy::Unregister@73] Unegister timer event,Handle[6]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CTimerProxy::Unregister@78] erase timer event,Handle[6] succ!!!
+
+2026-12-04 18:35:59.123 INFO  [46892] [CTimerProxy::Unregister@86] Unegister timer event,Handle[6]---end
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommPairClient::~CMQCommPairClient@32] call ~CMQCommPairClient,this[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommPairClient::~CMQCommPairClient@45] call ~CMQCommPairClient,this[0000019D04840C50]--end
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[0000019D04840C50]xxxx
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000019D04840C50]
+
+2026-12-04 18:35:59.123 INFO  [46892] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[0000019D04840C50]---end
+
+2026-12-04 18:35:59.720 INFO  [46892] [CTimerProxy::Unregister@73] Unegister timer event,Handle[0]
+
+2026-12-04 18:35:59.720 INFO  [46892] [CTimerProxy::Unregister@78] erase timer event,Handle[0] succ!!!
+
+2026-12-04 18:35:59.720 INFO  [46892] [CTimerProxy::Unregister@86] Unegister timer event,Handle[0]---end
+
+2026-12-04 18:35:59.720 INFO  [46892] [CCommFactory::DeinitSpdLog@226] ------calll Spdlog_DeInit
+
+2026-12-04 18:37:15.374 INFO  [38292] [CTimerProxy::Regitser@64] Register timer event,Handle[0],pUserData[00000229CC159E10]
+
+2026-12-04 18:37:15.374 INFO  [38292] [CCommFactory::SetLogPath@83] set log---call register timer,timer id[0],this[00000229CC159E10],pLogPath[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release\log\SDK],m_enumDefultLogLevel[2]
+
+2026-12-04 18:37:15.374 INFO  [38292] [CCommFactory::UpdateLogPath@236] current Path[C]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMemPool::CMemPool@23] index i[0]---size[1024]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMemPool::CMemPool@23] index i[1]---size[2048]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMemPool::CMemPool@23] index i[2]---size[10240]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMemPool::CMemPool@23] index i[3]---size[65536]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMemPool::CMemPool@23] index i[4]---size[524288]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMemPool::CMemPool@23] index i[5]---size[1048576]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMemPool::CMemPool@23] index i[6]---size[2097152]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMQCommBaseClient::BindPort@210] bind localip[127.0.0.1],port[57145]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMQCommBaseClient::BindPort@210] bind localip[127.0.0.1],port[57146]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMQCommRequire::Connect@211] want connect to server[tcp://127.0.0.1:5556],nConnTimeout[10000],client type[Require],m_dwSpliceSendBufSize[10240]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CMQCommBaseClient::Connect@245] mq client type[5]---connect server[127.0.0.1:5556], nLoopTimes[2000],nConnTimeout[10000]
+
+2026-12-04 18:37:15.435 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.445 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.455 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.465 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.476 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.486 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.496 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.506 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.516 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.527 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.537 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.548 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.558 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.568 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.578 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.588 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.599 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.609 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.619 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.629 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.639 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.649 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.659 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.669 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.680 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.690 WARN  [38292] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000EB8],error[10060]
+
+2026-12-04 18:37:15.690 INFO  [38292] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:37:15.690 INFO  [38292] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:5556] success,socket id[3768]-[0000000000000EB8],local ipaddr[127.0.0.1:57146],pIocp[00000229CC1D47C0]
+
+2026-12-04 18:37:15.690 INFO  [38292] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[3768]
+
+2026-12-04 18:37:15.691 INFO  [38292] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3768],m_strServerAddr[tcp://127.0.0.1:5556]
+
+2026-12-04 18:37:15.691 INFO  [38292] [CTimerProxy::Regitser@64] Register timer event,Handle[1],pUserData[00000229CBD873E0]
+
+2026-12-04 18:37:15.691 INFO  [38292] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[1],client[00000229CBD873E0]---nClientType[5]
+
+2026-12-04 18:37:15.691 INFO  [38292] [CMQCommRequire::Connect@243] want connect to server[tcp://127.0.0.1:5556] succ,client type[Require]
+
+2026-12-04 18:37:16.015 INFO  [38292] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:57147],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:37:16.015 INFO  [38292] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:57147], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:57147] success,socket id[3804]-[0000000000000EDC],local ipaddr[127.0.0.1:57158],pIocp[00000229CC1D46E0]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[3804]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3804],m_strServerAddr[tcp://127.0.0.1:57147]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CTimerProxy::Regitser@64] Register timer event,Handle[2],pUserData[00000229CBC4B370]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[2],client[00000229CBC4B370]---nClientType[3]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:57147],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:57149],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:57149], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:57149] success,socket id[3784]-[0000000000000EC8],local ipaddr[127.0.0.1:57159],pIocp[00000229CC1D3F00]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[3784]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3784],m_strServerAddr[tcp://127.0.0.1:57149]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CTimerProxy::Regitser@64] Register timer event,Handle[3],pUserData[00000229CBC495B0]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[3],client[00000229CBC495B0]---nClientType[3]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:57149],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:57153],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:37:16.026 INFO  [38292] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:57153], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:37:16.046 INFO  [38292] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:37:16.046 INFO  [38292] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:57153] success,socket id[3808]-[0000000000000EE0],local ipaddr[127.0.0.1:57160],pIocp[00000229CC1D4520]
+
+2026-12-04 18:37:16.046 INFO  [38292] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[3808]
+
+2026-12-04 18:37:16.046 INFO  [38292] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3808],m_strServerAddr[tcp://127.0.0.1:57153]
+
+2026-12-04 18:37:16.046 INFO  [38292] [CTimerProxy::Regitser@64] Register timer event,Handle[4],pUserData[00000229CBC499F0]
+
+2026-12-04 18:37:16.046 INFO  [38292] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[4],client[00000229CBC499F0]---nClientType[3]
+
+2026-12-04 18:37:16.046 INFO  [38292] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:57153],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommRequire::Connect@211] want connect to server[tcp://127.0.0.1:57148],nConnTimeout[0],client type[Require],m_dwSpliceSendBufSize[10240]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::Connect@245] mq client type[5]---connect server[127.0.0.1:57148], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:57148] success,socket id[3464]-[0000000000000D88],local ipaddr[127.0.0.1:57145],pIocp[00000229CC1D41A0]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[3464]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3464],m_strServerAddr[tcp://127.0.0.1:57148]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CTimerProxy::Regitser@64] Register timer event,Handle[5],pUserData[00000229CBD863B0]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[5],client[00000229CBD863B0]---nClientType[5]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommRequire::Connect@243] want connect to server[tcp://127.0.0.1:57148] succ,client type[Require]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommPairClient::Connect@50] want to connect to server [tcp://127.0.0.1:57155],client type[PairC], connect timeout is[5000]ms,this[00000229CBC6CB40]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::Connect@245] mq client type[0]---connect server[127.0.0.1:57155], nLoopTimes[1000],nConnTimeout[5000]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:57155] success,socket id[3892]-[0000000000000F34],local ipaddr[127.0.0.1:57161],pIocp[00000229CC1D4440]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[3892]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3892],m_strServerAddr[tcp://127.0.0.1:57155]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CTimerProxy::Regitser@64] Register timer event,Handle[6],pUserData[00000229CBC6CB40]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[6],client[00000229CBC6CB40]---nClientType[0]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CMQCommPairClient::Connect@86] want to connect to server [tcp://127.0.0.1:57155],client type[PairC],send register cmd ret[0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommRequire::Disconnect@252] call disconnect to server,socket id[3464]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3464]
+
+2026-12-04 18:37:28.514 ERROR [30040] [pfnProcSocketExcpetion@70] Recv Connect Error 1236,Socket ID[3464]---[0000000000000D88]
+
+2026-12-04 18:37:28.514 INFO  [30040] [ProcConnExceptionCB@23] Recv PConnExceptionCB,pCommObj[00000229CBD863B0] error code[1236]
+
+2026-12-04 18:37:28.514 INFO  [30040] [CMQCommBaseClient::ProcessConnException@356] post connect exception ,pIocpTcp[00000229CC1D41A0],nErrCode[1236],this[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [30040] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[5],client[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [30040] [CTimerProxy::Unregister@73] Unegister timer event,Handle[5]
+
+2026-12-04 18:37:28.514 INFO  [30040] [CTimerProxy::Unregister@78] erase timer event,Handle[5] succ!!!
+
+2026-12-04 18:37:28.514 INFO  [30040] [CTimerProxy::Unregister@86] Unegister timer event,Handle[5]---end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[6],Reconnect Event id[7],--client[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommRequire::~CMQCommRequire@19] call ~CMQCommRequire,this[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommRequire::Disconnect@252] call disconnect to server,socket id[3464]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommRequire::~CMQCommRequire@21] call ~CMQCommRequire,this[00000229CBD863B0]---end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[00000229CBD863B0]xxxx
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBD863B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[00000229CBD863B0]---end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3784]
+
+2026-12-04 18:37:28.514 ERROR [30040] [pfnProcSocketExcpetion@70] Recv Connect Error 1236,Socket ID[3784]---[0000000000000EC8]
+
+2026-12-04 18:37:28.514 INFO  [30040] [ProcConnExceptionCB@23] Recv PConnExceptionCB,pCommObj[00000229CBC495B0] error code[1236]
+
+2026-12-04 18:37:28.514 INFO  [30040] [CMQCommBaseClient::ProcessConnException@356] post connect exception ,pIocpTcp[00000229CC1D3F00],nErrCode[1236],this[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [30040] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[3],client[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [30040] [CTimerProxy::Unregister@73] Unegister timer event,Handle[3]
+
+2026-12-04 18:37:28.514 INFO  [30040] [CTimerProxy::Unregister@78] erase timer event,Handle[3] succ!!!
+
+2026-12-04 18:37:28.514 INFO  [30040] [CTimerProxy::Unregister@86] Unegister timer event,Handle[3]---end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[2],Reconnect Event id[3],--client[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommSubject::~CMQCommSubject@19] call ~CMQCommSubject,this[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommSubject::~CMQCommSubject@22] call ~CMQCommSubject,this[00000229CBC495B0]---end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[00000229CBC495B0]xxxx
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBC495B0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[00000229CBC495B0]---end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3804]
+
+2026-12-04 18:37:28.514 ERROR [30040] [pfnProcSocketExcpetion@70] Recv Connect Error 1236,Socket ID[3804]---[0000000000000EDC]
+
+2026-12-04 18:37:28.514 INFO  [30040] [ProcConnExceptionCB@23] Recv PConnExceptionCB,pCommObj[00000229CBC4B370] error code[1236]
+
+2026-12-04 18:37:28.514 INFO  [30040] [CMQCommBaseClient::ProcessConnException@356] post connect exception ,pIocpTcp[00000229CC1D46E0],nErrCode[1236],this[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [30040] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[2],client[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [30040] [CTimerProxy::Unregister@73] Unegister timer event,Handle[2]
+
+2026-12-04 18:37:28.514 INFO  [30040] [CTimerProxy::Unregister@78] erase timer event,Handle[2] succ!!!
+
+2026-12-04 18:37:28.514 INFO  [30040] [CTimerProxy::Unregister@86] Unegister timer event,Handle[2]---end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[0],Reconnect Event id[1],--client[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommSubject::~CMQCommSubject@19] call ~CMQCommSubject,this[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommSubject::~CMQCommSubject@22] call ~CMQCommSubject,this[00000229CBC4B370]---end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[00000229CBC4B370]xxxx
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBC4B370]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[00000229CBC4B370]---end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3808]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[4],Reconnect Event id[5],--client[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[4],client[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CTimerProxy::Unregister@73] Unegister timer event,Handle[4]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CTimerProxy::Unregister@78] erase timer event,Handle[4] succ!!!
+
+2026-12-04 18:37:28.514 INFO  [41556] [CTimerProxy::Unregister@86] Unegister timer event,Handle[4]---end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommSubject::~CMQCommSubject@19] call ~CMQCommSubject,this[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommSubject::~CMQCommSubject@22] call ~CMQCommSubject,this[00000229CBC499F0]---end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[00000229CBC499F0]xxxx
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBC499F0]
+
+2026-12-04 18:37:28.514 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[00000229CBC499F0]---end
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommRequire::Disconnect@252] call disconnect to server,socket id[3768]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3768]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[8],Reconnect Event id[9],--client[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[1],client[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CTimerProxy::Unregister@73] Unegister timer event,Handle[1]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CTimerProxy::Unregister@78] erase timer event,Handle[1] succ!!!
+
+2026-12-04 18:37:28.526 INFO  [41556] [CTimerProxy::Unregister@86] Unegister timer event,Handle[1]---end
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommRequire::~CMQCommRequire@19] call ~CMQCommRequire,this[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommRequire::Disconnect@252] call disconnect to server,socket id[3768]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommRequire::~CMQCommRequire@21] call ~CMQCommRequire,this[00000229CBD873E0]---end
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[00000229CBD873E0]xxxx
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBD873E0]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[00000229CBD873E0]---end
+
+2026-12-04 18:37:28.526 INFO  [41600] [CMQCommPairClient::DoSendDataInList@214] Exit DoSendDataInList thread,m_bCallConn[0],m_pIocp[00000229CC1D4440]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3892]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[10],Reconnect Event id[11],--client[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[6],client[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CTimerProxy::Unregister@73] Unegister timer event,Handle[6]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CTimerProxy::Unregister@78] erase timer event,Handle[6] succ!!!
+
+2026-12-04 18:37:28.526 INFO  [41556] [CTimerProxy::Unregister@86] Unegister timer event,Handle[6]---end
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommPairClient::~CMQCommPairClient@32] call ~CMQCommPairClient,this[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommPairClient::~CMQCommPairClient@45] call ~CMQCommPairClient,this[00000229CBC6CB40]--end
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[00000229CBC6CB40]xxxx
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[00000229CBC6CB40]
+
+2026-12-04 18:37:28.526 INFO  [41556] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[00000229CBC6CB40]---end
+
+2026-12-04 18:37:29.128 INFO  [41556] [CTimerProxy::Unregister@73] Unegister timer event,Handle[0]
+
+2026-12-04 18:37:29.128 INFO  [41556] [CTimerProxy::Unregister@78] erase timer event,Handle[0] succ!!!
+
+2026-12-04 18:37:29.128 INFO  [41556] [CTimerProxy::Unregister@86] Unegister timer event,Handle[0]---end
+
+2026-12-04 18:37:29.128 INFO  [41556] [CCommFactory::DeinitSpdLog@226] ------calll Spdlog_DeInit
+
+2026-12-04 18:39:17.557 INFO  [44272] [CTimerProxy::Regitser@64] Register timer event,Handle[0],pUserData[0000029324B4A2B0]
+
+2026-12-04 18:39:17.557 INFO  [44272] [CCommFactory::SetLogPath@83] set log---call register timer,timer id[0],this[0000029324B4A2B0],pLogPath[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release\log\SDK],m_enumDefultLogLevel[2]
+
+2026-12-04 18:39:17.557 INFO  [44272] [CCommFactory::UpdateLogPath@236] current Path[C]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMemPool::CMemPool@23] index i[0]---size[1024]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMemPool::CMemPool@23] index i[1]---size[2048]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMemPool::CMemPool@23] index i[2]---size[10240]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMemPool::CMemPool@23] index i[3]---size[65536]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMemPool::CMemPool@23] index i[4]---size[524288]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMemPool::CMemPool@23] index i[5]---size[1048576]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMemPool::CMemPool@23] index i[6]---size[2097152]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMQCommSubject::CMQCommSubject@12] CMQCommSubject loadLog: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMQCommBaseClient::BindPort@210] bind localip[127.0.0.1],port[60798]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMQCommBaseClient::BindPort@210] bind localip[127.0.0.1],port[60799]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMQCommRequire::Connect@211] want connect to server[tcp://127.0.0.1:5556],nConnTimeout[10000],client type[Require],m_dwSpliceSendBufSize[10240]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CMQCommBaseClient::Connect@245] mq client type[5]---connect server[127.0.0.1:5556], nLoopTimes[2000],nConnTimeout[10000]
+
+2026-12-04 18:39:17.617 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.628 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.638 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.653 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.660 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.666 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.671 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.677 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.682 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.688 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.693 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.698 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.703 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.709 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.714 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.719 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.725 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.730 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.736 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.742 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.747 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.753 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.759 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.764 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.770 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.776 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.782 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.787 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.793 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.798 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.805 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.810 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.816 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.821 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.827 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.834 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.840 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.845 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.850 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.856 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.861 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.866 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.871 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.876 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.882 WARN  [44272] [CMQCommBaseClient::ConnectToServer@813] connect to server [127.0.0.1:5556] failed[-1],m_hSocketHandle[0000000000000F00],error[10060]
+
+2026-12-04 18:39:17.892 INFO  [44272] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:39:17.892 INFO  [44272] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:5556] success,socket id[3840]-[0000000000000F00],local ipaddr[127.0.0.1:60799],pIocp[0000029324ACFF50]
+
+2026-12-04 18:39:17.892 INFO  [44272] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[3840]
+
+2026-12-04 18:39:17.892 INFO  [44272] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[3840],m_strServerAddr[tcp://127.0.0.1:5556]
+
+2026-12-04 18:39:17.892 INFO  [44272] [CTimerProxy::Regitser@64] Register timer event,Handle[1],pUserData[000002931C690C30]
+
+2026-12-04 18:39:17.892 INFO  [44272] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[1],client[000002931C690C30]---nClientType[5]
+
+2026-12-04 18:39:17.892 INFO  [44272] [CMQCommRequire::Connect@243] want connect to server[tcp://127.0.0.1:5556] succ,client type[Require]
+
+2026-12-04 18:39:18.139 INFO  [44272] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:60800],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:39:18.139 INFO  [44272] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:60800], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:39:18.149 INFO  [44272] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:39:18.149 INFO  [44272] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:60800] success,socket id[4068]-[0000000000000FE4],local ipaddr[127.0.0.1:60811],pIocp[0000029324AC69B0]
+
+2026-12-04 18:39:18.149 INFO  [44272] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[4068]
+
+2026-12-04 18:39:18.149 INFO  [44272] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[4068],m_strServerAddr[tcp://127.0.0.1:60800]
+
+2026-12-04 18:39:18.149 INFO  [44272] [CTimerProxy::Regitser@64] Register timer event,Handle[2],pUserData[000002931C7C3C10]
+
+2026-12-04 18:39:18.149 INFO  [44272] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[2],client[000002931C7C3C10]---nClientType[3]
+
+2026-12-04 18:39:18.149 INFO  [44272] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:60800],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:39:18.149 INFO  [44272] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:60802],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:39:18.149 INFO  [44272] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:60802], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:39:18.160 INFO  [44272] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:39:18.160 INFO  [44272] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:60802] success,socket id[4072]-[0000000000000FE8],local ipaddr[127.0.0.1:60812],pIocp[0000029324AD09D0]
+
+2026-12-04 18:39:18.160 INFO  [44272] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[4072]
+
+2026-12-04 18:39:18.160 INFO  [44272] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[4072],m_strServerAddr[tcp://127.0.0.1:60802]
+
+2026-12-04 18:39:18.160 INFO  [44272] [CTimerProxy::Regitser@64] Register timer event,Handle[3],pUserData[000002931C7C4270]
+
+2026-12-04 18:39:18.160 INFO  [44272] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[3],client[000002931C7C4270]---nClientType[3]
+
+2026-12-04 18:39:18.160 INFO  [44272] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:60802],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:39:18.160 INFO  [44272] [CMQCommSubject::Connect@28] want to connect to server [tcp://127.0.0.1:60806],client type[Subject], connect timeout is[0]ms
+
+2026-12-04 18:39:18.160 INFO  [44272] [CMQCommBaseClient::Connect@245] mq client type[3]---connect server[127.0.0.1:60806], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:39:18.170 INFO  [44272] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:39:18.170 INFO  [44272] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:60806] success,socket id[4080]-[0000000000000FF0],local ipaddr[127.0.0.1:60813],pIocp[0000029324ACF770]
+
+2026-12-04 18:39:18.170 INFO  [44272] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[500],socketid[4080]
+
+2026-12-04 18:39:18.170 INFO  [44272] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[4080],m_strServerAddr[tcp://127.0.0.1:60806]
+
+2026-12-04 18:39:18.170 INFO  [44272] [CTimerProxy::Regitser@64] Register timer event,Handle[4],pUserData[000002931C7C3E30]
+
+2026-12-04 18:39:18.170 INFO  [44272] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[4],client[000002931C7C3E30]---nClientType[3]
+
+2026-12-04 18:39:18.170 INFO  [44272] [CMQCommSubject::Connect@48] want to connect to server [tcp://127.0.0.1:60806],client type[Subject],send register cmd ret[0]
+
+2026-12-04 18:39:18.181 INFO  [44272] [CMQCommRequire::Connect@211] want connect to server[tcp://127.0.0.1:60801],nConnTimeout[0],client type[Require],m_dwSpliceSendBufSize[10240]
+
+2026-12-04 18:39:18.181 INFO  [44272] [CMQCommBaseClient::Connect@245] mq client type[5]---connect server[127.0.0.1:60801], nLoopTimes[20],nConnTimeout[0]
+
+2026-12-04 18:39:18.181 INFO  [44272] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:39:18.181 INFO  [44272] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:60801] success,socket id[4084]-[0000000000000FF4],local ipaddr[127.0.0.1:60798],pIocp[0000029324AD02D0]
+
+2026-12-04 18:39:18.181 INFO  [44272] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[4084]
+
+2026-12-04 18:39:18.181 INFO  [44272] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[4084],m_strServerAddr[tcp://127.0.0.1:60801]
+
+2026-12-04 18:39:18.181 INFO  [44272] [CTimerProxy::Regitser@64] Register timer event,Handle[5],pUserData[000002931C68D950]
+
+2026-12-04 18:39:18.181 INFO  [44272] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[5],client[000002931C68D950]---nClientType[5]
+
+2026-12-04 18:39:18.181 INFO  [44272] [CMQCommRequire::Connect@243] want connect to server[tcp://127.0.0.1:60801] succ,client type[Require]
+
+2026-12-04 18:39:18.184 INFO  [44272] [CMQCommBaseClient::CMQCommBaseClient@145] CMQCommBaseClient: Get work path is[C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\Customer.X.Pack\bin\x64\Release].
+
+
+2026-12-04 18:39:18.184 INFO  [44272] [CMQCommPairClient::Connect@50] want to connect to server [tcp://127.0.0.1:60808],client type[PairC], connect timeout is[5000]ms,this[0000029324EC0C60]
+
+2026-12-04 18:39:18.184 INFO  [44272] [CMQCommBaseClient::Connect@245] mq client type[0]---connect server[127.0.0.1:60808], nLoopTimes[1000],nConnTimeout[5000]
+
+2026-12-04 18:39:18.195 INFO  [44272] [CMQCommBaseClient::ConnectToServer@828] connect to server succ[127.0.0.1]
+
+2026-12-04 18:39:18.195 INFO  [44272] [CMQCommBaseClient::Connect@295] connect to server[tcp://127.0.0.1:60808] success,socket id[4164]-[0000000000001044],local ipaddr[127.0.0.1:60814],pIocp[0000029324AC28F0]
+
+2026-12-04 18:39:18.195 INFO  [44272] [CMQCommBaseClient::RegisterToServer@662] Send Register cmd succ,wait rsp timeout[5000],socketid[4164]
+
+2026-12-04 18:39:18.195 INFO  [44272] [CMQCommBaseClient::RegisterToServer@667] recv register rsp status[1],socket id[4164],m_strServerAddr[tcp://127.0.0.1:60808]
+
+2026-12-04 18:39:18.195 INFO  [44272] [CTimerProxy::Regitser@64] Register timer event,Handle[6],pUserData[0000029324EC0C60]
+
+2026-12-04 18:39:18.195 INFO  [44272] [CMQCommBaseClient::RegitserHeartBeatTimer@551] call register heartbeat timer. timerid[6],client[0000029324EC0C60]---nClientType[0]
+
+2026-12-04 18:39:18.195 INFO  [44272] [CMQCommPairClient::Connect@86] want to connect to server [tcp://127.0.0.1:60808],client type[PairC],send register cmd ret[0]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommRequire::Disconnect@252] call disconnect to server,socket id[4084]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CIocpTcpTransmitter::Close@195] want close socket,socket id[4084]
+
+2026-12-04 18:39:33.208 ERROR [36788] [pfnProcSocketExcpetion@70] Recv Connect Error 1236,Socket ID[4084]---[0000000000000FF4]
+
+2026-12-04 18:39:33.208 INFO  [36788] [ProcConnExceptionCB@23] Recv PConnExceptionCB,pCommObj[000002931C68D950] error code[1236]
+
+2026-12-04 18:39:33.208 INFO  [36788] [CMQCommBaseClient::ProcessConnException@356] post connect exception ,pIocpTcp[0000029324AD02D0],nErrCode[1236],this[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [36788] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[5],client[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [36788] [CTimerProxy::Unregister@73] Unegister timer event,Handle[5]
+
+2026-12-04 18:39:33.208 INFO  [36788] [CTimerProxy::Unregister@78] erase timer event,Handle[5] succ!!!
+
+2026-12-04 18:39:33.208 INFO  [36788] [CTimerProxy::Unregister@86] Unegister timer event,Handle[5]---end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[6],Reconnect Event id[7],--client[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommRequire::~CMQCommRequire@19] call ~CMQCommRequire,this[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommRequire::Disconnect@252] call disconnect to server,socket id[4084]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommRequire::~CMQCommRequire@21] call ~CMQCommRequire,this[000002931C68D950]---end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[000002931C68D950]xxxx
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C68D950]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[000002931C68D950]---end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CIocpTcpTransmitter::Close@195] want close socket,socket id[4072]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[2],Reconnect Event id[3],--client[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[3],client[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CTimerProxy::Unregister@73] Unegister timer event,Handle[3]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CTimerProxy::Unregister@78] erase timer event,Handle[3] succ!!!
+
+2026-12-04 18:39:33.208 INFO  [44272] [CTimerProxy::Unregister@86] Unegister timer event,Handle[3]---end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommSubject::~CMQCommSubject@19] call ~CMQCommSubject,this[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommSubject::~CMQCommSubject@22] call ~CMQCommSubject,this[000002931C7C4270]---end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[000002931C7C4270]xxxx
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C7C4270]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[000002931C7C4270]---end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CIocpTcpTransmitter::Close@195] want close socket,socket id[4068]
+
+2026-12-04 18:39:33.208 ERROR [36788] [pfnProcSocketExcpetion@70] Recv Connect Error 1236,Socket ID[4068]---[0000000000000FE4]
+
+2026-12-04 18:39:33.208 INFO  [36788] [ProcConnExceptionCB@23] Recv PConnExceptionCB,pCommObj[000002931C7C3C10] error code[1236]
+
+2026-12-04 18:39:33.208 INFO  [36788] [CMQCommBaseClient::ProcessConnException@356] post connect exception ,pIocpTcp[0000029324AC69B0],nErrCode[1236],this[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [36788] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[2],client[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [36788] [CTimerProxy::Unregister@73] Unegister timer event,Handle[2]
+
+2026-12-04 18:39:33.208 INFO  [36788] [CTimerProxy::Unregister@78] erase timer event,Handle[2] succ!!!
+
+2026-12-04 18:39:33.208 INFO  [36788] [CTimerProxy::Unregister@86] Unegister timer event,Handle[2]---end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[0],Reconnect Event id[1],--client[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommSubject::~CMQCommSubject@19] call ~CMQCommSubject,this[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommSubject::~CMQCommSubject@22] call ~CMQCommSubject,this[000002931C7C3C10]---end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[000002931C7C3C10]xxxx
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C7C3C10]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[000002931C7C3C10]---end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CIocpTcpTransmitter::Close@195] want close socket,socket id[4080]
+
+2026-12-04 18:39:33.208 ERROR [36788] [pfnProcSocketExcpetion@70] Recv Connect Error 1236,Socket ID[4080]---[0000000000000FF0]
+
+2026-12-04 18:39:33.208 INFO  [36788] [ProcConnExceptionCB@23] Recv PConnExceptionCB,pCommObj[000002931C7C3E30] error code[1236]
+
+2026-12-04 18:39:33.208 INFO  [36788] [CMQCommBaseClient::ProcessConnException@356] post connect exception ,pIocpTcp[0000029324ACF770],nErrCode[1236],this[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [36788] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[4],client[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [36788] [CTimerProxy::Unregister@73] Unegister timer event,Handle[4]
+
+2026-12-04 18:39:33.208 INFO  [36788] [CTimerProxy::Unregister@78] erase timer event,Handle[4] succ!!!
+
+2026-12-04 18:39:33.208 INFO  [36788] [CTimerProxy::Unregister@86] Unegister timer event,Handle[4]---end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[4],Reconnect Event id[5],--client[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommSubject::~CMQCommSubject@19] call ~CMQCommSubject,this[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommSubject::~CMQCommSubject@22] call ~CMQCommSubject,this[000002931C7C3E30]---end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[000002931C7C3E30]xxxx
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C7C3E30]
+
+2026-12-04 18:39:33.208 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[000002931C7C3E30]---end
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommRequire::Disconnect@252] call disconnect to server,socket id[3840]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CIocpTcpTransmitter::Close@195] want close socket,socket id[3840]
+
+2026-12-04 18:39:33.213 ERROR [41820] [pfnProcSocketExcpetion@70] Recv Connect Error 1236,Socket ID[3840]---[0000000000000F00]
+
+2026-12-04 18:39:33.213 INFO  [41820] [ProcConnExceptionCB@23] Recv PConnExceptionCB,pCommObj[000002931C690C30] error code[1236]
+
+2026-12-04 18:39:33.213 INFO  [41820] [CMQCommBaseClient::ProcessConnException@356] post connect exception ,pIocpTcp[0000029324ACFF50],nErrCode[1236],this[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [41820] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[1],client[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [41820] [CTimerProxy::Unregister@73] Unegister timer event,Handle[1]
+
+2026-12-04 18:39:33.213 INFO  [41820] [CTimerProxy::Unregister@78] erase timer event,Handle[1] succ!!!
+
+2026-12-04 18:39:33.213 INFO  [41820] [CTimerProxy::Unregister@86] Unegister timer event,Handle[1]---end
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[8],Reconnect Event id[9],--client[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommRequire::~CMQCommRequire@19] call ~CMQCommRequire,this[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommRequire::Disconnect@252] call disconnect to server,socket id[3840]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommRequire::~CMQCommRequire@21] call ~CMQCommRequire,this[000002931C690C30]---end
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[000002931C690C30]xxxx
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[000002931C690C30]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[000002931C690C30]---end
+
+2026-12-04 18:39:33.213 INFO  [35628] [CMQCommPairClient::DoSendDataInList@214] Exit DoSendDataInList thread,m_bCallConn[0],m_pIocp[0000029324AC28F0]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000029324EC0C60]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000029324EC0C60]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CIocpTcpTransmitter::Close@195] want close socket,socket id[4164]
+
+2026-12-04 18:39:33.213 ERROR [36788] [pfnProcSocketExcpetion@70] Recv Connect Error 1236,Socket ID[4164]---[0000000000001044]
+
+2026-12-04 18:39:33.213 INFO  [36788] [ProcConnExceptionCB@23] Recv PConnExceptionCB,pCommObj[0000029324EC0C60] error code[1236]
+
+2026-12-04 18:39:33.213 INFO  [36788] [CMQCommBaseClient::ProcessConnException@356] post connect exception ,pIocpTcp[0000029324AC28F0],nErrCode[1236],this[0000029324EC0C60]
+
+2026-12-04 18:39:33.213 INFO  [36788] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[6],client[0000029324EC0C60]
+
+2026-12-04 18:39:33.213 INFO  [36788] [CTimerProxy::Unregister@73] Unegister timer event,Handle[6]
+
+2026-12-04 18:39:33.213 INFO  [36788] [CTimerProxy::Unregister@78] erase timer event,Handle[6] succ!!!
+
+2026-12-04 18:39:33.213 INFO  [36788] [CTimerProxy::Unregister@86] Unegister timer event,Handle[6]---end
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[10],Reconnect Event id[11],--client[0000029324EC0C60]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000029324EC0C60]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommPairClient::~CMQCommPairClient@32] call ~CMQCommPairClient,this[0000029324EC0C60]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000029324EC0C60]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000029324EC0C60]
+
+2026-12-04 18:39:33.213 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000029324EC0C60]
+
+2026-12-04 18:39:33.214 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000029324EC0C60]
+
+2026-12-04 18:39:33.214 INFO  [44272] [CMQCommPairClient::~CMQCommPairClient@45] call ~CMQCommPairClient,this[0000029324EC0C60]--end
+
+2026-12-04 18:39:33.214 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@154] call ~CMQCommBaseClient,this[0000029324EC0C60]
+
+2026-12-04 18:39:33.214 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@156] call ~CMQCommBaseClient,this[0000029324EC0C60]xxxx
+
+2026-12-04 18:39:33.214 INFO  [44272] [CMQCommBaseClient::Disconnect@317] inter Disconnect HPR_AtomicAdd is 0,this[0000029324EC0C60]
+
+2026-12-04 18:39:33.214 INFO  [44272] [CMQCommBaseClient::Disconnect@334] inter Disconnect ,this[0000029324EC0C60]
+
+2026-12-04 18:39:33.214 INFO  [44272] [CMQCommBaseClient::UnegisterEvent@528] call unregister event. socket excpetion event id[-1],Reconnect Event id[-1],--client[0000029324EC0C60]
+
+2026-12-04 18:39:33.214 INFO  [44272] [CMQCommBaseClient::UnregisterHeartBeatTimer@556] call unregister heartbeat timer. timerid[-1],client[0000029324EC0C60]
+
+2026-12-04 18:39:33.214 INFO  [44272] [CMQCommBaseClient::~CMQCommBaseClient@182] call ~CMQCommBaseClient,this[0000029324EC0C60]---end
+
+2026-12-04 18:39:33.963 INFO  [44272] [CTimerProxy::Unregister@73] Unegister timer event,Handle[0]
+
+2026-12-04 18:39:33.963 INFO  [44272] [CTimerProxy::Unregister@78] erase timer event,Handle[0] succ!!!
+
+2026-12-04 18:39:33.963 INFO  [44272] [CTimerProxy::Unregister@86] Unegister timer event,Handle[0]---end
+
+2026-12-04 18:39:33.963 INFO  [44272] [CCommFactory::DeinitSpdLog@226] ------calll Spdlog_DeInit
+

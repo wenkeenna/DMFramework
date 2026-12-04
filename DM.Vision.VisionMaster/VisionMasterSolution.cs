@@ -8,7 +8,10 @@ using System.Linq;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
+using System.Windows;
+using System.Windows.Threading;
 using VM.Core;
+using VM.PlatformSDKCS;
 
 namespace DM.Vision.VisionMaster
 {
@@ -18,11 +21,15 @@ namespace DM.Vision.VisionMaster
         private readonly IAppLogger _log;
         private VmSolution _vm;
         private bool _loaded;
+        private readonly Dispatcher _ui;
+
+        public event EventHandler<VisionLoadEventArgs> Loaded;
 
         public VisionMasterSolution(VisionMasterOptions opt, IAppLogger log)   // ★
         {
             _opt = opt;
             _log = log;
+            _ui = Application.Current != null ? Application.Current.Dispatcher : Dispatcher.CurrentDispatcher;
         }
 
         public string SolutionPath => _opt.SolutionPath;
@@ -42,26 +49,79 @@ namespace DM.Vision.VisionMaster
 
         public async Task<bool> LoadAsync(CancellationToken ct)
         {
-            if (_loaded) return true;
-
             try
             {
-                _vm = VmSolution.Instance;
+                // 已经在 UI 线程就直接执行；否则切回 UI 线程执行
+                if (_ui.CheckAccess())
+                    return LoadCore();
 
-                string path = Path.Combine(_opt.SolutionPath, _opt.SolutionName);
-
-                await Task.Run(() => VmSolution.Load(path, ""), ct);
-
-                _loaded = true;
-                return true;
+                return await _ui.InvokeAsync(LoadCore);
             }
-            catch (OperationCanceledException) { throw; }
             catch (Exception ex)
             {
                 _loaded = false;
-                _log.Error("视觉方案加载失败：" + Path.Combine(_opt.SolutionPath, _opt.SolutionName), ex);
+                _log.Error("视觉方案加载异常", ex);
                 return false;
             }
+        }
+
+        private bool LoadCore()
+        {
+            if (_loaded) return true;
+
+            string path = Path.Combine(_opt.SolutionPath, _opt.SolutionName);
+
+            if (!File.Exists(path))
+            {
+                _log.Error("视觉方案文件不存在：" + path);
+                return false;
+            }
+
+            try
+            {
+                VmSolution.Load(path, "");      // ★ 必须在 UI 线程
+                _vm = VmSolution.Instance;      // ★ Load 之后才能拿 Instance
+                _loaded = true;
+
+                RaiseLoaded(true, GetProcessNames(), null);
+
+                _log.Info("视觉方案已加载：" + path);
+                return true;
+            }
+            catch (VmException ex)
+            {
+                _loaded = false;
+                RaiseLoaded(false, null, ex.Message);
+
+                _log.Error("视觉方案加载失败（VmException 0x" + ex.HResult.ToString("X8") + "）：" + path, ex);
+                return false;
+            }
+            catch (Exception ex)
+            {
+                _loaded = false;
+                RaiseLoaded(false, null, ex.Message);
+
+                _log.Error("视觉方案加载失败：" + path, ex);
+                return false;
+            }
+        }
+        private void RaiseLoaded(bool ok, IReadOnlyList<string> names, string error)
+        {
+            EventHandler<VisionLoadEventArgs> h = Loaded;
+            if (h == null) return;
+
+            var args = new VisionLoadEventArgs
+            {
+                IsLoaded = ok,
+                LoadedAtLocal = DateTime.Now,
+                ProcessNames = names ?? new string[0],
+                Error = error
+            };
+
+            if (_ui != null && !_ui.CheckAccess())
+                _ui.BeginInvoke(new Action(() => h(this, args)));
+            else
+                h(this, args);
         }
 
         public async Task SaveAsync(CancellationToken ct)
@@ -76,20 +136,18 @@ namespace DM.Vision.VisionMaster
 
             try
             {
-                // 先停所有连续运行
-                foreach (string name in GetProcessNames())
-                {
-                    if (_vm[name] is VmProcedure p) p.ContinuousRunEnable = false;
-                }
-
-                await Task.Run(() =>
-                {
-                    _vm.CloseSolution();
-                    _vm.Dispose();
-                });
+                if (!_ui.CheckAccess()) { await _ui.InvokeAsync(CloseCore); return; }
+                CloseCore();
             }
-            catch (Exception) { }
-            finally { _loaded = false; }
+            catch (Exception ex) { _log.Error("视觉方案关闭异常", ex); }
+        }
+
+        private void CloseCore()
+        {
+            try { _vm?.CloseSolution(); } catch (Exception) { }
+            _loaded = false;
+
+            RaiseLoaded(false, null, null);
         }
 
         public IReadOnlyList<string> GetProcessNames()

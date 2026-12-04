@@ -4,17 +4,17 @@
 library
 C#
 .cs
-D:\项目\DMFramework\DM.Motion\obj\x64\Release\
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Motion\obj\x64\Release\
 DM.Motion
 none
 false
 TRACE
 
-5717678131
+12-1309242443
 
-21-886106514
-231659846162
-TaskEditors\IoExecutionEditorView.xaml;TaskEditors\IoStepListEditor.xaml;TaskEditors\Line2EditorView.xaml;TaskEditors\MultiAxisEditorView.xaml;TaskEditors\SingleAxisEditorView.xaml;
+3934201613
+24680570114
+Manual\Views\AxisIoMonitorView.xaml;Manual\Views\IOBoardMonitorView.xaml;Manual\Views\ManualMotionView.xaml;Sequence\MachineControlView.xaml;TaskEditors\IoActionDialogView.xaml;TaskEditors\IoExecutionEditorView.xaml;TaskEditors\IoPhaseEditor.xaml;TaskEditors\IoStepListEditorView.xaml;TaskEditors\Line2EditorView.xaml;TaskEditors\MotionEditorStyles.xaml;TaskEditors\MultiAxisEditorView.xaml;TaskEditors\SingleAxisEditorView.xaml;
 
 False
 

@@ -27,8 +27,11 @@ namespace DM.Vision.VisionMaster.ViewModels
             EditCommand = new DelegateCommand(() => _dialogs.ShowDialog("VisionEditView"));
             ReloadCommand = new DelegateCommand(async () => await ReloadAsync());
 
-            Module = _host.RealtimeModule;
-            StatusText = _vision.IsLoaded ? "视觉已加载" : "视觉未加载";
+
+            _vision.Loaded += OnVisionLoaded;
+            UpdateStatus(_vision.IsLoaded, DateTime.Now, null);
+            //Module = _host.RealtimeModule;
+            //StatusText = _vision.IsLoaded ? "视觉已加载" : "视觉未加载";
         }
 
         private object _module;
@@ -97,5 +100,44 @@ namespace DM.Vision.VisionMaster.ViewModels
                 StatusText = "重新加载异常：" + ex.Message;
             }
         }
+
+
+        private void OnVisionLoaded(object sender, VisionLoadEventArgs e)
+        {
+            Ui(() =>
+            {
+                if (e.IsLoaded)
+                {
+                    Module = _host.RealtimeModule;
+                    UpdateStatus(true, e.LoadedAtLocal, null);
+                }
+                else
+                {
+                    Module = null;
+                    UpdateStatus(false, e.LoadedAtLocal, e.Error);
+                }
+            });
+        }
+
+        private void UpdateStatus(bool loaded, DateTime at, string error)
+        {
+            if (!loaded)
+            {
+                StatusText = string.IsNullOrEmpty(error) ? "视觉未加载" : "加载失败：" + error;
+                return;
+            }
+
+            StatusText = "视觉已加载 " + at.ToString("HH:mm:ss");
+        }
+
+        private static void Ui(Action action)
+        {
+            System.Windows.Threading.Dispatcher d =
+                System.Windows.Application.Current == null ? null : System.Windows.Application.Current.Dispatcher;
+
+            if (d == null || d.CheckAccess()) action();
+            else d.BeginInvoke(action);
+        }
+
     }
 }

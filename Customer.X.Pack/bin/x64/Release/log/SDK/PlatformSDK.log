@@ -1,0 +1,3310 @@
+2026-12-04 18:30:28.124 INFO  [47152] [CServerManager::PrintLog@36739] ======================================== 4.2.0 build Jun  2 2023 16:56:11 Start Print Log ========================================
+
+2026-12-04 18:30:28.138 INFO  [47152] [CClientManager::Init@5426] begin.
+
+2026-12-04 18:30:28.138 INFO  [47152] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:30:28.138 INFO  [47152] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:30:28.138 INFO  [47152] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:30:28.138 INFO  [47152] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:30:28.138 INFO  [47152] [CClientManager::Init@5444] end.nRet[0]
+
+2026-12-04 18:30:28.138 INFO  [47152] [CClientManager::PF_DetectAndStartServer@12507] begin.
+
+2026-12-04 18:30:28.138 INFO  [47152] [CServerManager::DetectService@34464] SDK: DetectService by OpenSCManager start
+
+2026-12-04 18:30:28.139 ERROR [47152] [CServerManager::DetectService@34498] SDK: DetectService Server current state is stopped or stop pending.
+
+2026-12-04 18:30:28.141 INFO  [47152] [CClientManager::ServiceRun@4741] begin.
+
+2026-12-04 18:30:28.231 INFO  [47152] [CClientManager::ServiceRun@4915] end.
+
+2026-12-04 18:30:28.231 INFO  [47152] [CClientManager::PF_DetectAndStartServer@12702] end.
+
+2026-12-04 18:30:28.231 INFO  [47152] [CClientManager::PF_CreateHandle@1447] begin. nHandleType:[0]
+
+2026-12-04 18:30:28.242 INFO  [47152] [CClientManager::PF_CreateHandle@1475] SDK: Third software start server by exe.
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::SM_Init@388] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInit@23753] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::StopModuResSub@25260] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::StopModuResSub@25270] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::StopModuReportSub@25157] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::StopModuReportSub@25167] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::StopSub@25034] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::StopSub@25044] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:30:28.243 WARN  [47152] [CServerManager::UnRegisterModule@24970] SDK: m_hCommunicationReq is NULL.
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInit@23797] end
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::InitReadSendBuffer@23808] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:30:28.243 INFO  [47152] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:30:28.244 INFO  [47152] [CServerManager::InitReadSendBuffer@23855] end
+
+2026-12-04 18:30:28.244 INFO  [47152] [CServerManager::SM_Init@423] SDK: InitReadSendBuffer success.pstPlatformBasicInfo->nRepIp[0x7f000001],nport[5556]
+
+2026-12-04 18:30:28.244 INFO  [47152] [CServerManager::SM_Init@442] SDK: GetAdapterInfo success. Info:[127.0.0.1]
+
+2026-12-04 18:30:28.244 INFO  [47152] [CServerManager::InitSub@23962] start
+
+2026-12-04 18:30:28.244 INFO  [47152] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:30:28.244 INFO  [47152] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitSub@24032] end
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::SM_Init@480] SDK: InitSub success.
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitModuReportSub@24067] start
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitModuReportSub@24120] end
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::SM_Init@489] SDK: InitModuReportSub success.
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitProxySub@24155] start
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitProxySub@24223] end
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::SM_Init@498] SDK: InitProxySub success.
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitHeartPair@24539] start
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitHeartPair@24574] SDK: request heartbeat addr[tcp://127.0.0.1:65022]
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitHeartPair@24645] end
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::SM_Init@506] SDK: InitHeartPair success.
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitReq@24259] start
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:30:28.259 WARN  [47152] [CServerManager::UnRegisterModule@24970] SDK: m_hCommunicationReq is NULL.
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitReq@24316] Bind address:[tcp://127.0.0.1:65023]
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitReq@24320] Bind address:[tcp://127.0.0.1:65023], nRet:[0]
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitReq@24324] SetSocketOpt, nRet:[0]
+
+2026-12-04 18:30:28.259 INFO  [47152] [CServerManager::InitReq@24328] SetSocketOpt, nRet:[0]
+
+2026-12-04 18:30:28.583 INFO  [47152] [CServerManager::InitReq@24404] SDK:Connect addr:[tcp://127.0.0.1:5556], nRet:[0]
+
+2026-12-04 18:30:28.583 INFO  [47152] [CServerManager::InitReq@24414] SDK: Connect to vmserver rep[tcp://127.0.0.1:5556]
+
+2026-12-04 18:30:28.583 INFO  [47152] [CServerManager::GetProxyRegisterState@23328] start.
+
+2026-12-04 18:30:29.402 INFO  [47152] [CServerManager::GetProxyRegisterState@23400] end.
+
+2026-12-04 18:30:29.402 INFO  [47152] [CServerManager::RegisterModule@24677] start
+
+2026-12-04 18:30:29.403 INFO  [47152] [CServerManager::GetProcessDirectoryById@34953] SDK: Process path:[C:\Program Files\VisionMaster4.2.0\Applications\Server]
+
+2026-12-04 18:30:29.403 INFO  [47152] [CServerManager::RegisterModule@24753] SDK: Register RepAddress:[]; Proxy pub address:[tcp://0.0.0.0:65441]
+
+2026-12-04 18:30:29.403 INFO  [47152] [CServerManager::RegisterModule@24755] SDK: Register info. ClientType:[1]; GUID:[127.0.0.1:48303FBA81BC42ADB91336467AB90323]
+
+2026-12-04 18:30:29.447 INFO  [47152] [CServerManager::RegisterModule@24956] end
+
+2026-12-04 18:30:29.447 INFO  [47152] [CServerManager::InitReq@24498] end
+
+2026-12-04 18:30:29.447 INFO  [47152] [CServerManager::SM_Init@515] SDK: InitReq success.
+
+2026-12-04 18:30:29.447 INFO  [47152] [CServerManager::SM_Init@524] SDK: StartSub success.
+
+2026-12-04 18:30:29.447 INFO  [47152] [CServerManager::SM_Init@533] SDK: StartModuReportSub success.
+
+2026-12-04 18:30:29.447 INFO  [47152] [CServerManager::StartModuResSub@25235] start
+
+2026-12-04 18:30:29.447 INFO  [47152] [CServerManager::StartModuResSub@25248] end
+
+2026-12-04 18:30:29.447 INFO  [47152] [CServerManager::SM_Init@543] SDK: StartModuResSub success.
+
+2026-12-04 18:30:29.447 INFO  [47152] [CServerManager::ProxyP2PConnect@37329] Begin
+
+2026-12-04 18:30:29.447 INFO  [47152] [CServerManager::GetProxyP2PAddr@37273] start
+
+2026-12-04 18:30:29.448 INFO  [46744] [CServerManager::ModuReportSubThreadProcess@25195] start
+
+2026-12-04 18:30:29.448 INFO  [41776] [CServerManager::SubThreadProcess@25072] start
+
+2026-12-04 18:30:29.448 INFO  [22128] [CServerManager::HeartPairThreadProcess@26251] start
+
+2026-12-04 18:30:29.448 INFO  [30444] [CServerManager::ModuResSubThreadProcess@25298] start
+
+2026-12-04 18:30:29.449 INFO  [47152] [CServerManager::GetProxyP2PAddr@37319] end
+
+2026-12-04 18:30:29.449 INFO  [47152] [ProxyP2PComm::InitP2PComm@60] start
+
+2026-12-04 18:30:29.450 INFO  [47152] [ProxyP2PComm::InitP2PComm@97] end
+
+2026-12-04 18:30:29.450 INFO  [47152] [CServerManager::ProxyP2PConnect@37344] End
+
+2026-12-04 18:30:29.450 INFO  [47152] [CServerManager::SM_Init@581] end
+
+2026-12-04 18:30:29.450 INFO  [47152] [CServerManager::SM_SetReportModuleResult_V2@14868] start
+
+2026-12-04 18:30:29.452 INFO  [47152] [CServerManager::SM_SetReportModuleResult_V2@14902] end
+
+2026-12-04 18:30:29.452 INFO  [47152] [CServerManager::SM_GetProcedureReentrant@21137] start.
+
+2026-12-04 18:30:29.453 INFO  [47152] [CServerManager::SM_GetProcedureReentrant@21172] SDK: SM_GetProcedureReentrant nRecvBufLen:[228]
+
+2026-12-04 18:30:29.453 INFO  [47152] [CServerManager::SM_GetProcedureReentrant@21220] end.
+
+2026-12-04 18:30:29.453 INFO  [47152] [CClientManager::PF_CreateHandle@1538] end.
+
+2026-12-04 18:30:30.263 INFO  [47152] [CServerManager::SM_RegisterOutputPlatformInfoCallBack@593] start
+
+2026-12-04 18:30:30.263 INFO  [47152] [CServerManager::SM_RegisterOutputPlatformInfoCallBack@619] end
+
+2026-12-04 18:30:30.278 INFO  [47152] [CServerManager::SM_CheckSolution@322] start
+
+2026-12-04 18:30:30.550 INFO  [47152] [CServerManager::SM_CheckSolution@342] end
+
+2026-12-04 18:30:30.552 INFO  [47152] [CServerManager::SM_LoadSolution@1714] start
+
+2026-12-04 18:30:30.552 INFO  [47152] [CServerManager::SM_CheckSolution@322] start
+
+2026-12-04 18:30:30.552 INFO  [47152] [CServerManager::SM_CheckSolution@342] end
+
+2026-12-04 18:30:30.552 INFO  [47152] [CServerManager::SM_LoadSolution@1798] m_bIsTool:[0]
+
+2026-12-04 18:30:30.552 INFO  [47152] [CServerManager::SM_LoadSolution@1801] Judge start.
+
+2026-12-04 18:30:30.552 INFO  [47152] [CServerManager::SM_GetSolutionVersion@1497] start
+
+2026-12-04 18:30:30.552 INFO  [47152] [CServerManager::SM_GetSolutionVersion@1517] SDK: UncompressOneFile start.
+
+2026-12-04 18:30:30.553 INFO  [47152] [CServerManager::SM_GetSolutionVersion@1524] SDK: UncompressOneFile end.
+
+2026-12-04 18:30:30.600 INFO  [47152] [CServerManager::SM_GetSolutionVersion@1546] end
+
+2026-12-04 18:30:30.600 INFO  [47152] [CServerManager::SM_LoadSolution@1811] SM_GetSolutionVersion:[V4.2.1]
+
+2026-12-04 18:30:30.600 INFO  [47152] [CServerManager::SM_LoadSolution@1820] Judge end.
+
+2026-12-04 18:30:30.601 INFO  [47152] [CServerManager::SM_LoadSolution@1909] end
+
+2026-12-04 18:30:30.602 INFO  [41776] [CServerManager::ParseLoadSolBeginInfo@28953] SDK: Callback load solution start information start.
+
+2026-12-04 18:30:30.612 INFO  [41776] [CServerManager::ParseLoadSolBeginInfo@28970] SDK: Callback load solution start information end. ClientType:[1] Path:[D:\DMData\CustomerX\VisionSolution\HKVision.sol]
+
+2026-12-04 18:30:30.612 INFO  [41776] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[15]
+
+2026-12-04 18:30:31.125 INFO  [41776] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[30]
+
+2026-12-04 18:30:31.808 INFO  [41776] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[50]
+
+2026-12-04 18:30:39.706 INFO  [41776] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[75]
+
+2026-12-04 18:30:39.707 INFO  [41776] [CServerManager::ParseGlobalProcessObjectInfo@33500] SDK: Cb global and process object information start.
+
+2026-12-04 18:30:39.709 INFO  [41776] [CServerManager::ParseGlobalProcessObjectInfo@33514] SDK: Cb global and process object information end.
+
+2026-12-04 18:30:39.709 INFO  [41776] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[85]
+
+2026-12-04 18:30:39.709 INFO  [41776] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[90]
+
+2026-12-04 18:30:39.713 INFO  [41776] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[100]
+
+2026-12-04 18:30:39.713 INFO  [41776] [CServerManager::ParseLoadSolEndInfo@29038] SDK: Callback load solution end information start. nClientType:[1]; nStatus:[0]
+
+2026-12-04 18:30:39.806 INFO  [41776] [CClientManager::PF_GetSolutionPath@9249] begin.
+
+2026-12-04 18:30:39.806 INFO  [41776] [CServerManager::SM_GetSolutionPath@21257] start.
+
+2026-12-04 18:30:39.806 INFO  [41776] [CServerManager::SM_GetSolutionPath@21364] end.
+
+2026-12-04 18:30:39.806 INFO  [41776] [CClientManager::PF_GetSolutionPath@9297] end.
+
+2026-12-04 18:30:39.807 INFO  [41776] [CServerManager::ParseLoadSolEndInfo@29051] SDK: Callback load solution end information end.
+
+2026-12-04 18:30:39.807 INFO  [41776] [CServerManager::ParseExecuteAfterLoadInfo@30835] SDK: Callback execute state after load info start.
+
+2026-12-04 18:30:39.807 INFO  [41776] [CServerManager::ParseExecuteAfterLoadInfo@30852] SDK: Callback execute state after load info end. State:[0]
+
+2026-12-04 18:30:39.809 INFO  [47152] [CServerManager::SM_SetServerReadyEvent@13160] start
+
+2026-12-04 18:30:39.810 INFO  [47152] [CServerManager::SM_SetServerReadyEvent@13173] end
+
+2026-12-04 18:31:03.512 INFO  [24700] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:31:03.514 INFO  [24700] [CServerManager::SM_GetAllProcessList@5416] end
+
+2026-12-04 18:31:03.622 INFO  [24700] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:31:03.623 INFO  [24700] [CServerManager::SM_GetAllProcessList@5416] end
+
+2026-12-04 18:31:06.233 INFO  [24700] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[10000]
+
+2026-12-04 18:31:06.233 INFO  [24700] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:31:06.234 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:31:06.237 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:31:06.237 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:31:06.237 INFO  [24700] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:31:06.237 INFO  [24700] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:31:06.238 INFO  [24700] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[10000]
+
+2026-12-04 18:31:06.238 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:31:06.238 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3118]
+
+2026-12-04 18:31:06.238 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:31:06.238 INFO  [24700] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [3118]
+
+2026-12-04 18:31:06.238 INFO  [24700] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:31:06.239 INFO  [24700] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:31:06.239 INFO  [24700] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[6]
+
+2026-12-04 18:31:06.239 INFO  [24700] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:31:06.250 INFO  [24700] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[10001]
+
+2026-12-04 18:31:06.250 INFO  [24700] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:31:06.250 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:31:06.251 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:31:06.251 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:31:06.251 INFO  [24700] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:31:06.251 INFO  [24700] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:31:06.251 INFO  [24700] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[10001]
+
+2026-12-04 18:31:06.251 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:31:06.251 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3649]
+
+2026-12-04 18:31:06.251 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:31:06.251 INFO  [24700] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [3649]
+
+2026-12-04 18:31:06.251 INFO  [24700] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:31:06.251 INFO  [24700] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:31:06.251 INFO  [24700] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[12]
+
+2026-12-04 18:31:06.251 INFO  [24700] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:31:06.254 INFO  [24700] [CServerManager::SM_GetAllGlobalModule@17632] start.
+
+2026-12-04 18:31:06.254 INFO  [24700] [CServerManager::SM_GetAllGlobalModule@17761] end.
+
+2026-12-04 18:31:06.398 INFO  [24700] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[2]
+
+2026-12-04 18:31:06.398 INFO  [24700] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:31:06.398 INFO  [24700] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 2026-12-04 18:32:23.255 INFO  [32384] [CServerManager::PrintLog@36739] ======================================== 4.2.0 build Jun  2 2023 16:56:11 Start Print Log ========================================
+
+2026-12-04 18:32:23.266 INFO  [32384] [CClientManager::Init@5426] begin.
+
+2026-12-04 18:32:23.266 INFO  [32384] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:32:23.266 INFO  [32384] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:32:23.266 INFO  [32384] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:32:23.266 INFO  [32384] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:32:23.266 INFO  [32384] [CClientManager::Init@5444] end.nRet[0]
+
+2026-12-04 18:32:23.266 INFO  [32384] [CClientManager::PF_DetectAndStartServer@12507] begin.
+
+2026-12-04 18:32:23.266 INFO  [32384] [CServerManager::DetectService@34464] SDK: DetectService by OpenSCManager start
+
+2026-12-04 18:32:23.266 INFO  [32384] [CServerManager::DetectService@34529] end
+
+2026-12-04 18:32:23.266 INFO  [32384] [CClientManager::PF_DetectAndStartServer@12702] end.
+
+2026-12-04 18:32:23.266 INFO  [32384] [CClientManager::PF_CreateHandle@1447] begin. nHandleType:[0]
+
+2026-12-04 18:32:23.279 INFO  [32384] [CClientManager::PF_CreateHandle@1475] SDK: Third software start server by exe.
+
+2026-12-04 18:32:23.279 INFO  [32384] [CServerManager::SM_Init@388] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInit@23753] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::StopModuResSub@25260] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::StopModuResSub@25270] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::StopModuReportSub@25157] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::StopModuReportSub@25167] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::StopSub@25034] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::StopSub@25044] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:32:23.280 WARN  [32384] [CServerManager::UnRegisterModule@24970] SDK: m_hCommunicationReq is NULL.
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInit@23797] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::InitReadSendBuffer@23808] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::InitReadSendBuffer@23855] end
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::SM_Init@423] SDK: InitReadSendBuffer success.pstPlatformBasicInfo->nRepIp[0x7f000001],nport[5556]
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::SM_Init@442] SDK: GetAdapterInfo success. Info:[127.0.0.1]
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::InitSub@23962] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:32:23.280 INFO  [32384] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:32:23.296 INFO  [32384] [CServerManager::InitSub@24032] end
+
+2026-12-04 18:32:23.296 INFO  [32384] [CServerManager::SM_Init@480] SDK: InitSub success.
+
+2026-12-04 18:32:23.296 INFO  [32384] [CServerManager::InitModuReportSub@24067] start
+
+2026-12-04 18:32:23.296 INFO  [32384] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:32:23.296 INFO  [32384] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:32:23.296 INFO  [32384] [CServerManager::InitModuReportSub@24120] end
+
+2026-12-04 18:32:23.296 INFO  [32384] [CServerManager::SM_Init@489] SDK: InitModuReportSub success.
+
+2026-12-04 18:32:23.296 INFO  [32384] [CServerManager::InitProxySub@24155] start
+
+2026-12-04 18:32:23.296 INFO  [32384] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:32:23.296 INFO  [32384] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::InitProxySub@24223] end
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::SM_Init@498] SDK: InitProxySub success.
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::InitHeartPair@24539] start
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::InitHeartPair@24574] SDK: request heartbeat addr[tcp://127.0.0.1:62085]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::InitHeartPair@24645] end
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::SM_Init@506] SDK: InitHeartPair success.
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::InitReq@24259] start
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:32:23.297 WARN  [32384] [CServerManager::UnRegisterModule@24970] SDK: m_hCommunicationReq is NULL.
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::InitReq@24316] Bind address:[tcp://127.0.0.1:62086]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::InitReq@24320] Bind address:[tcp://127.0.0.1:62086], nRet:[0]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::InitReq@24324] SetSocketOpt, nRet:[0]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::InitReq@24328] SetSocketOpt, nRet:[0]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::InitReq@24404] SDK:Connect addr:[tcp://127.0.0.1:5556], nRet:[0]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::InitReq@24414] SDK: Connect to vmserver rep[tcp://127.0.0.1:5556]
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::GetProxyRegisterState@23328] start.
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::GetProxyRegisterState@23400] end.
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::RegisterModule@24677] start
+
+2026-12-04 18:32:23.297 INFO  [32384] [CServerManager::GetProcessDirectoryById@34953] SDK: Process path:[C:\Program Files\VisionMaster4.2.0\Applications\Server]
+
+2026-12-04 18:32:23.298 INFO  [32384] [CServerManager::RegisterModule@24753] SDK: Register RepAddress:[]; Proxy pub address:[tcp://0.0.0.0:65441]
+
+2026-12-04 18:32:23.298 INFO  [32384] [CServerManager::RegisterModule@24755] SDK: Register info. ClientType:[1]; GUID:[127.0.0.1:25810BC8F5294948A618DAFBE093816E]
+
+2026-12-04 18:32:23.341 INFO  [32384] [CServerManager::RegisterModule@24956] end
+
+2026-12-04 18:32:23.341 INFO  [32384] [CServerManager::InitReq@24498] end
+
+2026-12-04 18:32:23.341 INFO  [32384] [CServerManager::SM_Init@515] SDK: InitReq success.
+
+2026-12-04 18:32:23.341 INFO  [32384] [CServerManager::SM_Init@524] SDK: StartSub success.
+
+2026-12-04 18:32:23.341 INFO  [32384] [CServerManager::SM_Init@533] SDK: StartModuReportSub success.
+
+2026-12-04 18:32:23.341 INFO  [32384] [CServerManager::StartModuResSub@25235] start
+
+2026-12-04 18:32:23.342 INFO  [32384] [CServerManager::StartModuResSub@25248] end
+
+2026-12-04 18:32:23.342 INFO  [32384] [CServerManager::SM_Init@543] SDK: StartModuResSub success.
+
+2026-12-04 18:32:23.342 INFO  [32384] [CServerManager::ProxyP2PConnect@37329] Begin
+
+2026-12-04 18:32:23.342 INFO  [32384] [CServerManager::GetProxyP2PAddr@37273] start
+
+2026-12-04 18:32:23.342 INFO  [33696] [CServerManager::HeartPairThreadProcess@26251] start
+
+2026-12-04 18:32:23.342 INFO  [19104] [CServerManager::SubThreadProcess@25072] start
+
+2026-12-04 18:32:23.342 INFO  [28844] [CServerManager::ModuReportSubThreadProcess@25195] start
+
+2026-12-04 18:32:23.342 INFO  [40832] [CServerManager::ModuResSubThreadProcess@25298] start
+
+2026-12-04 18:32:23.343 INFO  [32384] [CServerManager::GetProxyP2PAddr@37319] end
+
+2026-12-04 18:32:23.343 INFO  [32384] [ProxyP2PComm::InitP2PComm@60] start
+
+2026-12-04 18:32:23.353 INFO  [32384] [ProxyP2PComm::InitP2PComm@97] end
+
+2026-12-04 18:32:23.353 INFO  [32384] [CServerManager::ProxyP2PConnect@37344] End
+
+2026-12-04 18:32:23.353 INFO  [32384] [CServerManager::SM_Init@581] end
+
+2026-12-04 18:32:23.353 INFO  [32384] [CServerManager::SM_SetReportModuleResult_V2@14868] start
+
+2026-12-04 18:32:23.353 INFO  [32384] [CServerManager::SM_SetReportModuleResult_V2@14902] end
+
+2026-12-04 18:32:23.353 INFO  [32384] [CServerManager::SM_GetProcedureReentrant@21137] start.
+
+2026-12-04 18:32:23.355 INFO  [32384] [CServerManager::SM_GetProcedureReentrant@21172] SDK: SM_GetProcedureReentrant nRecvBufLen:[228]
+
+2026-12-04 18:32:23.355 INFO  [32384] [CServerManager::SM_GetProcedureReentrant@21220] end.
+
+2026-12-04 18:32:23.355 INFO  [32384] [CClientManager::PF_CreateHandle@1538] end.
+
+2026-12-04 18:32:24.086 INFO  [32384] [CServerManager::SM_RegisterOutputPlatformInfoCallBack@593] start
+
+2026-12-04 18:32:24.086 INFO  [32384] [CServerManager::SM_RegisterOutputPlatformInfoCallBack@619] end
+
+2026-12-04 18:32:24.098 INFO  [32384] [CServerManager::SM_CheckSolution@322] start
+
+2026-12-04 18:32:24.105 INFO  [32384] [CServerManager::SM_CheckSolution@342] end
+
+2026-12-04 18:32:24.106 INFO  [32384] [CServerManager::SM_LoadSolution@1714] start
+
+2026-12-04 18:32:24.106 INFO  [32384] [CServerManager::SM_CheckSolution@322] start
+
+2026-12-04 18:32:24.106 INFO  [32384] [CServerManager::SM_CheckSolution@342] end
+
+2026-12-04 18:32:24.107 INFO  [32384] [CServerManager::SM_LoadSolution@1798] m_bIsTool:[0]
+
+2026-12-04 18:32:24.107 INFO  [32384] [CServerManager::SM_LoadSolution@1801] Judge start.
+
+2026-12-04 18:32:24.107 INFO  [32384] [CServerManager::SM_GetSolutionVersion@1497] start
+
+2026-12-04 18:32:24.107 INFO  [32384] [CServerManager::SM_GetSolutionVersion@1517] SDK: UncompressOneFile start.
+
+2026-12-04 18:32:24.107 INFO  [32384] [CServerManager::SM_GetSolutionVersion@1524] SDK: UncompressOneFile end.
+
+2026-12-04 18:32:24.107 INFO  [32384] [CServerManager::SM_GetSolutionVersion@1546] end
+
+2026-12-04 18:32:24.107 INFO  [32384] [CServerManager::SM_LoadSolution@1811] SM_GetSolutionVersion:[V4.2.1]
+
+2026-12-04 18:32:24.107 INFO  [32384] [CServerManager::SM_LoadSolution@1820] Judge end.
+
+2026-12-04 18:32:24.108 INFO  [32384] [CServerManager::SM_LoadSolution@1909] end
+
+2026-12-04 18:32:24.108 INFO  [19104] [CServerManager::ParseLoadSolBeginInfo@28953] SDK: Callback load solution start information start.
+
+2026-12-04 18:32:24.115 INFO  [19104] [CServerManager::ParseLoadSolBeginInfo@28970] SDK: Callback load solution start information end. ClientType:[1] Path:[D:\DMData\CustomerX\VisionSolution\HKVision.sol]
+
+2026-12-04 18:32:24.115 INFO  [19104] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[15]
+
+2026-12-04 18:32:24.457 INFO  [19104] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[30]
+
+2026-12-04 18:32:24.463 INFO  [19104] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[50]
+
+2026-12-04 18:32:32.286 INFO  [19104] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[75]
+
+2026-12-04 18:32:32.286 INFO  [19104] [CServerManager::ParseGlobalProcessObjectInfo@33500] SDK: Cb global and process object information start.
+
+2026-12-04 18:32:32.289 INFO  [19104] [CServerManager::ParseGlobalProcessObjectInfo@33514] SDK: Cb global and process object information end.
+
+2026-12-04 18:32:32.289 INFO  [19104] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[85]
+
+2026-12-04 18:32:32.289 INFO  [19104] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[90]
+
+2026-12-04 18:32:32.305 INFO  [19104] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[100]
+
+2026-12-04 18:32:32.305 INFO  [19104] [CServerManager::ParseLoadSolEndInfo@29038] SDK: Callback load solution end information start. nClientType:[1]; nStatus:[0]
+
+2026-12-04 18:32:32.311 INFO  [19104] [CClientManager::PF_GetSolutionPath@9249] begin.
+
+2026-12-04 18:32:32.311 INFO  [19104] [CServerManager::SM_GetSolutionPath@21257] start.
+
+2026-12-04 18:32:32.311 INFO  [19104] [CServerManager::SM_GetSolutionPath@21364] end.
+
+2026-12-04 18:32:32.311 INFO  [19104] [CClientManager::PF_GetSolutionPath@9297] end.
+
+2026-12-04 18:32:32.313 INFO  [19104] [CServerManager::ParseLoadSolEndInfo@29051] SDK: Callback load solution end information end.
+
+2026-12-04 18:32:32.313 INFO  [19104] [CServerManager::ParseExecuteAfterLoadInfo@30835] SDK: Callback execute state after load info start.
+
+2026-12-04 18:32:32.313 INFO  [19104] [CServerManager::ParseExecuteAfterLoadInfo@30852] SDK: Callback execute state after load info end. State:[0]
+
+2026-12-04 18:32:32.315 INFO  [32384] [CServerManager::SM_SetServerReadyEvent@13160] start
+
+2026-12-04 18:32:32.315 INFO  [32384] [CServerManager::SM_SetServerReadyEvent@13173] end
+
+2026-12-04 18:34:37.513 INFO  [40264] [CServerManager::PrintLog@36739] ======================================== 4.2.0 build Jun  2 2023 16:56:11 Start Print Log ========================================
+
+2026-12-04 18:34:37.526 INFO  [40264] [CClientManager::Init@5426] begin.
+
+2026-12-04 18:34:37.526 INFO  [40264] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:34:37.526 INFO  [40264] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:34:37.526 INFO  [40264] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:34:37.526 INFO  [40264] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:34:37.526 INFO  [40264] [CClientManager::Init@5444] end.nRet[0]
+
+2026-12-04 18:34:37.526 INFO  [40264] [CClientManager::PF_DetectAndStartServer@12507] begin.
+
+2026-12-04 18:34:37.526 INFO  [40264] [CServerManager::DetectService@34464] SDK: DetectService by OpenSCManager start
+
+2026-12-04 18:34:37.526 INFO  [40264] [CServerManager::DetectService@34529] end
+
+2026-12-04 18:34:37.526 INFO  [40264] [CClientManager::PF_DetectAndStartServer@12702] end.
+
+2026-12-04 18:34:37.526 INFO  [40264] [CClientManager::PF_CreateHandle@1447] begin. nHandleType:[0]
+
+2026-12-04 18:34:37.538 INFO  [40264] [CClientManager::PF_CreateHandle@1475] SDK: Third software start server by exe.
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::SM_Init@388] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInit@23753] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::StopModuResSub@25260] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::StopModuResSub@25270] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::StopModuReportSub@25157] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::StopModuReportSub@25167] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::StopSub@25034] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::StopSub@25044] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:34:37.538 WARN  [40264] [CServerManager::UnRegisterModule@24970] SDK: m_hCommunicationReq is NULL.
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInit@23797] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::InitReadSendBuffer@23808] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::InitReadSendBuffer@23855] end
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::SM_Init@423] SDK: InitReadSendBuffer success.pstPlatformBasicInfo->nRepIp[0x7f000001],nport[5556]
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::SM_Init@442] SDK: GetAdapterInfo success. Info:[127.0.0.1]
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::InitSub@23962] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:34:37.538 INFO  [40264] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitSub@24032] end
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::SM_Init@480] SDK: InitSub success.
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitModuReportSub@24067] start
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitModuReportSub@24120] end
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::SM_Init@489] SDK: InitModuReportSub success.
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitProxySub@24155] start
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitProxySub@24223] end
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::SM_Init@498] SDK: InitProxySub success.
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitHeartPair@24539] start
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitHeartPair@24574] SDK: request heartbeat addr[tcp://127.0.0.1:64664]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitHeartPair@24645] end
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::SM_Init@506] SDK: InitHeartPair success.
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitReq@24259] start
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:34:37.554 WARN  [40264] [CServerManager::UnRegisterModule@24970] SDK: m_hCommunicationReq is NULL.
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitReq@24316] Bind address:[tcp://127.0.0.1:64665]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitReq@24320] Bind address:[tcp://127.0.0.1:64665], nRet:[0]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitReq@24324] SetSocketOpt, nRet:[0]
+
+2026-12-04 18:34:37.554 INFO  [40264] [CServerManager::InitReq@24328] SetSocketOpt, nRet:[0]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CServerManager::InitReq@24404] SDK:Connect addr:[tcp://127.0.0.1:5556], nRet:[0]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CServerManager::InitReq@24414] SDK: Connect to vmserver rep[tcp://127.0.0.1:5556]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CServerManager::GetProxyRegisterState@23328] start.
+
+2026-12-04 18:34:37.574 INFO  [40264] [CServerManager::GetProxyRegisterState@23400] end.
+
+2026-12-04 18:34:37.574 INFO  [40264] [CServerManager::RegisterModule@24677] start
+
+2026-12-04 18:34:37.574 INFO  [40264] [CServerManager::GetProcessDirectoryById@34953] SDK: Process path:[C:\Program Files\VisionMaster4.2.0\Applications\Server]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CServerManager::RegisterModule@24753] SDK: Register RepAddress:[]; Proxy pub address:[tcp://0.0.0.0:65441]
+
+2026-12-04 18:34:37.574 INFO  [40264] [CServerManager::RegisterModule@24755] SDK: Register info. ClientType:[1]; GUID:[127.0.0.1:3EA1E812FB024B6F8139A92130BD67EC]
+
+2026-12-04 18:34:37.625 INFO  [40264] [CServerManager::RegisterModule@24956] end
+
+2026-12-04 18:34:37.625 INFO  [40264] [CServerManager::InitReq@24498] end
+
+2026-12-04 18:34:37.625 INFO  [40264] [CServerManager::SM_Init@515] SDK: InitReq success.
+
+2026-12-04 18:34:37.625 INFO  [40264] [CServerManager::SM_Init@524] SDK: StartSub success.
+
+2026-12-04 18:34:37.625 INFO  [40264] [CServerManager::SM_Init@533] SDK: StartModuReportSub success.
+
+2026-12-04 18:34:37.625 INFO  [40264] [CServerManager::StartModuResSub@25235] start
+
+2026-12-04 18:34:37.625 INFO  [40264] [CServerManager::StartModuResSub@25248] end
+
+2026-12-04 18:34:37.625 INFO  [40264] [CServerManager::SM_Init@543] SDK: StartModuResSub success.
+
+2026-12-04 18:34:37.625 INFO  [40264] [CServerManager::ProxyP2PConnect@37329] Begin
+
+2026-12-04 18:34:37.625 INFO  [40264] [CServerManager::GetProxyP2PAddr@37273] start
+
+2026-12-04 18:34:37.625 INFO  [39364] [CServerManager::ModuResSubThreadProcess@25298] start
+
+2026-12-04 18:34:37.625 INFO  [5144] [CServerManager::HeartPairThreadProcess@26251] start
+
+2026-12-04 18:34:37.625 INFO  [21380] [CServerManager::ModuReportSubThreadProcess@25195] start
+
+2026-12-04 18:34:37.625 INFO  [41536] [CServerManager::SubThreadProcess@25072] start
+
+2026-12-04 18:34:37.625 INFO  [40264] [CServerManager::GetProxyP2PAddr@37319] end
+
+2026-12-04 18:34:37.625 INFO  [40264] [ProxyP2PComm::InitP2PComm@60] start
+
+2026-12-04 18:34:37.635 INFO  [40264] [ProxyP2PComm::InitP2PComm@97] end
+
+2026-12-04 18:34:37.635 INFO  [40264] [CServerManager::ProxyP2PConnect@37344] End
+
+2026-12-04 18:34:37.635 INFO  [40264] [CServerManager::SM_Init@581] end
+
+2026-12-04 18:34:37.635 INFO  [40264] [CServerManager::SM_SetReportModuleResult_V2@14868] start
+
+2026-12-04 18:34:37.635 INFO  [40264] [CServerManager::SM_SetReportModuleResult_V2@14902] end
+
+2026-12-04 18:34:37.635 INFO  [40264] [CServerManager::SM_GetProcedureReentrant@21137] start.
+
+2026-12-04 18:34:37.635 INFO  [40264] [CServerManager::SM_GetProcedureReentrant@21172] SDK: SM_GetProcedureReentrant nRecvBufLen:[228]
+
+2026-12-04 18:34:37.635 INFO  [40264] [CServerManager::SM_GetProcedureReentrant@21220] end.
+
+2026-12-04 18:34:37.635 INFO  [40264] [CClientManager::PF_CreateHandle@1538] end.
+
+2026-12-04 18:34:38.183 INFO  [40264] [CServerManager::SM_RegisterOutputPlatformInfoCallBack@593] start
+
+2026-12-04 18:34:38.183 INFO  [40264] [CServerManager::SM_RegisterOutputPlatformInfoCallBack@619] end
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_CheckSolution@322] start
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_CheckSolution@342] end
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_LoadSolution@1714] start
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_CheckSolution@322] start
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_CheckSolution@342] end
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_LoadSolution@1798] m_bIsTool:[0]
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_LoadSolution@1801] Judge start.
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_GetSolutionVersion@1497] start
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_GetSolutionVersion@1517] SDK: UncompressOneFile start.
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_GetSolutionVersion@1524] SDK: UncompressOneFile end.
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_GetSolutionVersion@1546] end
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_LoadSolution@1811] SM_GetSolutionVersion:[V4.2.1]
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_LoadSolution@1820] Judge end.
+
+2026-12-04 18:34:38.195 INFO  [40264] [CServerManager::SM_LoadSolution@1909] end
+
+2026-12-04 18:34:38.195 INFO  [41536] [CServerManager::ParseLoadSolBeginInfo@28953] SDK: Callback load solution start information start.
+
+2026-12-04 18:34:38.203 INFO  [41536] [CServerManager::ParseLoadSolBeginInfo@28970] SDK: Callback load solution start information end. ClientType:[1] Path:[D:\DMData\CustomerX\VisionSolution\HKVision.sol]
+
+2026-12-04 18:34:38.203 INFO  [41536] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[15]
+
+2026-12-04 18:34:38.548 INFO  [41536] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[30]
+
+2026-12-04 18:34:38.560 INFO  [41536] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[50]
+
+2026-12-04 18:34:44.397 INFO  [41536] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[75]
+
+2026-12-04 18:34:44.397 INFO  [41536] [CServerManager::ParseGlobalProcessObjectInfo@33500] SDK: Cb global and process object information start.
+
+2026-12-04 18:34:44.399 INFO  [41536] [CServerManager::ParseGlobalProcessObjectInfo@33514] SDK: Cb global and process object information end.
+
+2026-12-04 18:34:44.399 INFO  [41536] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[85]
+
+2026-12-04 18:34:44.399 INFO  [41536] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[90]
+
+2026-12-04 18:34:44.410 INFO  [41536] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[100]
+
+2026-12-04 18:34:44.410 INFO  [41536] [CServerManager::ParseLoadSolEndInfo@29038] SDK: Callback load solution end information start. nClientType:[1]; nStatus:[0]
+
+2026-12-04 18:34:44.410 INFO  [41536] [CClientManager::PF_GetSolutionPath@9249] begin.
+
+2026-12-04 18:34:44.413 INFO  [41536] [CServerManager::SM_GetSolutionPath@21257] start.
+
+2026-12-04 18:34:44.413 INFO  [41536] [CServerManager::SM_GetSolutionPath@21364] end.
+
+2026-12-04 18:34:44.413 INFO  [41536] [CClientManager::PF_GetSolutionPath@9297] end.
+
+2026-12-04 18:34:44.413 INFO  [41536] [CServerManager::ParseLoadSolEndInfo@29051] SDK: Callback load solution end information end.
+
+2026-12-04 18:34:44.413 INFO  [41536] [CServerManager::ParseExecuteAfterLoadInfo@30835] SDK: Callback execute state after load info start.
+
+2026-12-04 18:34:44.413 INFO  [41536] [CServerManager::ParseExecuteAfterLoadInfo@30852] SDK: Callback execute state after load info end. State:[0]
+
+2026-12-04 18:34:44.418 INFO  [40264] [CServerManager::SM_SetServerReadyEvent@13160] start
+
+2026-12-04 18:34:44.418 INFO  [40264] [CServerManager::SM_SetServerReadyEvent@13173] end
+
+2026-12-04 18:35:09.534 INFO  [47676] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:35:09.534 INFO  [47676] [CServerManager::SM_GetAllProcessList@5416] end
+
+2026-12-04 18:35:09.681 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[10000]
+
+2026-12-04 18:35:09.681 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:35:09.681 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.681 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:35:09.681 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.681 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:35:09.681 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:35:09.681 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[10000]
+
+2026-12-04 18:35:09.681 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.681 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3118]
+
+2026-12-04 18:35:09.681 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.681 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [3118]
+
+2026-12-04 18:35:09.681 INFO  [47676] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:35:09.681 INFO  [47676] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:35:09.681 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[6]
+
+2026-12-04 18:35:09.686 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:35:09.691 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[10001]
+
+2026-12-04 18:35:09.691 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:35:09.691 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.691 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:35:09.691 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.691 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:35:09.691 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:35:09.691 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[10001]
+
+2026-12-04 18:35:09.691 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.691 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3649]
+
+2026-12-04 18:35:09.691 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.691 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [3649]
+
+2026-12-04 18:35:09.691 INFO  [47676] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:35:09.691 INFO  [47676] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:35:09.691 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[12]
+
+2026-12-04 18:35:09.691 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:35:09.698 INFO  [47676] [CServerManager::SM_GetAllGlobalModule@17632] start.
+
+2026-12-04 18:35:09.698 INFO  [47676] [CServerManager::SM_GetAllGlobalModule@17761] end.
+
+2026-12-04 18:35:09.702 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[2]
+
+2026-12-04 18:35:09.702 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:35:09.702 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.702 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:35:09.702 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.702 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:35:09.702 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:35:09.702 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[2]
+
+2026-12-04 18:35:09.702 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.702 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:35:09.702 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.702 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:35:09.702 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:35:09.710 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:35:09.710 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[SourceIndex], nRecvBufLen:[33]
+
+2026-12-04 18:35:09.710 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:35:09.711 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:35:09.711 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[TargetIndex], nRecvBufLen:[33]
+
+2026-12-04 18:35:09.711 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:35:09.711 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:35:09.711 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[Position], nRecvBufLen:[93]
+
+2026-12-04 18:35:09.711 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:35:09.714 INFO  [47676] [CServerManager::SM_GetMultiModuEnableState@6103] start
+
+2026-12-04 18:35:09.714 INFO  [47676] [CServerManager::SM_GetMultiModuEnableState@6215] end
+
+2026-12-04 18:35:09.716 INFO  [43292] [CServerManager::SM_ContinousRunStart_V30@4876] start. ProcessID = [10000]
+
+2026-12-04 18:35:09.716 INFO  [43292] [CServerManager::SM_ContinousRunStart_V30@4902] end
+
+2026-12-04 18:35:09.716 INFO  [41536] [CServerManager::ParseContinusRunStartInfo@29747] SDK: Callback the specifies process continuously executes start information start.
+
+2026-12-04 18:35:09.722 INFO  [41536] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:35:09.722 INFO  [41536] [CServerManager::SM_GetAllProcessList@5416] end
+
+2026-12-04 18:35:09.725 INFO  [43292] [CServerManager::SM_ExecuteOnce_V30@4828] start. ProcessID = [10000]
+
+2026-12-04 18:35:09.725 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[1]
+
+2026-12-04 18:35:09.731 ERROR [43292] [CServerManager::SendCommand@26945] Server: Recv msg is not OK.chRecvBuf[Err*-536870127]
+
+2026-12-04 18:35:09.731 ERROR [43292] [CServerManager::SM_ExecuteOnce_V30@4865] SDK: SendCommand fail. nRet = [e0000311]
+
+2026-12-04 18:35:09.731 INFO  [41536] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[10000]
+
+2026-12-04 18:35:09.731 INFO  [41536] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:35:09.731 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.732 INFO  [43292] [CClientManager::PF_GetErrorMsg@521] begin.
+
+2026-12-04 18:35:09.732 INFO  [43292] [CClientManager::PF_GetErrorMsg@1419] end.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[10000]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3118]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [3118]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[6]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[10001]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[10001]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3649]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [3649]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[12]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_GetAllGlobalModule@17632] start.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_GetAllGlobalModule@17761] end.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[2]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[2]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[SourceIndex], nRecvBufLen:[33]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[TargetIndex], nRecvBufLen:[33]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[Position], nRecvBufLen:[93]
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_GetMultiModuEnableState@6103] start
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::SM_GetMultiModuEnableState@6215] end
+
+2026-12-04 18:35:09.732 INFO  [41536] [CServerManager::ParseContinusRunStartInfo@29760] SDK: Callback the specifies process continuously executes start information end.
+
+2026-12-04 18:35:09.777 INFO  [47676] [CServerManager::SM_GetUIParamValueByObject@14168] start.
+
+2026-12-04 18:35:09.777 INFO  [47676] [CServerManager::SM_GetUIParamValueByObject@14236] SDK: DataType size:[1]
+
+2026-12-04 18:35:09.777 INFO  [47676] [CServerManager::SM_GetUIParamValueByObject@14313] end.
+
+2026-12-04 18:35:09.804 INFO  [47676] [CServerManager::SM_SetNoneReportModuleResult@14939] start.
+
+2026-12-04 18:35:09.805 INFO  [47676] [CServerManager::SM_SetNoneReportModuleResult@14963] end.
+
+2026-12-04 18:35:09.810 INFO  [47676] [CServerManager::SM_GetFirstLayerModuleTree@14319] start.
+
+2026-12-04 18:35:09.813 INFO  [47676] [CServerManager::SM_GetFirstLayerModuleTree@14438] end.
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[0]
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:35:09.910 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.910 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [611]
+
+2026-12-04 18:35:09.910 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [611]
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8698] GetIoNum:[5]
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[0]
+
+2026-12-04 18:35:09.910 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:09.910 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [2193]
+
+2026-12-04 18:35:09.910 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [2193]
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[9]
+
+2026-12-04 18:35:09.910 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[1]
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:35:10.140 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:10.140 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3792]
+
+2026-12-04 18:35:10.140 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [3792]
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8698] GetIoNum:[4]
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[1]
+
+2026-12-04 18:35:10.140 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:35:10.140 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [6781]
+
+2026-12-04 18:35:10.140 INFO  [47676] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [6781]
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[15]
+
+2026-12-04 18:35:10.140 INFO  [47676] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:35:10.144 INFO  [47676] [CServerManager::SM_QueryModuleRunningState@15077] start.
+
+2026-12-04 18:35:10.144 INFO  [47676] [CServerManager::SM_QueryModuleRunningState@15087] SDK: SM_QueryModuleRunningState nModuleNum:[2]
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_QueryModuleRunningState@15133] SDK: SM_QueryModuleRunningState nRecvBufLen:[738]
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_QueryModuleRunningState@15195] end.
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[SourceIndex], nRecvBufLen:[55]
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[TargetIndex], nRecvBufLen:[55]
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[Position], nRecvBufLen:[81]
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_GetMultiModuEnableState@6103] start
+
+2026-12-04 18:35:10.148 INFO  [47676] [CServerManager::SM_GetMultiModuEnableState@6215] end
+
+2026-12-04 18:35:10.158 INFO  [47676] [CServerManager::SM_GetMultiModuleSubscribe@17463] start.
+
+2026-12-04 18:35:10.158 INFO  [47676] [CServerManager::SM_GetMultiModuleSubscribe@17626] end.
+
+2026-12-04 18:35:11.113 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[1], ProcessTime:[1375.791870]
+
+2026-12-04 18:35:11.113 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[2]
+
+2026-12-04 18:35:12.588 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[2], ProcessTime:[1491.171387]
+
+2026-12-04 18:35:12.588 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[3]
+
+2026-12-04 18:35:14.014 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[3], ProcessTime:[1424.705078]
+
+2026-12-04 18:35:14.014 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[4]
+
+2026-12-04 18:35:15.437 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[4], ProcessTime:[1423.340088]
+
+2026-12-04 18:35:15.437 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[5]
+
+2026-12-04 18:35:16.866 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[5], ProcessTime:[1429.395508]
+
+2026-12-04 18:35:16.866 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[6]
+
+2026-12-04 18:35:17.665 INFO  [47676] [CServerManager::SM_GetProcedureShieldGlobalCtrl@5944] start
+
+2026-12-04 18:35:17.665 INFO  [47676] [CServerManager::SM_GetProcedureShieldGlobalCtrl@6021] end
+
+2026-12-04 18:35:17.691 INFO  [47676] [CServerManager::SM_GetMultiModuleConnect@17260] start.
+
+2026-12-04 18:35:17.691 INFO  [47676] [CServerManager::SM_GetMultiModuleConnect@17306] SDK: GetModuleConnectInProc nRecvBufLen:[6]
+
+2026-12-04 18:35:17.691 WARN  [47676] [CServerManager::SM_GetMultiModuleConnect@17438] SDK: No pre-module connection information.
+
+2026-12-04 18:35:17.691 INFO  [47676] [CServerManager::SM_GetMultiModuleConnect@17457] end.
+
+2026-12-04 18:35:17.701 INFO  [47676] [CServerManager::SM_GetMultiModuleConnect@17260] start.
+
+2026-12-04 18:35:17.701 INFO  [47676] [CServerManager::SM_GetMultiModuleConnect@17306] SDK: GetModuleConnectInProc nRecvBufLen:[7]
+
+2026-12-04 18:35:17.701 WARN  [47676] [CServerManager::SM_GetMultiModuleConnect@17406] SDK: Next module connection information is null
+
+2026-12-04 18:35:17.701 INFO  [47676] [CServerManager::SM_GetMultiModuleConnect@17457] end.
+
+2026-12-04 18:35:17.845 INFO  [47676] [CServerManager::SM_GetMultiModuleConnect@17260] start.
+
+2026-12-04 18:35:17.845 INFO  [47676] [CServerManager::SM_GetMultiModuleConnect@17306] SDK: GetModuleConnectInProc nRecvBufLen:[9]
+
+2026-12-04 18:35:17.845 INFO  [47676] [CServerManager::SM_GetMultiModuleConnect@17457] end.
+
+2026-12-04 18:35:17.872 INFO  [47676] [CServerManager::SM_SetUIParamValue@13943] start.
+
+2026-12-04 18:35:17.872 INFO  [47676] [CServerManager::SM_SetUIParamValue@13957] SDK: SetUIParamValue name:[CheckedImages], data len:[21]
+
+2026-12-04 18:35:17.872 INFO  [47676] [CServerManager::SM_SetUIParamValue@14050] end.
+
+2026-12-04 18:35:18.363 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[6], ProcessTime:[1496.103027]
+
+2026-12-04 18:35:18.363 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[7]
+
+2026-12-04 18:35:19.754 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[7], ProcessTime:[1391.256958]
+
+2026-12-04 18:35:19.754 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[8]
+
+2026-12-04 18:35:21.262 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[8], ProcessTime:[1506.114502]
+
+2026-12-04 18:35:21.262 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[9]
+
+2026-12-04 18:35:22.708 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[9], ProcessTime:[1447.573730]
+
+2026-12-04 18:35:22.708 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[10]
+
+2026-12-04 18:35:22.935 INFO  [47676] [CServerManager::SM_SetUIParamValue@13943] start.
+
+2026-12-04 18:35:22.935 INFO  [47676] [CServerManager::SM_SetUIParamValue@13957] SDK: SetUIParamValue name:[CheckedImages], data len:[21]
+
+2026-12-04 18:35:22.935 INFO  [47676] [CServerManager::SM_SetUIParamValue@14050] end.
+
+2026-12-04 18:35:24.169 INFO  [47676] [CServerManager::SM_GetUIParamValueByObject@14168] start.
+
+2026-12-04 18:35:24.174 INFO  [47676] [CServerManager::SM_GetUIParamValueByObject@14236] SDK: DataType size:[1]
+
+2026-12-04 18:35:24.179 INFO  [47676] [CServerManager::SM_GetUIParamValueByObject@14313] end.
+
+2026-12-04 18:35:24.179 INFO  [47676] [CServerManager::SM_SetReportModuleResult@14784] start.
+
+2026-12-04 18:35:24.179 INFO  [47676] [CServerManager::SM_SetReportModuleResult@14861] end.
+
+2026-12-04 18:35:24.195 INFO  [47676] [CServerManager::SM_GetMultiModuleSubscribe@17463] start.
+
+2026-12-04 18:35:24.195 INFO  [47676] [CServerManager::SM_GetMultiModuleSubscribe@17626] end.
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::SM_QueryModuleHistoryResult@15202] start.
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::SM_QueryModuleHistoryResult@15286] SDK: QueryModuleHistoryResult nModuleID:[1], nIndex:[0], nResultNum:[40]
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::SM_QueryModuleHistoryResult@15321] SDK: QueryModuleHistoryResult nRecvBufLen:[4750]
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::ParseQueryModuHistoryProtocol@10026] SDK: resultNum:[9], totalNum:[9]
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::ParseQueryModuleResults@22947] end.
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::ParseQueryModuleResults@22947] end.
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::ParseQueryModuleResults@22947] end.
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::ParseQueryModuleResults@22947] end.
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::ParseQueryModuleResults@22947] end.
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::ParseQueryModuleResults@22947] end.
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::ParseQueryModuleResults@22947] end.
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::ParseQueryModuleResults@22947] end.
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::ParseQueryModuleResults@22947] end.
+
+2026-12-04 18:35:24.200 INFO  [47676] [CServerManager::SM_QueryModuleHistoryResult@15379] end.
+
+2026-12-04 18:35:24.215 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[10], ProcessTime:[1506.981689]
+
+2026-12-04 18:35:24.215 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[11]
+
+2026-12-04 18:35:24.219 INFO  [47676] [CServerManager::SM_GetUIParamValueByObject@14168] start.
+
+2026-12-04 18:35:24.219 INFO  [47676] [CServerManager::SM_GetUIParamValueByObject@14236] SDK: DataType size:[1]
+
+2026-12-04 18:35:24.219 INFO  [47676] [CServerManager::SM_GetUIParamValueByObject@14313] end.
+
+2026-12-04 18:35:24.219 INFO  [47676] [CServerManager::SM_SetReportModuleResult@14784] start.
+
+2026-12-04 18:35:24.219 INFO  [47676] [CServerManager::SM_SetReportModuleResult@14861] end.
+
+2026-12-04 18:35:24.260 INFO  [47676] [CServerManager::SM_GetMultiModuleSubscribe@17463] start.
+
+2026-12-04 18:35:24.260 WARN  [47676] [CServerManager::SM_GetMultiModuleSubscribe@17566] Server: Parse get module subscribe in process information fail. []
+
+2026-12-04 18:35:24.260 WARN  [47676] [CServerManager::SM_GetMultiModuleSubscribe@17567] SDK: The number of module subscribe info is 0.
+
+2026-12-04 18:35:24.260 INFO  [47676] [CServerManager::SM_GetMultiModuleSubscribe@17626] end.
+
+2026-12-04 18:35:24.561 INFO  [47676] [CServerManager::SM_SetUIParamValue@13943] start.
+
+2026-12-04 18:35:24.561 INFO  [47676] [CServerManager::SM_SetUIParamValue@13957] SDK: SetUIParamValue name:[Position], data len:[16]
+
+2026-12-04 18:35:24.563 INFO  [47676] [CServerManager::SM_SetUIParamValue@14050] end.
+
+2026-12-04 18:35:25.624 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[11], ProcessTime:[1407.463867]
+
+2026-12-04 18:35:25.624 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[12]
+
+2026-12-04 18:35:25.806 INFO  [47676] [CServerManager::SM_SetUIParamValue@13943] start.
+
+2026-12-04 18:35:25.806 INFO  [47676] [CServerManager::SM_SetUIParamValue@13957] SDK: SetUIParamValue name:[Position], data len:[16]
+
+2026-12-04 18:35:25.806 INFO  [47676] [CServerManager::SM_SetUIParamValue@14050] end.
+
+2026-12-04 18:35:27.112 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[12], ProcessTime:[1488.720093]
+
+2026-12-04 18:35:27.112 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[13]
+
+2026-12-04 18:35:27.522 INFO  [3796] [CClientManager::CM_SaveSolution@7185] SDK: Save solution path:[D:\DMData\CustomerX\VisionSolution\HKVision.sol]
+
+2026-12-04 18:35:27.522 INFO  [3796] [CServerManager::SM_SaveSolution@1287] start
+
+2026-12-04 18:35:27.522 INFO  [3796] [CServerManager::SM_SaveSolution@1295] SDK: Path:[D:\DMData\CustomerX\VisionSolution\HKVision.sol]
+
+2026-12-04 18:35:27.522 INFO  [3796] [CServerManager::SM_SaveSolution@1303] SDK: Save solution data len:[0]
+
+2026-12-04 18:35:27.522 INFO  [3796] [CServerManager::SM_SaveSolution@1426] end
+
+2026-12-04 18:35:27.563 INFO  [41536] [CServerManager::ParseSaveSolBeginInfo@28197] SDK: Callback SaveSolution start information start.
+
+2026-12-04 18:35:27.563 INFO  [41536] [CServerManager::ParseSaveSolBeginInfo@28214] SDK: Callback SaveSolution start information end. ClientType:[1] Path:[D:\DMData\CustomerX\VisionSolution\HKVision.sol]
+
+2026-12-04 18:35:27.563 INFO  [41536] [CServerManager::ParseSaveProgressInfo@28631] SDK: Cb save solution process:[20]
+
+2026-12-04 18:35:27.563 INFO  [41536] [CServerManager::ParseSaveProgressInfo@28631] SDK: Cb save solution process:[40]
+
+2026-12-04 18:35:27.573 INFO  [41536] [CServerManager::ParseSaveProgressInfo@28631] SDK: Cb save solution process:[60]
+
+2026-12-04 18:35:27.594 INFO  [41536] [CServerManager::ParseSaveProgressInfo@28631] SDK: Cb save solution process:[80]
+
+2026-12-04 18:35:27.596 INFO  [41536] [CServerManager::ParseSaveProgressInfo@28631] SDK: Cb save solution process:[90]
+
+2026-12-04 18:35:27.659 INFO  [41536] [CServerManager::ParseSaveProgressInfo@28631] SDK: Cb save solution process:[100]
+
+2026-12-04 18:35:27.659 INFO  [41536] [CServerManager::ParseSaveSolEndInfo@28268] SDK: Write save file normal.
+
+2026-12-04 18:35:27.659 INFO  [41536] [CServerManager::ParseSaveSolEndInfo@28320] SDK: Callback save end information start. nStatus:[0]
+
+2026-12-04 18:35:27.660 INFO  [41536] [CServerManager::ParseSaveSolEndInfo@28333] SDK: Callback save end information end.
+
+2026-12-04 18:35:28.629 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[13], ProcessTime:[1516.657104]
+
+2026-12-04 18:35:28.629 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[14]
+
+2026-12-04 18:35:30.144 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[14], ProcessTime:[1515.127319]
+
+2026-12-04 18:35:30.144 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[15]
+
+2026-12-04 18:35:31.590 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[15], ProcessTime:[1445.064575]
+
+2026-12-04 18:35:31.590 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[16]
+
+2026-12-04 18:35:33.044 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[16], ProcessTime:[1453.076172]
+
+2026-12-04 18:35:33.044 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[17]
+
+2026-12-04 18:35:34.502 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[17], ProcessTime:[1459.449951]
+
+2026-12-04 18:35:34.502 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[18]
+
+2026-12-04 18:35:36.028 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[18], ProcessTime:[1525.821045]
+
+2026-12-04 18:35:36.028 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[19]
+
+2026-12-04 18:35:37.470 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[19], ProcessTime:[1441.543823]
+
+2026-12-04 18:35:37.470 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[20]
+
+2026-12-04 18:35:39.037 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[20], ProcessTime:[1566.749390]
+
+2026-12-04 18:35:39.037 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[21]
+
+2026-12-04 18:35:40.085 INFO  [47676] [CServerManager::SM_SetUIParamValue@13943] start.
+
+2026-12-04 18:35:40.085 INFO  [47676] [CServerManager::SM_SetUIParamValue@13957] SDK: SetUIParamValue name:[CheckedImages], data len:[21]
+
+2026-12-04 18:35:40.085 INFO  [47676] [CServerManager::SM_SetUIParamValue@14050] end.
+
+2026-12-04 18:35:40.605 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[21], ProcessTime:[1566.920044]
+
+2026-12-04 18:35:40.605 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[22]
+
+2026-12-04 18:35:42.024 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[22], ProcessTime:[1419.745850]
+
+2026-12-04 18:35:42.024 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[23]
+
+2026-12-04 18:35:42.910 INFO  [47676] [CServerManager::SM_SetUIParamValue@13943] start.
+
+2026-12-04 18:35:42.910 INFO  [47676] [CServerManager::SM_SetUIParamValue@13957] SDK: SetUIParamValue name:[CheckedImages], data len:[21]
+
+2026-12-04 18:35:42.910 INFO  [47676] [CServerManager::SM_SetUIParamValue@14050] end.
+
+2026-12-04 18:35:43.503 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[23], ProcessTime:[1478.293701]
+
+2026-12-04 18:35:43.503 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[24]
+
+2026-12-04 18:35:44.927 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[24], ProcessTime:[1423.621948]
+
+2026-12-04 18:35:44.927 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[25]
+
+2026-12-04 18:35:45.160 INFO  [47676] [CServerManager::SM_SetUIParamValue@13943] start.
+
+2026-12-04 18:35:45.160 INFO  [47676] [CServerManager::SM_SetUIParamValue@13957] SDK: SetUIParamValue name:[CheckedImages], data len:[21]
+
+2026-12-04 18:35:45.160 INFO  [47676] [CServerManager::SM_SetUIParamValue@14050] end.
+
+2026-12-04 18:35:46.337 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[25], ProcessTime:[1408.746460]
+
+2026-12-04 18:35:46.337 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[26]
+
+2026-12-04 18:35:47.747 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[26], ProcessTime:[1410.873413]
+
+2026-12-04 18:35:47.747 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[27]
+
+2026-12-04 18:35:49.195 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[27], ProcessTime:[1447.504517]
+
+2026-12-04 18:35:49.195 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[28]
+
+2026-12-04 18:35:50.772 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[28], ProcessTime:[1577.411499]
+
+2026-12-04 18:35:50.772 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[29]
+
+2026-12-04 18:35:52.259 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[29], ProcessTime:[1486.638306]
+
+2026-12-04 18:35:52.259 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[30]
+
+2026-12-04 18:35:53.708 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[30], ProcessTime:[1447.532104]
+
+2026-12-04 18:35:53.708 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[31]
+
+2026-12-04 18:35:55.187 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[31], ProcessTime:[1480.068359]
+
+2026-12-04 18:35:55.187 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[32]
+
+2026-12-04 18:35:56.732 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[32], ProcessTime:[1544.594971]
+
+2026-12-04 18:35:56.732 INFO  [39364] [CServerManager::ParseOutputResForSP@31738] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[1], BatchID:[33]
+
+2026-12-04 18:35:58.070 INFO  [47676] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:35:58.070 INFO  [47676] [CServerManager::SM_GetAllProcessList@5416] end
+
+2026-12-04 18:35:58.070 INFO  [47676] [CServerManager::SM_StopExecute_V30@4909] start. ProcessID = [10000], WaitTime = [3]
+
+2026-12-04 18:35:58.159 INFO  [39364] [CServerManager::ParseOutputResForSP@31928] SDK: Callback work state info. ProcessID:[10000] , WorkStatus:[0], BatchID:[33], ProcessTime:[1426.840210]
+
+2026-12-04 18:35:58.159 INFO  [47676] [CServerManager::SM_StopExecute_V30@4935] end
+
+2026-12-04 18:35:58.159 INFO  [46892] [CServerManager::SM_CloseSolution@2521] start
+
+2026-12-04 18:35:58.159 INFO  [41536] [CServerManager::ParseProcessStopRunInfo@29885] SDK: Stop from server nStopIndex:[0]
+
+2026-12-04 18:35:58.162 INFO  [39364] [CServerManager::ParseOutputResForSP@31966] SDK: Callback procedure stop execute info end. nProcessID:[10000]; nStatus:[0]; m_nStopIndex:[7]
+
+2026-12-04 18:35:58.162 INFO  [39364] [CServerManager::ParseOutputResForSP@31966] SDK: Callback procedure stop execute info end. nProcessID:[10000]; nStatus:[0]; m_nStopIndex:[8]
+
+2026-12-04 18:35:58.162 INFO  [39364] [CServerManager::ParseOutputResForSP@31966] SDK: Callback procedure stop execute info end. nProcessID:[10001]; nStatus:[0]; m_nStopIndex:[9]
+
+2026-12-04 18:35:58.162 INFO  [41536] [CServerManager::CallbackStopStatus@22991] SDK: Asny Callback procedure stop execute info end. nProcessID:[10000]; nStatus:[0]
+
+2026-12-04 18:35:58.162 INFO  [41536] [CServerManager::ParseProcessStopRunInfo@29885] SDK: Stop from server nStopIndex:[0]
+
+2026-12-04 18:35:58.162 INFO  [41536] [CServerManager::CallbackStopStatus@22991] SDK: Asny Callback procedure stop execute info end. nProcessID:[10001]; nStatus:[0]
+
+2026-12-04 18:35:58.548 INFO  [41536] [CServerManager::ParseServerCloseSolInfo@33724] SDK: Cb close solution information start.
+
+2026-12-04 18:35:58.548 INFO  [46892] [CServerManager::SM_CloseSolution@2551] end
+
+2026-12-04 18:35:58.548 INFO  [46892] [CServerManager::StopThreadResource@23730] start
+
+2026-12-04 18:35:58.548 INFO  [46892] [CServerManager::StopModuResSub@25260] start
+
+2026-12-04 18:35:58.548 INFO  [47676] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:35:58.548 ERROR [47676] [CServerManager::SM_GetAllProcessList@5399] Server: Recv msg is not OK.
+
+2026-12-04 18:35:58.548 ERROR [47676] [CServerManager::SM_GetAllProcessList@5412] catch... nRet = [e0000316]
+
+2026-12-04 18:35:58.548 INFO  [47676] [CClientManager::PF_GetErrorMsg@521] begin.
+
+2026-12-04 18:35:58.548 INFO  [47676] [CClientManager::PF_GetErrorMsg@1419] end.
+
+2026-12-04 18:35:58.548 INFO  [47676] [CServerManager::SM_GetAllGlobalModule@17632] start.
+
+2026-12-04 18:35:58.548 WARN  [47676] [CServerManager::SM_GetAllGlobalModule@17700] SDK: Module list is null.
+
+2026-12-04 18:35:58.548 INFO  [47676] [CServerManager::SM_GetAllGlobalModule@17761] end.
+
+2026-12-04 18:35:58.568 INFO  [41536] [CServerManager::ParseServerCloseSolInfo@33741] SDK: Cb close solution status information end.
+
+2026-12-04 18:35:58.577 INFO  [39364] [CServerManager::ModuResSubThreadProcessByHKRMQ@25405] end
+
+2026-12-04 18:35:58.577 INFO  [46892] [CServerManager::StopModuResSub@25270] end
+
+2026-12-04 18:35:58.577 INFO  [46892] [CServerManager::StopModuReportSub@25157] start
+
+2026-12-04 18:35:58.989 INFO  [21380] [CServerManager::ModuReportSubThreadProcess@25224] end
+
+2026-12-04 18:35:58.989 INFO  [46892] [CServerManager::StopModuReportSub@25167] end
+
+2026-12-04 18:35:58.989 INFO  [46892] [CServerManager::StopSub@25034] start
+
+2026-12-04 18:35:59.071 INFO  [41536] [CServerManager::SubThreadProcess@25122] end
+
+2026-12-04 18:35:59.071 INFO  [46892] [CServerManager::StopSub@25044] end
+
+2026-12-04 18:35:59.071 INFO  [46892] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:35:59.102 INFO  [5144] [CServerManager::HeartPairThreadProcess@26823] SDK: The heart process is normally disconnected.
+
+2026-12-04 18:35:59.102 INFO  [46892] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:35:59.102 INFO  [46892] [CServerManager::StopThreadResource@23742] end
+
+2026-12-04 18:35:59.102 INFO  [46892] [CClientManager::UnloadThirdFormWndProc@4197] SDK: UnloadThirdFormWndProc m_hThirdHWND is NULL.
+
+2026-12-04 18:35:59.115 INFO  [46892] [CClientManager::PF_DestroyHandle@1549] begin.
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::DeInit@23753] start
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::StopModuResSub@25260] start
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::StopModuResSub@25270] end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::StopModuReportSub@25157] start
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::StopModuReportSub@25167] end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::StopSub@25034] start
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::StopSub@25044] end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:35:59.115 INFO  [46892] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:35:59.116 INFO  [46892] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:35:59.116 INFO  [46892] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:35:59.116 INFO  [46892] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:35:59.123 INFO  [46892] [CServerManager::UnRegisterModule@24999] end
+
+2026-12-04 18:35:59.123 INFO  [46892] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:35:59.123 INFO  [46892] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:35:59.123 INFO  [46892] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:35:59.123 INFO  [46892] [CServerManager::DeInit@23797] end
+
+2026-12-04 18:35:59.123 INFO  [46892] [CClientManager::PF_DestroyHandle@1586] end.
+
+2026-12-04 18:35:59.123 INFO  [46892] [CClientManager::PF_DetectAndStopServer@13454] begin.
+
+2026-12-04 18:35:59.123 INFO  [46892] [CServerManager::DetectService@34464] SDK: DetectService by OpenSCManager start
+
+2026-12-04 18:35:59.123 INFO  [46892] [CServerManager::DetectService@34529] end
+
+2026-12-04 18:35:59.123 INFO  [46892] [CClientManager::ServiceStop@4926] begin.
+
+2026-12-04 18:35:59.720 INFO  [46892] [CClientManager::ServiceStop@4972] end.
+
+2026-12-04 18:35:59.720 INFO  [46892] [CClientManager::PF_DetectAndStopServer@13479] end.
+
+2026-12-04 18:35:59.720 INFO  [46892] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:35:59.720 INFO  [46892] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:35:59.720 INFO  [46892] [CClientManager::PF_DeInitPrintLog@6940] SDK: Destroy Zmq context start.
+
+2026-12-04 18:35:59.720 INFO  [46892] [CClientManager::PF_DeInitPrintLog@6945] SDK: Destroy Zmq context end.
+
+2026-12-04 18:37:15.364 INFO  [38292] [CServerManager::PrintLog@36739] ======================================== 4.2.0 build Jun  2 2023 16:56:11 Start Print Log ========================================
+
+2026-12-04 18:37:15.374 INFO  [38292] [CClientManager::Init@5426] begin.
+
+2026-12-04 18:37:15.374 INFO  [38292] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:37:15.374 INFO  [38292] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:37:15.374 INFO  [38292] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:37:15.374 INFO  [38292] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:37:15.374 INFO  [38292] [CClientManager::Init@5444] end.nRet[0]
+
+2026-12-04 18:37:15.374 INFO  [38292] [CClientManager::PF_DetectAndStartServer@12507] begin.
+
+2026-12-04 18:37:15.374 INFO  [38292] [CServerManager::DetectService@34464] SDK: DetectService by OpenSCManager start
+
+2026-12-04 18:37:15.374 ERROR [38292] [CServerManager::DetectService@34498] SDK: DetectService Server current state is stopped or stop pending.
+
+2026-12-04 18:37:15.376 INFO  [38292] [CClientManager::ServiceRun@4741] begin.
+
+2026-12-04 18:37:15.396 INFO  [38292] [CClientManager::ServiceRun@4915] end.
+
+2026-12-04 18:37:15.396 INFO  [38292] [CClientManager::PF_DetectAndStartServer@12702] end.
+
+2026-12-04 18:37:15.396 INFO  [38292] [CClientManager::PF_CreateHandle@1447] begin. nHandleType:[0]
+
+2026-12-04 18:37:15.409 INFO  [38292] [CClientManager::PF_CreateHandle@1475] SDK: Third software start server by exe.
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::SM_Init@388] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInit@23753] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::StopModuResSub@25260] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::StopModuResSub@25270] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::StopModuReportSub@25157] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::StopModuReportSub@25167] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::StopSub@25034] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::StopSub@25044] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:37:15.409 WARN  [38292] [CServerManager::UnRegisterModule@24970] SDK: m_hCommunicationReq is NULL.
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInit@23797] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::InitReadSendBuffer@23808] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::InitReadSendBuffer@23855] end
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::SM_Init@423] SDK: InitReadSendBuffer success.pstPlatformBasicInfo->nRepIp[0x7f000001],nport[5556]
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::SM_Init@442] SDK: GetAdapterInfo success. Info:[127.0.0.1]
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::InitSub@23962] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:37:15.409 INFO  [38292] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitSub@24032] end
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::SM_Init@480] SDK: InitSub success.
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitModuReportSub@24067] start
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitModuReportSub@24120] end
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::SM_Init@489] SDK: InitModuReportSub success.
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitProxySub@24155] start
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitProxySub@24223] end
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::SM_Init@498] SDK: InitProxySub success.
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitHeartPair@24539] start
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitHeartPair@24574] SDK: request heartbeat addr[tcp://127.0.0.1:57145]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitHeartPair@24645] end
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::SM_Init@506] SDK: InitHeartPair success.
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitReq@24259] start
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:37:15.420 WARN  [38292] [CServerManager::UnRegisterModule@24970] SDK: m_hCommunicationReq is NULL.
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitReq@24316] Bind address:[tcp://127.0.0.1:57146]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitReq@24320] Bind address:[tcp://127.0.0.1:57146], nRet:[0]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitReq@24324] SetSocketOpt, nRet:[0]
+
+2026-12-04 18:37:15.420 INFO  [38292] [CServerManager::InitReq@24328] SetSocketOpt, nRet:[0]
+
+2026-12-04 18:37:15.691 INFO  [38292] [CServerManager::InitReq@24404] SDK:Connect addr:[tcp://127.0.0.1:5556], nRet:[0]
+
+2026-12-04 18:37:15.691 INFO  [38292] [CServerManager::InitReq@24414] SDK: Connect to vmserver rep[tcp://127.0.0.1:5556]
+
+2026-12-04 18:37:15.691 INFO  [38292] [CServerManager::GetProxyRegisterState@23328] start.
+
+2026-12-04 18:37:16.015 INFO  [38292] [CServerManager::GetProxyRegisterState@23400] end.
+
+2026-12-04 18:37:16.015 INFO  [38292] [CServerManager::RegisterModule@24677] start
+
+2026-12-04 18:37:16.015 INFO  [38292] [CServerManager::GetProcessDirectoryById@34953] SDK: Process path:[C:\Program Files\VisionMaster4.2.0\Applications\Server]
+
+2026-12-04 18:37:16.015 INFO  [38292] [CServerManager::RegisterModule@24753] SDK: Register RepAddress:[]; Proxy pub address:[tcp://0.0.0.0:57153]
+
+2026-12-04 18:37:16.015 INFO  [38292] [CServerManager::RegisterModule@24755] SDK: Register info. ClientType:[1]; GUID:[127.0.0.1:D19626E820464361BBDD925E12710B02]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::RegisterModule@24956] end
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::InitReq@24498] end
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::SM_Init@515] SDK: InitReq success.
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::SM_Init@524] SDK: StartSub success.
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::SM_Init@533] SDK: StartModuReportSub success.
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::StartModuResSub@25235] start
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::StartModuResSub@25248] end
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::SM_Init@543] SDK: StartModuResSub success.
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::ProxyP2PConnect@37329] Begin
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::GetProxyP2PAddr@37273] start
+
+2026-12-04 18:37:16.056 INFO  [45624] [CServerManager::HeartPairThreadProcess@26251] start
+
+2026-12-04 18:37:16.056 INFO  [36336] [CServerManager::SubThreadProcess@25072] start
+
+2026-12-04 18:37:16.056 INFO  [6276] [CServerManager::ModuReportSubThreadProcess@25195] start
+
+2026-12-04 18:37:16.056 INFO  [34484] [CServerManager::ModuResSubThreadProcess@25298] start
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::GetProxyP2PAddr@37319] end
+
+2026-12-04 18:37:16.056 INFO  [38292] [ProxyP2PComm::InitP2PComm@60] start
+
+2026-12-04 18:37:16.056 INFO  [38292] [ProxyP2PComm::InitP2PComm@97] end
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::ProxyP2PConnect@37344] End
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::SM_Init@581] end
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::SM_SetReportModuleResult_V2@14868] start
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::SM_SetReportModuleResult_V2@14902] end
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::SM_GetProcedureReentrant@21137] start.
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::SM_GetProcedureReentrant@21172] SDK: SM_GetProcedureReentrant nRecvBufLen:[228]
+
+2026-12-04 18:37:16.056 INFO  [38292] [CServerManager::SM_GetProcedureReentrant@21220] end.
+
+2026-12-04 18:37:16.056 INFO  [38292] [CClientManager::PF_CreateHandle@1538] end.
+
+2026-12-04 18:37:16.488 INFO  [38292] [CServerManager::SM_RegisterOutputPlatformInfoCallBack@593] start
+
+2026-12-04 18:37:16.488 INFO  [38292] [CServerManager::SM_RegisterOutputPlatformInfoCallBack@619] end
+
+2026-12-04 18:37:16.495 INFO  [38292] [CServerManager::SM_CheckSolution@322] start
+
+2026-12-04 18:37:16.495 INFO  [38292] [CServerManager::SM_CheckSolution@342] end
+
+2026-12-04 18:37:16.495 INFO  [38292] [CServerManager::SM_LoadSolution@1714] start
+
+2026-12-04 18:37:16.495 INFO  [38292] [CServerManager::SM_CheckSolution@322] start
+
+2026-12-04 18:37:16.495 INFO  [38292] [CServerManager::SM_CheckSolution@342] end
+
+2026-12-04 18:37:16.495 INFO  [38292] [CServerManager::SM_LoadSolution@1798] m_bIsTool:[0]
+
+2026-12-04 18:37:16.495 INFO  [38292] [CServerManager::SM_LoadSolution@1801] Judge start.
+
+2026-12-04 18:37:16.495 INFO  [38292] [CServerManager::SM_GetSolutionVersion@1497] start
+
+2026-12-04 18:37:16.495 INFO  [38292] [CServerManager::SM_GetSolutionVersion@1517] SDK: UncompressOneFile start.
+
+2026-12-04 18:37:16.495 INFO  [38292] [CServerManager::SM_GetSolutionVersion@1524] SDK: UncompressOneFile end.
+
+2026-12-04 18:37:16.536 INFO  [38292] [CServerManager::SM_GetSolutionVersion@1546] end
+
+2026-12-04 18:37:16.536 INFO  [38292] [CServerManager::SM_LoadSolution@1811] SM_GetSolutionVersion:[V4.2.1]
+
+2026-12-04 18:37:16.536 INFO  [38292] [CServerManager::SM_LoadSolution@1820] Judge end.
+
+2026-12-04 18:37:16.536 INFO  [38292] [CServerManager::SM_LoadSolution@1909] end
+
+2026-12-04 18:37:16.536 INFO  [36336] [CServerManager::ParseLoadSolBeginInfo@28953] SDK: Callback load solution start information start.
+
+2026-12-04 18:37:16.544 INFO  [36336] [CServerManager::ParseLoadSolBeginInfo@28970] SDK: Callback load solution start information end. ClientType:[1] Path:[D:\DMData\CustomerX\VisionSolution\HKVision.sol]
+
+2026-12-04 18:37:16.544 INFO  [36336] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[15]
+
+2026-12-04 18:37:16.831 INFO  [36336] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[30]
+
+2026-12-04 18:37:16.857 INFO  [36336] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[50]
+
+2026-12-04 18:37:21.856 INFO  [49072] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:37:21.859 ERROR [49072] [CServerManager::SM_GetAllProcessList@5399] Server: Recv msg is not OK.
+
+2026-12-04 18:37:21.859 ERROR [49072] [CServerManager::SM_GetAllProcessList@5412] catch... nRet = [e000000d]
+
+2026-12-04 18:37:21.859 INFO  [49072] [CClientManager::PF_GetErrorMsg@521] begin.
+
+2026-12-04 18:37:21.859 INFO  [49072] [CClientManager::PF_GetErrorMsg@1419] end.
+
+2026-12-04 18:37:22.563 INFO  [36336] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[75]
+
+2026-12-04 18:37:22.563 INFO  [36336] [CServerManager::ParseGlobalProcessObjectInfo@33500] SDK: Cb global and process object information start.
+
+2026-12-04 18:37:22.563 INFO  [49072] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:37:22.563 INFO  [49072] [CServerManager::SM_GetAllProcessList@5416] end
+
+2026-12-04 18:37:22.585 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[10000]
+
+2026-12-04 18:37:22.585 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:37:22.585 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:37:22.585 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:37:22.585 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:37:22.585 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:37:22.585 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:37:22.585 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[10000]
+
+2026-12-04 18:37:22.585 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:37:22.585 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3118]
+
+2026-12-04 18:37:22.585 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:37:22.585 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [3118]
+
+2026-12-04 18:37:22.585 INFO  [49072] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:37:22.585 INFO  [49072] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:37:22.585 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[6]
+
+2026-12-04 18:37:22.585 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:37:22.597 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[10001]
+
+2026-12-04 18:37:22.597 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:37:22.597 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:37:22.597 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:37:22.597 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:37:22.597 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:37:22.597 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:37:22.597 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[10001]
+
+2026-12-04 18:37:22.597 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:37:22.597 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3649]
+
+2026-12-04 18:37:22.597 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:37:22.597 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [3649]
+
+2026-12-04 18:37:22.597 INFO  [49072] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:37:22.597 INFO  [49072] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:37:22.597 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[12]
+
+2026-12-04 18:37:22.597 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:37:22.602 INFO  [49072] [CServerManager::SM_GetAllGlobalModule@17632] start.
+
+2026-12-04 18:37:22.602 INFO  [49072] [CServerManager::SM_GetAllGlobalModule@17761] end.
+
+2026-12-04 18:37:22.604 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[2]
+
+2026-12-04 18:37:22.604 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:37:22.604 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:37:22.604 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:37:22.604 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:37:22.604 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:37:22.604 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:37:22.604 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[2]
+
+2026-12-04 18:37:22.604 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:37:22.604 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:37:22.604 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:37:22.604 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:37:22.604 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:37:22.615 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:37:22.615 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[SourceIndex], nRecvBufLen:[33]
+
+2026-12-04 18:37:22.615 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:37:22.615 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:37:22.617 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[TargetIndex], nRecvBufLen:[33]
+
+2026-12-04 18:37:22.617 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:37:22.617 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:37:22.617 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[Position], nRecvBufLen:[93]
+
+2026-12-04 18:37:22.617 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:37:22.617 INFO  [49072] [CServerManager::SM_GetMultiModuEnableState@6103] start
+
+2026-12-04 18:37:22.617 INFO  [49072] [CServerManager::SM_GetMultiModuEnableState@6215] end
+
+2026-12-04 18:37:22.617 INFO  [36336] [CServerManager::ParseGlobalProcessObjectInfo@33514] SDK: Cb global and process object information end.
+
+2026-12-04 18:37:22.617 INFO  [36336] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[85]
+
+2026-12-04 18:37:22.617 INFO  [36336] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[90]
+
+2026-12-04 18:37:22.617 INFO  [36336] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[100]
+
+2026-12-04 18:37:22.617 INFO  [36336] [CServerManager::ParseLoadSolEndInfo@29038] SDK: Callback load solution end information start. nClientType:[1]; nStatus:[0]
+
+2026-12-04 18:37:22.617 INFO  [36336] [CClientManager::PF_GetSolutionPath@9249] begin.
+
+2026-12-04 18:37:22.617 INFO  [36336] [CServerManager::SM_GetSolutionPath@21257] start.
+
+2026-12-04 18:37:22.617 INFO  [36336] [CServerManager::SM_GetSolutionPath@21364] end.
+
+2026-12-04 18:37:22.617 INFO  [36336] [CClientManager::PF_GetSolutionPath@9297] end.
+
+2026-12-04 18:37:22.622 INFO  [36336] [CServerManager::ParseLoadSolEndInfo@29051] SDK: Callback load solution end information end.
+
+2026-12-04 18:37:22.622 INFO  [36336] [CServerManager::ParseExecuteAfterLoadInfo@30835] SDK: Callback execute state after load info start.
+
+2026-12-04 18:37:22.622 INFO  [36336] [CServerManager::ParseExecuteAfterLoadInfo@30852] SDK: Callback execute state after load info end. State:[0]
+
+2026-12-04 18:37:22.632 INFO  [38292] [CServerManager::SM_SetServerReadyEvent@13160] start
+
+2026-12-04 18:37:22.632 INFO  [38292] [CServerManager::SM_SetServerReadyEvent@13173] end
+
+2026-12-04 18:37:22.645 INFO  [49072] [CServerManager::SM_GetUIParamValueByObject@14168] start.
+
+2026-12-04 18:37:22.645 INFO  [49072] [CServerManager::SM_GetUIParamValueByObject@14236] SDK: DataType size:[1]
+
+2026-12-04 18:37:22.645 INFO  [49072] [CServerManager::SM_GetUIParamValueByObject@14313] end.
+
+2026-12-04 18:37:22.658 INFO  [49072] [CServerManager::SM_GetMultiModuleConnect@17260] start.
+
+2026-12-04 18:37:22.660 INFO  [49072] [CServerManager::SM_GetMultiModuleConnect@17306] SDK: GetModuleConnectInProc nRecvBufLen:[9]
+
+2026-12-04 18:37:22.660 INFO  [49072] [CServerManager::SM_GetMultiModuleConnect@17457] end.
+
+2026-12-04 18:37:22.663 INFO  [49072] [CServerManager::SM_GetProcedureShieldGlobalCtrl@5944] start
+
+2026-12-04 18:37:22.665 INFO  [49072] [CServerManager::SM_GetProcedureShieldGlobalCtrl@6021] end
+
+2026-12-04 18:37:22.665 INFO  [49072] [CServerManager::SM_SetReportModuleResult@14784] start.
+
+2026-12-04 18:37:22.665 INFO  [49072] [CServerManager::SM_SetReportModuleResult@14861] end.
+
+2026-12-04 18:37:22.676 INFO  [49072] [CServerManager::SM_GetFirstLayerModuleTree@14319] start.
+
+2026-12-04 18:37:22.676 INFO  [49072] [CServerManager::SM_GetFirstLayerModuleTree@14438] end.
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[0]
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:37:22.684 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:37:22.684 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [611]
+
+2026-12-04 18:37:22.684 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [611]
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8698] GetIoNum:[5]
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[0]
+
+2026-12-04 18:37:22.684 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:37:22.684 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [2193]
+
+2026-12-04 18:37:22.684 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [2193]
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[9]
+
+2026-12-04 18:37:22.684 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:37:22.694 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[1]
+
+2026-12-04 18:37:22.694 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:37:22.694 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:37:22.694 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3792]
+
+2026-12-04 18:37:22.694 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:37:22.694 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [3792]
+
+2026-12-04 18:37:22.694 INFO  [49072] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:37:22.694 INFO  [49072] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:37:22.694 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8698] GetIoNum:[4]
+
+2026-12-04 18:37:22.694 INFO  [49072] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:37:22.696 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[1]
+
+2026-12-04 18:37:22.696 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:37:22.697 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [6781]
+
+2026-12-04 18:37:22.697 INFO  [49072] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:37:22.697 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [6781]
+
+2026-12-04 18:37:22.697 INFO  [49072] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:37:22.697 INFO  [49072] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:37:22.697 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[15]
+
+2026-12-04 18:37:22.697 INFO  [49072] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:37:22.697 INFO  [49072] [CServerManager::SM_QueryModuleRunningState@15077] start.
+
+2026-12-04 18:37:22.697 INFO  [49072] [CServerManager::SM_QueryModuleRunningState@15087] SDK: SM_QueryModuleRunningState nModuleNum:[2]
+
+2026-12-04 18:37:22.702 INFO  [49072] [CServerManager::SM_QueryModuleRunningState@15133] SDK: SM_QueryModuleRunningState nRecvBufLen:[738]
+
+2026-12-04 18:37:22.702 INFO  [49072] [CServerManager::SM_QueryModuleRunningState@15195] end.
+
+2026-12-04 18:37:22.704 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:37:22.704 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[SourceIndex], nRecvBufLen:[55]
+
+2026-12-04 18:37:22.704 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:37:22.704 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:37:22.704 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[TargetIndex], nRecvBufLen:[55]
+
+2026-12-04 18:37:22.704 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:37:22.704 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:37:22.704 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[Position], nRecvBufLen:[81]
+
+2026-12-04 18:37:22.704 INFO  [49072] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:37:22.704 INFO  [49072] [CServerManager::SM_GetMultiModuEnableState@6103] start
+
+2026-12-04 18:37:22.706 INFO  [49072] [CServerManager::SM_GetMultiModuEnableState@6215] end
+
+2026-12-04 18:37:22.717 INFO  [49072] [CServerManager::SM_GetMultiModuleSubscribe@17463] start.
+
+2026-12-04 18:37:22.717 INFO  [49072] [CServerManager::SM_GetMultiModuleSubscribe@17626] end.
+
+2026-12-04 18:37:22.837 INFO  [49072] [CServerManager::SM_GetMultiModuleConnect@17260] start.
+
+2026-12-04 18:37:22.837 INFO  [49072] [CServerManager::SM_GetMultiModuleConnect@17306] SDK: GetModuleConnectInProc nRecvBufLen:[6]
+
+2026-12-04 18:37:22.837 WARN  [49072] [CServerManager::SM_GetMultiModuleConnect@17438] SDK: No pre-module connection information.
+
+2026-12-04 18:37:22.837 INFO  [49072] [CServerManager::SM_GetMultiModuleConnect@17457] end.
+
+2026-12-04 18:37:22.848 INFO  [49072] [CServerManager::SM_GetMultiModuleConnect@17260] start.
+
+2026-12-04 18:37:22.848 INFO  [49072] [CServerManager::SM_GetMultiModuleConnect@17306] SDK: GetModuleConnectInProc nRecvBufLen:[7]
+
+2026-12-04 18:37:22.848 WARN  [49072] [CServerManager::SM_GetMultiModuleConnect@17406] SDK: Next module connection information is null
+
+2026-12-04 18:37:22.848 INFO  [49072] [CServerManager::SM_GetMultiModuleConnect@17457] end.
+
+2026-12-04 18:37:27.565 INFO  [49072] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:37:27.566 INFO  [49072] [CServerManager::SM_GetAllProcessList@5416] end
+
+2026-12-04 18:37:27.566 INFO  [41556] [CServerManager::SM_CloseSolution@2521] start
+
+2026-12-04 18:37:27.570 INFO  [34484] [CServerManager::ParseOutputResForSP@31966] SDK: Callback procedure stop execute info end. nProcessID:[10000]; nStatus:[0]; m_nStopIndex:[1]
+
+2026-12-04 18:37:27.570 INFO  [34484] [CServerManager::ParseOutputResForSP@31966] SDK: Callback procedure stop execute info end. nProcessID:[10001]; nStatus:[0]; m_nStopIndex:[2]
+
+2026-12-04 18:37:27.571 INFO  [36336] [CServerManager::ParseProcessStopRunInfo@29885] SDK: Stop from server nStopIndex:[0]
+
+2026-12-04 18:37:27.571 INFO  [36336] [CServerManager::CallbackStopStatus@22991] SDK: Asny Callback procedure stop execute info end. nProcessID:[10000]; nStatus:[0]
+
+2026-12-04 18:37:27.571 INFO  [36336] [CServerManager::ParseProcessStopRunInfo@29885] SDK: Stop from server nStopIndex:[0]
+
+2026-12-04 18:37:27.571 INFO  [36336] [CServerManager::CallbackStopStatus@22991] SDK: Asny Callback procedure stop execute info end. nProcessID:[10001]; nStatus:[0]
+
+2026-12-04 18:37:27.983 INFO  [36336] [CServerManager::ParseServerCloseSolInfo@33724] SDK: Cb close solution information start.
+
+2026-12-04 18:37:27.983 INFO  [41556] [CServerManager::SM_CloseSolution@2551] end
+
+2026-12-04 18:37:27.983 INFO  [41556] [CServerManager::StopThreadResource@23730] start
+
+2026-12-04 18:37:27.983 INFO  [41556] [CServerManager::StopModuResSub@25260] start
+
+2026-12-04 18:37:27.983 INFO  [49072] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:37:27.983 ERROR [49072] [CServerManager::SM_GetAllProcessList@5399] Server: Recv msg is not OK.
+
+2026-12-04 18:37:27.983 ERROR [49072] [CServerManager::SM_GetAllProcessList@5412] catch... nRet = [e0000316]
+
+2026-12-04 18:37:27.983 INFO  [49072] [CClientManager::PF_GetErrorMsg@521] begin.
+
+2026-12-04 18:37:27.983 INFO  [49072] [CClientManager::PF_GetErrorMsg@1419] end.
+
+2026-12-04 18:37:27.983 INFO  [49072] [CServerManager::SM_GetAllGlobalModule@17632] start.
+
+2026-12-04 18:37:27.983 WARN  [49072] [CServerManager::SM_GetAllGlobalModule@17700] SDK: Module list is null.
+
+2026-12-04 18:37:27.983 INFO  [49072] [CServerManager::SM_GetAllGlobalModule@17761] end.
+
+2026-12-04 18:37:27.989 INFO  [36336] [CServerManager::ParseServerCloseSolInfo@33741] SDK: Cb close solution status information end.
+
+2026-12-04 18:37:28.085 INFO  [34484] [CServerManager::ModuResSubThreadProcessByHKRMQ@25405] end
+
+2026-12-04 18:37:28.085 INFO  [41556] [CServerManager::StopModuResSub@25270] end
+
+2026-12-04 18:37:28.085 INFO  [41556] [CServerManager::StopModuReportSub@25157] start
+
+2026-12-04 18:37:28.168 INFO  [6276] [CServerManager::ModuReportSubThreadProcess@25224] end
+
+2026-12-04 18:37:28.168 INFO  [41556] [CServerManager::StopModuReportSub@25167] end
+
+2026-12-04 18:37:28.168 INFO  [41556] [CServerManager::StopSub@25034] start
+
+2026-12-04 18:37:28.496 INFO  [36336] [CServerManager::SubThreadProcess@25122] end
+
+2026-12-04 18:37:28.496 INFO  [41556] [CServerManager::StopSub@25044] end
+
+2026-12-04 18:37:28.496 INFO  [41556] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:37:28.506 INFO  [45624] [CServerManager::HeartPairThreadProcess@26823] SDK: The heart process is normally disconnected.
+
+2026-12-04 18:37:28.506 INFO  [41556] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:37:28.506 INFO  [41556] [CServerManager::StopThreadResource@23742] end
+
+2026-12-04 18:37:28.506 INFO  [41556] [CClientManager::UnloadThirdFormWndProc@4197] SDK: UnloadThirdFormWndProc m_hThirdHWND is NULL.
+
+2026-12-04 18:37:28.514 INFO  [41556] [CClientManager::PF_DestroyHandle@1549] begin.
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::DeInit@23753] start
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::StopModuResSub@25260] start
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::StopModuResSub@25270] end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::StopModuReportSub@25157] start
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::StopModuReportSub@25167] end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::StopSub@25034] start
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::StopSub@25044] end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:37:28.514 INFO  [41556] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:37:28.526 INFO  [41556] [CServerManager::UnRegisterModule@24999] end
+
+2026-12-04 18:37:28.526 INFO  [41556] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:37:28.526 INFO  [41556] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:37:28.526 INFO  [41556] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:37:28.526 INFO  [41556] [CServerManager::DeInit@23797] end
+
+2026-12-04 18:37:28.526 INFO  [41556] [CClientManager::PF_DestroyHandle@1586] end.
+
+2026-12-04 18:37:28.526 INFO  [41556] [CClientManager::PF_DetectAndStopServer@13454] begin.
+
+2026-12-04 18:37:28.526 INFO  [41556] [CServerManager::DetectService@34464] SDK: DetectService by OpenSCManager start
+
+2026-12-04 18:37:28.526 INFO  [41556] [CServerManager::DetectService@34529] end
+
+2026-12-04 18:37:28.526 INFO  [41556] [CClientManager::ServiceStop@4926] begin.
+
+2026-12-04 18:37:29.128 INFO  [41556] [CClientManager::ServiceStop@4972] end.
+
+2026-12-04 18:37:29.128 INFO  [41556] [CClientManager::PF_DetectAndStopServer@13479] end.
+
+2026-12-04 18:37:29.128 INFO  [41556] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:37:29.128 INFO  [41556] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:37:29.128 INFO  [41556] [CClientManager::PF_DeInitPrintLog@6940] SDK: Destroy Zmq context start.
+
+2026-12-04 18:37:29.128 INFO  [41556] [CClientManager::PF_DeInitPrintLog@6945] SDK: Destroy Zmq context end.
+
+2026-12-04 18:39:17.542 INFO  [44272] [CServerManager::PrintLog@36739] ======================================== 4.2.0 build Jun  2 2023 16:56:11 Start Print Log ========================================
+
+2026-12-04 18:39:17.557 INFO  [44272] [CClientManager::Init@5426] begin.
+
+2026-12-04 18:39:17.557 INFO  [44272] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:39:17.557 INFO  [44272] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:39:17.557 INFO  [44272] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:39:17.557 INFO  [44272] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:39:17.557 INFO  [44272] [CClientManager::Init@5444] end.nRet[0]
+
+2026-12-04 18:39:17.557 INFO  [44272] [CClientManager::PF_DetectAndStartServer@12507] begin.
+
+2026-12-04 18:39:17.557 INFO  [44272] [CServerManager::DetectService@34464] SDK: DetectService by OpenSCManager start
+
+2026-12-04 18:39:17.557 ERROR [44272] [CServerManager::DetectService@34498] SDK: DetectService Server current state is stopped or stop pending.
+
+2026-12-04 18:39:17.558 INFO  [44272] [CClientManager::ServiceRun@4741] begin.
+
+2026-12-04 18:39:17.572 INFO  [44272] [CClientManager::ServiceRun@4915] end.
+
+2026-12-04 18:39:17.572 INFO  [44272] [CClientManager::PF_DetectAndStartServer@12702] end.
+
+2026-12-04 18:39:17.572 INFO  [44272] [CClientManager::PF_CreateHandle@1447] begin. nHandleType:[0]
+
+2026-12-04 18:39:17.584 INFO  [44272] [CClientManager::PF_CreateHandle@1475] SDK: Third software start server by exe.
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::SM_Init@388] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInit@23753] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::StopModuResSub@25260] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::StopModuResSub@25270] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::StopModuReportSub@25157] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::StopModuReportSub@25167] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::StopSub@25034] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::StopSub@25044] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:39:17.584 WARN  [44272] [CServerManager::UnRegisterModule@24970] SDK: m_hCommunicationReq is NULL.
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInit@23797] end
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::InitReadSendBuffer@23808] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:39:17.584 INFO  [44272] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:39:17.585 INFO  [44272] [CServerManager::InitReadSendBuffer@23855] end
+
+2026-12-04 18:39:17.585 INFO  [44272] [CServerManager::SM_Init@423] SDK: InitReadSendBuffer success.pstPlatformBasicInfo->nRepIp[0x7f000001],nport[5556]
+
+2026-12-04 18:39:17.585 INFO  [44272] [CServerManager::SM_Init@442] SDK: GetAdapterInfo success. Info:[127.0.0.1]
+
+2026-12-04 18:39:17.585 INFO  [44272] [CServerManager::InitSub@23962] start
+
+2026-12-04 18:39:17.585 INFO  [44272] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:39:17.585 INFO  [44272] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitSub@24032] end
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::SM_Init@480] SDK: InitSub success.
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitModuReportSub@24067] start
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitModuReportSub@24120] end
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::SM_Init@489] SDK: InitModuReportSub success.
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitProxySub@24155] start
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitProxySub@24223] end
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::SM_Init@498] SDK: InitProxySub success.
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitHeartPair@24539] start
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitHeartPair@24574] SDK: request heartbeat addr[tcp://127.0.0.1:60798]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitHeartPair@24645] end
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::SM_Init@506] SDK: InitHeartPair success.
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitReq@24259] start
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:39:17.609 WARN  [44272] [CServerManager::UnRegisterModule@24970] SDK: m_hCommunicationReq is NULL.
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitReq@24316] Bind address:[tcp://127.0.0.1:60799]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitReq@24320] Bind address:[tcp://127.0.0.1:60799], nRet:[0]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitReq@24324] SetSocketOpt, nRet:[0]
+
+2026-12-04 18:39:17.609 INFO  [44272] [CServerManager::InitReq@24328] SetSocketOpt, nRet:[0]
+
+2026-12-04 18:39:17.892 INFO  [44272] [CServerManager::InitReq@24404] SDK:Connect addr:[tcp://127.0.0.1:5556], nRet:[0]
+
+2026-12-04 18:39:17.892 INFO  [44272] [CServerManager::InitReq@24414] SDK: Connect to vmserver rep[tcp://127.0.0.1:5556]
+
+2026-12-04 18:39:17.892 INFO  [44272] [CServerManager::GetProxyRegisterState@23328] start.
+
+2026-12-04 18:39:18.137 INFO  [44272] [CServerManager::GetProxyRegisterState@23400] end.
+
+2026-12-04 18:39:18.137 INFO  [44272] [CServerManager::RegisterModule@24677] start
+
+2026-12-04 18:39:18.139 INFO  [44272] [CServerManager::GetProcessDirectoryById@34953] SDK: Process path:[C:\Program Files\VisionMaster4.2.0\Applications\Server]
+
+2026-12-04 18:39:18.139 INFO  [44272] [CServerManager::RegisterModule@24753] SDK: Register RepAddress:[]; Proxy pub address:[tcp://0.0.0.0:60806]
+
+2026-12-04 18:39:18.139 INFO  [44272] [CServerManager::RegisterModule@24755] SDK: Register info. ClientType:[1]; GUID:[127.0.0.1:F575D93821CB487E9A39B5BF9D5AE3EF]
+
+2026-12-04 18:39:18.181 INFO  [44272] [CServerManager::RegisterModule@24956] end
+
+2026-12-04 18:39:18.181 INFO  [44272] [CServerManager::InitReq@24498] end
+
+2026-12-04 18:39:18.181 INFO  [44272] [CServerManager::SM_Init@515] SDK: InitReq success.
+
+2026-12-04 18:39:18.182 INFO  [44272] [CServerManager::SM_Init@524] SDK: StartSub success.
+
+2026-12-04 18:39:18.182 INFO  [44272] [CServerManager::SM_Init@533] SDK: StartModuReportSub success.
+
+2026-12-04 18:39:18.182 INFO  [44272] [CServerManager::StartModuResSub@25235] start
+
+2026-12-04 18:39:18.182 INFO  [44272] [CServerManager::StartModuResSub@25248] end
+
+2026-12-04 18:39:18.182 INFO  [44272] [CServerManager::SM_Init@543] SDK: StartModuResSub success.
+
+2026-12-04 18:39:18.182 INFO  [44272] [CServerManager::ProxyP2PConnect@37329] Begin
+
+2026-12-04 18:39:18.182 INFO  [44272] [CServerManager::GetProxyP2PAddr@37273] start
+
+2026-12-04 18:39:18.182 INFO  [10696] [CServerManager::HeartPairThreadProcess@26251] start
+
+2026-12-04 18:39:18.182 INFO  [37804] [CServerManager::SubThreadProcess@25072] start
+
+2026-12-04 18:39:18.182 INFO  [23256] [CServerManager::ModuReportSubThreadProcess@25195] start
+
+2026-12-04 18:39:18.182 INFO  [36100] [CServerManager::ModuResSubThreadProcess@25298] start
+
+2026-12-04 18:39:18.184 INFO  [44272] [CServerManager::GetProxyP2PAddr@37319] end
+
+2026-12-04 18:39:18.184 INFO  [44272] [ProxyP2PComm::InitP2PComm@60] start
+
+2026-12-04 18:39:18.195 INFO  [44272] [ProxyP2PComm::InitP2PComm@97] end
+
+2026-12-04 18:39:18.195 INFO  [44272] [CServerManager::ProxyP2PConnect@37344] End
+
+2026-12-04 18:39:18.195 INFO  [44272] [CServerManager::SM_Init@581] end
+
+2026-12-04 18:39:18.195 INFO  [44272] [CServerManager::SM_SetReportModuleResult_V2@14868] start
+
+2026-12-04 18:39:18.196 INFO  [44272] [CServerManager::SM_SetReportModuleResult_V2@14902] end
+
+2026-12-04 18:39:18.196 INFO  [44272] [CServerManager::SM_GetProcedureReentrant@21137] start.
+
+2026-12-04 18:39:18.197 INFO  [44272] [CServerManager::SM_GetProcedureReentrant@21172] SDK: SM_GetProcedureReentrant nRecvBufLen:[228]
+
+2026-12-04 18:39:18.197 INFO  [44272] [CServerManager::SM_GetProcedureReentrant@21220] end.
+
+2026-12-04 18:39:18.197 INFO  [44272] [CClientManager::PF_CreateHandle@1538] end.
+
+2026-12-04 18:39:18.857 INFO  [44272] [CServerManager::SM_RegisterOutputPlatformInfoCallBack@593] start
+
+2026-12-04 18:39:18.857 INFO  [44272] [CServerManager::SM_RegisterOutputPlatformInfoCallBack@619] end
+
+2026-12-04 18:39:18.867 INFO  [44272] [CServerManager::SM_CheckSolution@322] start
+
+2026-12-04 18:39:18.867 INFO  [44272] [CServerManager::SM_CheckSolution@342] end
+
+2026-12-04 18:39:18.868 INFO  [44272] [CServerManager::SM_LoadSolution@1714] start
+
+2026-12-04 18:39:18.868 INFO  [44272] [CServerManager::SM_CheckSolution@322] start
+
+2026-12-04 18:39:18.868 INFO  [44272] [CServerManager::SM_CheckSolution@342] end
+
+2026-12-04 18:39:18.868 INFO  [44272] [CServerManager::SM_LoadSolution@1798] m_bIsTool:[0]
+
+2026-12-04 18:39:18.868 INFO  [44272] [CServerManager::SM_LoadSolution@1801] Judge start.
+
+2026-12-04 18:39:18.868 INFO  [44272] [CServerManager::SM_GetSolutionVersion@1497] start
+
+2026-12-04 18:39:18.868 INFO  [44272] [CServerManager::SM_GetSolutionVersion@1517] SDK: UncompressOneFile start.
+
+2026-12-04 18:39:18.869 INFO  [44272] [CServerManager::SM_GetSolutionVersion@1524] SDK: UncompressOneFile end.
+
+2026-12-04 18:39:18.904 INFO  [44272] [CServerManager::SM_GetSolutionVersion@1546] end
+
+2026-12-04 18:39:18.904 INFO  [44272] [CServerManager::SM_LoadSolution@1811] SM_GetSolutionVersion:[V4.2.1]
+
+2026-12-04 18:39:18.904 INFO  [44272] [CServerManager::SM_LoadSolution@1820] Judge end.
+
+2026-12-04 18:39:18.906 INFO  [44272] [CServerManager::SM_LoadSolution@1909] end
+
+2026-12-04 18:39:18.906 INFO  [37804] [CServerManager::ParseLoadSolBeginInfo@28953] SDK: Callback load solution start information start.
+
+2026-12-04 18:39:18.914 INFO  [37804] [CServerManager::ParseLoadSolBeginInfo@28970] SDK: Callback load solution start information end. ClientType:[1] Path:[D:\DMData\CustomerX\VisionSolution\HKVision.sol]
+
+2026-12-04 18:39:18.915 INFO  [37804] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[15]
+
+2026-12-04 18:39:19.286 INFO  [37804] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[30]
+
+2026-12-04 18:39:19.306 INFO  [37804] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[50]
+
+2026-12-04 18:39:22.779 INFO  [43692] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:39:22.780 ERROR [43692] [CServerManager::SM_GetAllProcessList@5399] Server: Recv msg is not OK.
+
+2026-12-04 18:39:22.781 ERROR [43692] [CServerManager::SM_GetAllProcessList@5412] catch... nRet = [e000000d]
+
+2026-12-04 18:39:22.781 INFO  [43692] [CClientManager::PF_GetErrorMsg@521] begin.
+
+2026-12-04 18:39:22.781 INFO  [43692] [CClientManager::PF_GetErrorMsg@1419] end.
+
+2026-12-04 18:39:27.137 INFO  [37804] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[75]
+
+2026-12-04 18:39:27.137 INFO  [37804] [CServerManager::ParseGlobalProcessObjectInfo@33500] SDK: Cb global and process object information start.
+
+2026-12-04 18:39:27.141 INFO  [43692] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:39:27.143 INFO  [43692] [CServerManager::SM_GetAllProcessList@5416] end
+
+2026-12-04 18:39:27.178 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[10000]
+
+2026-12-04 18:39:27.178 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:39:27.178 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:39:27.181 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:39:27.181 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:39:27.181 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:39:27.181 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:39:27.181 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[10000]
+
+2026-12-04 18:39:27.181 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:39:27.182 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3118]
+
+2026-12-04 18:39:27.182 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:39:27.182 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [3118]
+
+2026-12-04 18:39:27.182 INFO  [43692] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:39:27.182 INFO  [43692] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:39:27.182 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[6]
+
+2026-12-04 18:39:27.182 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:39:27.194 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[10001]
+
+2026-12-04 18:39:27.194 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:39:27.194 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:39:27.196 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:39:27.196 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:39:27.196 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:39:27.196 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:39:27.196 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[10001]
+
+2026-12-04 18:39:27.196 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:39:27.199 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3649]
+
+2026-12-04 18:39:27.199 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:39:27.199 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [3649]
+
+2026-12-04 18:39:27.199 INFO  [43692] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:39:27.199 INFO  [43692] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:39:27.199 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[12]
+
+2026-12-04 18:39:27.199 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:39:27.201 INFO  [43692] [CServerManager::SM_GetAllGlobalModule@17632] start.
+
+2026-12-04 18:39:27.202 INFO  [43692] [CServerManager::SM_GetAllGlobalModule@17761] end.
+
+2026-12-04 18:39:27.218 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[2]
+
+2026-12-04 18:39:27.218 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:39:27.218 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:39:27.219 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:39:27.219 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:39:27.219 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:39:27.219 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:39:27.219 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[2]
+
+2026-12-04 18:39:27.219 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:39:27.220 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [1]
+
+2026-12-04 18:39:27.220 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:39:27.220 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [1]
+
+2026-12-04 18:39:27.220 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:39:27.224 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:39:27.226 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[SourceIndex], nRecvBufLen:[33]
+
+2026-12-04 18:39:27.226 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:39:27.228 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:39:27.229 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[TargetIndex], nRecvBufLen:[33]
+
+2026-12-04 18:39:27.229 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:39:27.231 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:39:27.232 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[Position], nRecvBufLen:[93]
+
+2026-12-04 18:39:27.232 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:39:27.234 INFO  [43692] [CServerManager::SM_GetMultiModuEnableState@6103] start
+
+2026-12-04 18:39:27.235 INFO  [43692] [CServerManager::SM_GetMultiModuEnableState@6215] end
+
+2026-12-04 18:39:27.235 INFO  [37804] [CServerManager::ParseGlobalProcessObjectInfo@33514] SDK: Cb global and process object information end.
+
+2026-12-04 18:39:27.235 INFO  [37804] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[85]
+
+2026-12-04 18:39:27.235 INFO  [37804] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[90]
+
+2026-12-04 18:39:27.235 INFO  [37804] [CServerManager::ParseLoadSolProgressInfo@29189] SDK: Cb load solution process:[100]
+
+2026-12-04 18:39:27.235 INFO  [37804] [CServerManager::ParseLoadSolEndInfo@29038] SDK: Callback load solution end information start. nClientType:[1]; nStatus:[0]
+
+2026-12-04 18:39:27.235 INFO  [37804] [CClientManager::PF_GetSolutionPath@9249] begin.
+
+2026-12-04 18:39:27.236 INFO  [37804] [CServerManager::SM_GetSolutionPath@21257] start.
+
+2026-12-04 18:39:27.236 INFO  [37804] [CServerManager::SM_GetSolutionPath@21364] end.
+
+2026-12-04 18:39:27.236 INFO  [37804] [CClientManager::PF_GetSolutionPath@9297] end.
+
+2026-12-04 18:39:27.237 INFO  [37804] [CServerManager::ParseLoadSolEndInfo@29051] SDK: Callback load solution end information end.
+
+2026-12-04 18:39:27.237 INFO  [37804] [CServerManager::ParseExecuteAfterLoadInfo@30835] SDK: Callback execute state after load info start.
+
+2026-12-04 18:39:27.237 INFO  [37804] [CServerManager::ParseExecuteAfterLoadInfo@30852] SDK: Callback execute state after load info end. State:[0]
+
+2026-12-04 18:39:27.238 INFO  [44272] [CServerManager::SM_SetServerReadyEvent@13160] start
+
+2026-12-04 18:39:27.238 INFO  [44272] [CServerManager::SM_SetServerReadyEvent@13173] end
+
+2026-12-04 18:39:27.270 INFO  [43692] [CServerManager::SM_GetUIParamValueByObject@14168] start.
+
+2026-12-04 18:39:27.272 INFO  [43692] [CServerManager::SM_GetUIParamValueByObject@14236] SDK: DataType size:[1]
+
+2026-12-04 18:39:27.272 INFO  [43692] [CServerManager::SM_GetUIParamValueByObject@14313] end.
+
+2026-12-04 18:39:27.285 INFO  [43692] [CServerManager::SM_GetMultiModuleConnect@17260] start.
+
+2026-12-04 18:39:27.286 INFO  [43692] [CServerManager::SM_GetMultiModuleConnect@17306] SDK: GetModuleConnectInProc nRecvBufLen:[9]
+
+2026-12-04 18:39:27.286 INFO  [43692] [CServerManager::SM_GetMultiModuleConnect@17457] end.
+
+2026-12-04 18:39:27.291 INFO  [43692] [CServerManager::SM_GetProcedureShieldGlobalCtrl@5944] start
+
+2026-12-04 18:39:27.292 INFO  [43692] [CServerManager::SM_GetProcedureShieldGlobalCtrl@6021] end
+
+2026-12-04 18:39:27.294 INFO  [43692] [CServerManager::SM_SetReportModuleResult@14784] start.
+
+2026-12-04 18:39:27.296 INFO  [43692] [CServerManager::SM_SetReportModuleResult@14861] end.
+
+2026-12-04 18:39:27.311 INFO  [43692] [CServerManager::SM_GetFirstLayerModuleTree@14319] start.
+
+2026-12-04 18:39:27.312 INFO  [43692] [CServerManager::SM_GetFirstLayerModuleTree@14438] end.
+
+2026-12-04 18:39:27.330 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[0]
+
+2026-12-04 18:39:27.330 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:39:27.330 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:39:27.331 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [611]
+
+2026-12-04 18:39:27.331 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:39:27.331 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [611]
+
+2026-12-04 18:39:27.331 INFO  [43692] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:39:27.331 INFO  [43692] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:39:27.331 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8698] GetIoNum:[5]
+
+2026-12-04 18:39:27.331 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:39:27.331 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[0]
+
+2026-12-04 18:39:27.331 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:39:27.333 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [2193]
+
+2026-12-04 18:39:27.333 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:39:27.333 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [2193]
+
+2026-12-04 18:39:27.333 INFO  [43692] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:39:27.333 INFO  [43692] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:39:27.333 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[9]
+
+2026-12-04 18:39:27.333 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:39:27.369 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8531] begin. nModuId=[1]
+
+2026-12-04 18:39:27.369 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8572] new end
+
+2026-12-04 18:39:27.369 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:39:27.371 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [3792]
+
+2026-12-04 18:39:27.371 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:39:27.371 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8655] SM_DynamicGetBinaryData BinaryLength = [3792]
+
+2026-12-04 18:39:27.371 INFO  [43692] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:39:27.371 INFO  [43692] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:39:27.371 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8698] GetIoNum:[4]
+
+2026-12-04 18:39:27.371 INFO  [43692] [CClientManager::CM_GetModuInputIOInfo@8744] end.
+
+2026-12-04 18:39:27.371 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8750] begin.moduleId=[1]
+
+2026-12-04 18:39:27.371 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4605] start
+
+2026-12-04 18:39:27.372 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4664] SDK: SM_GetBinaryData nRecvBufLen: [6781]
+
+2026-12-04 18:39:27.372 INFO  [43692] [CServerManager::SM_DynamicGetBinaryData@4784] end
+
+2026-12-04 18:39:27.372 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8876] SM_DynamicGetBinaryData BinaryLength = [6781]
+
+2026-12-04 18:39:27.372 INFO  [43692] [CClientManager::GetIoNum@8429] Start
+
+2026-12-04 18:39:27.372 INFO  [43692] [CClientManager::GetIoNum@8516] End
+
+2026-12-04 18:39:27.372 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8918] GetIoNum:[15]
+
+2026-12-04 18:39:27.372 INFO  [43692] [CClientManager::CM_GetModuOutputIOInfo@8963] end.
+
+2026-12-04 18:39:27.377 INFO  [43692] [CServerManager::SM_QueryModuleRunningState@15077] start.
+
+2026-12-04 18:39:27.377 INFO  [43692] [CServerManager::SM_QueryModuleRunningState@15087] SDK: SM_QueryModuleRunningState nModuleNum:[2]
+
+2026-12-04 18:39:27.378 INFO  [43692] [CServerManager::SM_QueryModuleRunningState@15133] SDK: SM_QueryModuleRunningState nRecvBufLen:[738]
+
+2026-12-04 18:39:27.378 INFO  [43692] [CServerManager::SM_QueryModuleRunningState@15195] end.
+
+2026-12-04 18:39:27.380 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:39:27.381 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[SourceIndex], nRecvBufLen:[55]
+
+2026-12-04 18:39:27.381 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:39:27.381 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:39:27.382 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[TargetIndex], nRecvBufLen:[55]
+
+2026-12-04 18:39:27.382 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:39:27.382 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17836] start.
+
+2026-12-04 18:39:27.383 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17903] SDK: FuzzyQueryUIParamValue name:[Position], nRecvBufLen:[81]
+
+2026-12-04 18:39:27.383 INFO  [43692] [CServerManager::SM_FuzzyQueryUIParamValue@17986] end.
+
+2026-12-04 18:39:27.383 INFO  [43692] [CServerManager::SM_GetMultiModuEnableState@6103] start
+
+2026-12-04 18:39:27.384 INFO  [43692] [CServerManager::SM_GetMultiModuEnableState@6215] end
+
+2026-12-04 18:39:27.399 INFO  [43692] [CServerManager::SM_GetMultiModuleSubscribe@17463] start.
+
+2026-12-04 18:39:27.400 INFO  [43692] [CServerManager::SM_GetMultiModuleSubscribe@17626] end.
+
+2026-12-04 18:39:29.497 INFO  [43692] [CServerManager::SM_GetMultiModuleConnect@17260] start.
+
+2026-12-04 18:39:29.498 INFO  [43692] [CServerManager::SM_GetMultiModuleConnect@17306] SDK: GetModuleConnectInProc nRecvBufLen:[6]
+
+2026-12-04 18:39:29.498 WARN  [43692] [CServerManager::SM_GetMultiModuleConnect@17438] SDK: No pre-module connection information.
+
+2026-12-04 18:39:29.498 INFO  [43692] [CServerManager::SM_GetMultiModuleConnect@17457] end.
+
+2026-12-04 18:39:29.509 INFO  [43692] [CServerManager::SM_GetMultiModuleConnect@17260] start.
+
+2026-12-04 18:39:29.510 INFO  [43692] [CServerManager::SM_GetMultiModuleConnect@17306] SDK: GetModuleConnectInProc nRecvBufLen:[7]
+
+2026-12-04 18:39:29.511 WARN  [43692] [CServerManager::SM_GetMultiModuleConnect@17406] SDK: Next module connection information is null
+
+2026-12-04 18:39:29.511 INFO  [43692] [CServerManager::SM_GetMultiModuleConnect@17457] end.
+
+2026-12-04 18:39:29.660 INFO  [43692] [CServerManager::SM_SetUIParamValue@13943] start.
+
+2026-12-04 18:39:29.660 INFO  [43692] [CServerManager::SM_SetUIParamValue@13957] SDK: SetUIParamValue name:[CheckedImages], data len:[21]
+
+2026-12-04 18:39:29.661 INFO  [43692] [CServerManager::SM_SetUIParamValue@14050] end.
+
+2026-12-04 18:39:32.176 INFO  [43692] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:39:32.178 INFO  [43692] [CServerManager::SM_GetAllProcessList@5416] end
+
+2026-12-04 18:39:32.179 INFO  [44272] [CServerManager::SM_CloseSolution@2521] start
+
+2026-12-04 18:39:32.185 INFO  [36100] [CServerManager::ParseOutputResForSP@31966] SDK: Callback procedure stop execute info end. nProcessID:[10000]; nStatus:[0]; m_nStopIndex:[1]
+
+2026-12-04 18:39:32.185 INFO  [36100] [CServerManager::ParseOutputResForSP@31966] SDK: Callback procedure stop execute info end. nProcessID:[10001]; nStatus:[0]; m_nStopIndex:[2]
+
+2026-12-04 18:39:32.186 INFO  [37804] [CServerManager::ParseProcessStopRunInfo@29885] SDK: Stop from server nStopIndex:[0]
+
+2026-12-04 18:39:32.186 INFO  [37804] [CServerManager::CallbackStopStatus@22991] SDK: Asny Callback procedure stop execute info end. nProcessID:[10000]; nStatus:[0]
+
+2026-12-04 18:39:32.186 INFO  [37804] [CServerManager::ParseProcessStopRunInfo@29885] SDK: Stop from server nStopIndex:[0]
+
+2026-12-04 18:39:32.186 INFO  [37804] [CServerManager::CallbackStopStatus@22991] SDK: Asny Callback procedure stop execute info end. nProcessID:[10001]; nStatus:[0]
+
+2026-12-04 18:39:32.677 INFO  [37804] [CServerManager::ParseServerCloseSolInfo@33724] SDK: Cb close solution information start.
+
+2026-12-04 18:39:32.677 INFO  [44272] [CServerManager::SM_CloseSolution@2551] end
+
+2026-12-04 18:39:32.677 INFO  [44272] [CServerManager::StopThreadResource@23730] start
+
+2026-12-04 18:39:32.677 INFO  [44272] [CServerManager::StopModuResSub@25260] start
+
+2026-12-04 18:39:32.678 INFO  [43692] [CServerManager::SM_GetAllProcessList@5290] start
+
+2026-12-04 18:39:32.679 ERROR [43692] [CServerManager::SM_GetAllProcessList@5399] Server: Recv msg is not OK.
+
+2026-12-04 18:39:32.679 ERROR [43692] [CServerManager::SM_GetAllProcessList@5412] catch... nRet = [e0000316]
+
+2026-12-04 18:39:32.679 INFO  [43692] [CClientManager::PF_GetErrorMsg@521] begin.
+
+2026-12-04 18:39:32.679 INFO  [43692] [CClientManager::PF_GetErrorMsg@1419] end.
+
+2026-12-04 18:39:32.679 INFO  [43692] [CServerManager::SM_GetAllGlobalModule@17632] start.
+
+2026-12-04 18:39:32.680 WARN  [43692] [CServerManager::SM_GetAllGlobalModule@17700] SDK: Module list is null.
+
+2026-12-04 18:39:32.680 INFO  [43692] [CServerManager::SM_GetAllGlobalModule@17761] end.
+
+2026-12-04 18:39:32.686 INFO  [37804] [CServerManager::ParseServerCloseSolInfo@33741] SDK: Cb close solution status information end.
+
+2026-12-04 18:39:32.687 INFO  [36100] [CServerManager::ModuResSubThreadProcessByHKRMQ@25405] end
+
+2026-12-04 18:39:32.687 INFO  [44272] [CServerManager::StopModuResSub@25270] end
+
+2026-12-04 18:39:32.687 INFO  [44272] [CServerManager::StopModuReportSub@25157] start
+
+2026-12-04 18:39:32.729 INFO  [23256] [CServerManager::ModuReportSubThreadProcess@25224] end
+
+2026-12-04 18:39:32.729 INFO  [44272] [CServerManager::StopModuReportSub@25167] end
+
+2026-12-04 18:39:32.729 INFO  [44272] [CServerManager::StopSub@25034] start
+
+2026-12-04 18:39:33.187 INFO  [37804] [CServerManager::SubThreadProcess@25122] end
+
+2026-12-04 18:39:33.187 INFO  [44272] [CServerManager::StopSub@25044] end
+
+2026-12-04 18:39:33.187 INFO  [44272] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:39:33.196 INFO  [10696] [CServerManager::HeartPairThreadProcess@26823] SDK: The heart process is normally disconnected.
+
+2026-12-04 18:39:33.196 INFO  [44272] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:39:33.196 INFO  [44272] [CServerManager::StopThreadResource@23742] end
+
+2026-12-04 18:39:33.196 INFO  [44272] [CClientManager::UnloadThirdFormWndProc@4197] SDK: UnloadThirdFormWndProc m_hThirdHWND is NULL.
+
+2026-12-04 18:39:33.207 INFO  [44272] [CClientManager::PF_DestroyHandle@1549] begin.
+
+2026-12-04 18:39:33.207 INFO  [44272] [CServerManager::DeInit@23753] start
+
+2026-12-04 18:39:33.207 INFO  [44272] [CServerManager::StopModuResSub@25260] start
+
+2026-12-04 18:39:33.207 INFO  [44272] [CServerManager::StopModuResSub@25270] end
+
+2026-12-04 18:39:33.207 INFO  [44272] [CServerManager::StopModuReportSub@25157] start
+
+2026-12-04 18:39:33.207 INFO  [44272] [CServerManager::StopModuReportSub@25167] end
+
+2026-12-04 18:39:33.207 INFO  [44272] [CServerManager::StopSub@25034] start
+
+2026-12-04 18:39:33.207 INFO  [44272] [CServerManager::StopSub@25044] end
+
+2026-12-04 18:39:33.207 INFO  [44272] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:39:33.207 INFO  [44272] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:39:33.207 INFO  [44272] [CServerManager::DeInitReadSendBuffer@23866] start
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::DeInitReadSendBuffer@23888] end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::DeInitHeartPair@24652] start
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::StopHeartPair@26226] start
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::StopHeartPair@26234] end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::DeInitHeartPair@24667] end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::DeInitModuReportSub@24131] start
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::DeInitModuReportSub@24145] end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::DeInitSub@24043] start
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::DeInitSub@24057] end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::DeInitProxySub@24234] start
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::DeInitProxySub@24249] end
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::DeInitReq@24509] start
+
+2026-12-04 18:39:33.208 INFO  [44272] [CServerManager::UnRegisterModule@24967] start
+
+2026-12-04 18:39:33.213 INFO  [44272] [CServerManager::UnRegisterModule@24999] end
+
+2026-12-04 18:39:33.213 INFO  [44272] [CServerManager::NotifyServerDestroy4Export@12395] start
+
+2026-12-04 18:39:33.213 INFO  [44272] [CServerManager::NotifyServerDestroy4Export@12411] end
+
+2026-12-04 18:39:33.213 INFO  [44272] [CServerManager::DeInitReq@24534] end
+
+2026-12-04 18:39:33.214 INFO  [44272] [CServerManager::DeInit@23797] end
+
+2026-12-04 18:39:33.214 INFO  [44272] [CClientManager::PF_DestroyHandle@1586] end.
+
+2026-12-04 18:39:33.214 INFO  [44272] [CClientManager::PF_DetectAndStopServer@13454] begin.
+
+2026-12-04 18:39:33.214 INFO  [44272] [CServerManager::DetectService@34464] SDK: DetectService by OpenSCManager start
+
+2026-12-04 18:39:33.214 INFO  [44272] [CServerManager::DetectService@34529] end
+
+2026-12-04 18:39:33.214 INFO  [44272] [CClientManager::ServiceStop@4926] begin.
+
+2026-12-04 18:39:33.963 INFO  [44272] [CClientManager::ServiceStop@4972] end.
+
+2026-12-04 18:39:33.963 INFO  [44272] [CClientManager::PF_DetectAndStopServer@13479] end.
+
+2026-12-04 18:39:33.963 INFO  [44272] [CClientManager::DeInitPair@5713] start
+
+2026-12-04 18:39:33.963 INFO  [44272] [CClientManager::DeInitPair@5727] end
+
+2026-12-04 18:39:33.964 INFO  [44272] [CClientManager::PF_DeInitPrintLog@6940] SDK: Destroy Zmq context start.
+
+2026-12-04 18:39:33.964 INFO  [44272] [CClientManager::PF_DeInitPrintLog@6945] SDK: Destroy Zmq context end.
+

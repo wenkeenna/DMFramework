@@ -70,10 +70,10 @@ namespace Customer.X.Pack
                 trays.AddTray(new TrayConfig
                 {
                     Id = "TrayA",                    // 上料盘
-                    Rows = 5,
-                    Columns = 6,
-                    CellWidth = 28,
-                    CellHeight = 28,
+                    Rows = 4,
+                    Columns = 4,
+                    CellWidth = 24,
+                    CellHeight = 24,
                     OriginX = 0,
                     OriginY = 0
                 });
@@ -82,23 +82,23 @@ namespace Customer.X.Pack
                 {
                     Id = "TrayB",                    // 下料盘
                     Rows = 4,
-                    Columns = 8,
+                    Columns = 4,
                     CellWidth = 24,
                     CellHeight = 24,
                     OriginX = 0,                   // 机械坐标原点可以不同
                     OriginY = 0
                 });
 
-                trays.AddTray(new TrayConfig
-                {
-                    Id = "TrayC",                    // NG 盘
-                    Rows = 3,
-                    Columns = 3,
-                    CellWidth = 24,
-                    CellHeight = 24,
-                    OriginX = 0,
-                    OriginY = 0
-                });
+                //trays.AddTray(new TrayConfig
+                //{
+                //    Id = "TrayC",                    // NG 盘
+                //    Rows = 3,
+                //    Columns = 3,
+                //    CellWidth = 24,
+                //    CellHeight = 24,
+                //    OriginX = 0,
+                //    OriginY = 0
+                //});
             }
 
 

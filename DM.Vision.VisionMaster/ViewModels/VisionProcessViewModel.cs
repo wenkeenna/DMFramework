@@ -24,6 +24,8 @@ namespace DM.Vision.VisionMaster.ViewModels
             RunCommand = new DelegateCommand(async () => await RunAsync());
             RefreshCommand = new DelegateCommand(Refresh);
 
+            _vision.Loaded += OnVisionLoaded;
+
             Refresh();
         }
 
@@ -104,5 +106,47 @@ namespace DM.Vision.VisionMaster.ViewModels
                 Module = _host.GetProcessModule(SelectedProcess);
             }
         }
+
+        private void OnVisionLoaded(object sender, VisionLoadEventArgs e)
+        {
+            Ui(() =>
+            {
+                ProcessNames.Clear();
+
+                foreach (string name in e.ProcessNames)
+                    ProcessNames.Add(name);
+
+                if (ProcessNames.Count > 0)
+                    SelectedProcess = ProcessNames[0];
+
+                LoadedAtText = e.IsLoaded
+                    ? "视觉加载于 " + e.LoadedAtLocal.ToString("yyyy-MM-dd HH:mm:ss")
+                    : (string.IsNullOrEmpty(e.Error) ? "视觉未加载" : "加载失败：" + e.Error);
+
+                ResultText = e.IsLoaded
+                    ? "已加载 " + e.ProcessNames.Count + " 个流程"
+                    : "视觉方案未加载";
+            });
+        }
+
+        private string _loadedAtText = "视觉未加载";
+        public string LoadedAtText
+        {
+            get => _loadedAtText;
+            private set => SetProperty(ref _loadedAtText, value);
+        }
+
+        private static void Ui(Action action)
+        {
+            System.Windows.Threading.Dispatcher d =
+                System.Windows.Application.Current == null ? null : System.Windows.Application.Current.Dispatcher;
+
+            if (d == null || d.CheckAccess()) action();
+            else d.BeginInvoke(action);
+        }
+
+
+
+
     }
 }
