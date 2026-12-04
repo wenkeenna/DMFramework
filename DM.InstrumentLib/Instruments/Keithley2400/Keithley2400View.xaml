@@ -9,53 +9,131 @@
     d:DesignWidth="800"
     mc:Ignorable="d">
     <StackPanel Margin="12">
-        <GroupBox Header="Keithley 2400 连接配置" Padding="8" Margin="0,0,0,8">
+        <GroupBox
+            Margin="0,0,0,8"
+            Padding="8"
+            Header="Keithley 2400 连接配置">
             <StackPanel>
                 <DockPanel Margin="0,0,0,6">
-                    <TextBlock Text="串口地址:" VerticalAlignment="Center" Width="75"/>
+                    <TextBlock
+                        Width="75"
+                        VerticalAlignment="Center"
+                        Text="串口地址:" />
                     <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
-                        <Button Content="打开" Command="{Binding ConnectCommand}" Width="60" Margin="6,0,4,0"/>
-                        <Button Content="关闭" Command="{Binding DisconnectCommand}" Width="60"/>
+                        <Button
+                            Width="60"
+                            Margin="6,0,4,0"
+                            Command="{Binding ConnectCommand}"
+                            Content="打开" />
+                        <Button
+                            Width="60"
+                            Command="{Binding DisconnectCommand}"
+                            Content="关闭" />
                     </StackPanel>
-                    <TextBox Text="{Binding ResourceAddress}" Height="24" VerticalContentAlignment="Center"/>
+                    <TextBox
+                        Height="24"
+                        VerticalContentAlignment="Center"
+                        IsReadOnly="True"
+                        Text="{Binding Smu.Resource, Mode=OneWay}" />
                 </DockPanel>
                 <DockPanel>
                     <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
-                        <CheckBox Content="四线制(4W)" IsChecked="{Binding Smu.IsFourWireMode, Mode=OneWay}"
-                                  Command="{Binding ToggleFourWireCommand}"
-                                  CommandParameter="{Binding IsChecked, RelativeSource={RelativeSource Self}}"
-                                  Margin="0,0,12,0"/>
-                        <CheckBox Content="启用联动" IsChecked="{Binding Smu.EnableInterlock}"/>
+                        <CheckBox
+                            Margin="0,0,12,0"
+                            Command="{Binding ToggleFourWireCommand}"
+                            CommandParameter="{Binding IsChecked, RelativeSource={RelativeSource Self}}"
+                            Content="四线制(4W)"
+                            IsChecked="{Binding Smu.IsFourWireMode, Mode=OneWay}" />
+                        <CheckBox Content="启用联动" IsChecked="{Binding Smu.EnableInterlock}" />
                     </StackPanel>
-                    <TextBlock Text="{Binding Smu.DeviceIdn}" Foreground="#555555" FontSize="12"/>
+                    <TextBlock
+                        FontSize="12"
+                        Foreground="#555555"
+                        Text="{Binding Smu.DeviceIdn}" />
                 </DockPanel>
             </StackPanel>
         </GroupBox>
 
-        <GroupBox Header="源表参数设置" Padding="8" Margin="0,0,0,8">
+        <GroupBox
+            Margin="0,0,0,8"
+            Padding="8"
+            Header="源表参数设置">
             <WrapPanel>
-                <TextBlock Text="模式:" VerticalAlignment="Center" Margin="0,0,4,0"/>
-                <ComboBox ItemsSource="{Binding AvailableModes}" SelectedItem="{Binding SelectedMode}" Width="90" Height="24" Margin="0,0,12,0"/>
-                <TextBlock Text="设定值:" VerticalAlignment="Center" Margin="0,0,4,0"/>
-                <TextBox Text="{Binding TargetValue}" Width="80" Height="24" VerticalContentAlignment="Center" Margin="0,0,12,0"/>
-                <TextBlock Text="限制值:" VerticalAlignment="Center" Margin="0,0,4,0"/>
-                <TextBox Text="{Binding ComplianceLimit}" Width="80" Height="24" VerticalContentAlignment="Center" Margin="0,0,12,0"/>
-                <Button Content="设置并输出" Command="{Binding ApplyAndOutputCommand}" Padding="10,3" Margin="0,0,6,0"/>
-                <Button Content="关闭输出" Command="{Binding OutputOffCommand}" Padding="10,3"/>
+                <TextBlock
+                    Margin="0,0,4,0"
+                    VerticalAlignment="Center"
+                    Text="模式:" />
+                <ComboBox
+                    Width="90"
+                    Height="24"
+                    Margin="0,0,12,0"
+                    ItemsSource="{Binding AvailableModes}"
+                    SelectedItem="{Binding SelectedMode}" />
+                <TextBlock
+                    Margin="0,0,4,0"
+                    VerticalAlignment="Center"
+                    Text="设定值:" />
+                <TextBox
+                    Width="80"
+                    Height="24"
+                    Margin="0,0,12,0"
+                    VerticalContentAlignment="Center"
+                    Text="{Binding TargetValue}" />
+                <TextBlock
+                    Margin="0,0,4,0"
+                    VerticalAlignment="Center"
+                    Text="限制值:" />
+                <TextBox
+                    Width="80"
+                    Height="24"
+                    Margin="0,0,12,0"
+                    VerticalContentAlignment="Center"
+                    Text="{Binding ComplianceLimit}" />
+                <Button
+                    Margin="0,0,6,0"
+                    Padding="10,3"
+                    Command="{Binding ApplyAndOutputCommand}"
+                    Content="设置并输出" />
+                <Button
+                    Padding="10,3"
+                    Command="{Binding OutputOffCommand}"
+                    Content="关闭输出" />
             </WrapPanel>
         </GroupBox>
 
-        <GroupBox Header="实时回读" Padding="8" Margin="0,0,0,8">
+        <GroupBox
+            Margin="0,0,0,8"
+            Padding="8"
+            Header="实时回读">
             <DockPanel>
-                <Button DockPanel.Dock="Right" Content="启停循环采集" Command="{Binding TogglePollingCommand}" Padding="12,4"/>
+                <Button
+                    Padding="12,4"
+                    Command="{Binding TogglePollingCommand}"
+                    Content="启停循环采集"
+                    DockPanel.Dock="Right" />
                 <UniformGrid Columns="3">
-                    <TextBlock Text="{Binding Smu.IsOutputOn, StringFormat='输出状态: {0}'}" VerticalAlignment="Center" FontWeight="Bold"/>
-                    <TextBlock Text="{Binding Smu.CurrentVoltage, StringFormat='电压: {0:F6} V'}" FontSize="16" FontWeight="Bold" Foreground="#333333"/>
-                    <TextBlock Text="{Binding Smu.CurrentAmperage, StringFormat='电流: {0:F6} A'}" FontSize="16" FontWeight="Bold" Foreground="#333333"/>
+                    <TextBlock
+                        VerticalAlignment="Center"
+                        FontWeight="Bold"
+                        Text="{Binding Smu.IsOutputOn, StringFormat='输出状态: {0}'}" />
+                    <TextBlock
+                        FontSize="16"
+                        FontWeight="Bold"
+                        Foreground="#333333"
+                        Text="{Binding Smu.CurrentVoltage, StringFormat='电压: {0:F6} V'}" />
+                    <TextBlock
+                        FontSize="16"
+                        FontWeight="Bold"
+                        Foreground="#333333"
+                        Text="{Binding Smu.CurrentAmperage, StringFormat='电流: {0:F6} A'}" />
                 </UniformGrid>
             </DockPanel>
         </GroupBox>
 
-        <TextBlock Text="{Binding StatusMessage}" Background="#E2E2E2" Padding="6,4" FontSize="12"/>
+        <TextBlock
+            Padding="6,4"
+            Background="#E2E2E2"
+            FontSize="12"
+            Text="{Binding StatusMessage}" />
     </StackPanel>
 </UserControl>

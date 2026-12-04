@@ -2,7 +2,10 @@
 using DM.Core.Devices;
 using DM.Engine.Hosting;
 using DM.InstrumentLib.Core;
+using DM.InstrumentLib.Instruments.Dc65;
 using DM.InstrumentLib.Instruments.Keithley2400;
+using DM.InstrumentLib.Instruments.Tcm1031;
+using DM.InstrumentLib.Instruments.UvLamp;
 using DM.Scripting.Commands;
 using DM.TrayMap.Models;
 using DM.TrayMap.Services;
@@ -20,6 +23,9 @@ namespace Customer.X.Pack
     {
         protected override void Register(IContainerRegistry r)
         {
+
+            r.RegisterSingleton<InstrumentDefaultsSeeder>();
+
             r.RegisterSingleton<SetPmCommand>(); r.RegisterSingleton<ReadPmCommand>();
             r.RegisterSingleton<ReadPowerTaskType>();
             r.RegisterForNavigation<ReadPowerEditorView, ReadPowerEditorViewModel>("ReadPowerEditorView");
@@ -28,7 +34,9 @@ namespace Customer.X.Pack
         }
 
         protected override void Attach(ModuleScope s)
-        { 
+        {
+            s.Seeder<InstrumentDefaultsSeeder>();
+
             s.TaskType<ReadPowerTaskType>().Command<SetPmCommand>().Command<ReadPmCommand>();
 
             var inst = s.Resolve<XInstruments>();
@@ -40,16 +48,20 @@ namespace Customer.X.Pack
                 devices.Register(svc);
 
             // 2) 每个区域放一个视图，DataContext 直接指向对应实例
-            rm.RegisterViewWithRegion("SmuARegion", () => new Keithley2400View
-            {
-                DataContext = new Keithley2400ViewModel(inst.SmuA) { ResourceAddress = inst.SmuAAddress }
-            });
+            rm.RegisterViewWithRegion("SmuARegion", () =>new Keithley2400View { DataContext = new Keithley2400ViewModel(inst.SmuA) });
 
-            rm.RegisterViewWithRegion("SmuBRegion", () => new Keithley2400View
-            {
-                DataContext = new Keithley2400ViewModel(inst.SmuB) { ResourceAddress = inst.SmuBAddress }
-            });
+            //rm.RegisterViewWithRegion("SmuBRegion", () => new Keithley2400View
+            //{
+            //    DataContext = new Keithley2400ViewModel(inst.SmuB) { ResourceAddress = inst.SmuBAddress }
+            //});
+            rm.RegisterViewWithRegion("SmuBRegion", () => new Keithley2400View { DataContext = new Keithley2400ViewModel(inst.SmuB) });
 
+
+            rm.RegisterViewWithRegion("Dc65Region", () =>new Dc65View { DataContext = new Dc65ViewModel(inst.Dc65) });
+
+            rm.RegisterViewWithRegion("Tcm1031Region", () =>new Tcm1031View { DataContext = new Tcm1031ViewModel(inst.Tcm) });
+
+            rm.RegisterViewWithRegion("UvLampRegion", () =>new UvLampView { DataContext = new UvLampViewModel(inst.UvLamp) });
 
             var trays = s.Resolve<ITrayGridService>();
 
@@ -91,21 +103,7 @@ namespace Customer.X.Pack
 
 
 
-            // 压力监控：登记为设备（启动后台自动连接）
-            //var pressure = s.Resolve<DM.InstrumentLib.Instruments.PressureSensor.PressureMonitorService>();
-            //devices.Register(pressure);
-
-
-            //var statusVm = s.Resolve<DM.InstrumentLib.Instruments.PressureSensor.PressureStatusViewModel>();
-
-            //rm.RegisterViewWithRegion("ShellStatusRegion", () => new DM.InstrumentLib.Instruments.PressureSensor.PressureStatusView
-            //{
-            //    DataContext = statusVm
-            //});
-
-            // 状态栏视图
-            // rm.RegisterViewWithRegion("ShellStatusRegion", typeof(DM.InstrumentLib.Instruments.PressureSensor.PressureStatusView));
-
+        
         }
     }
 }

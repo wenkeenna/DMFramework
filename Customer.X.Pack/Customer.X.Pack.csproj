@@ -121,6 +121,7 @@
     </ApplicationDefinition>
     <Compile Include="Charts\XChartProfile.cs" />
     <Compile Include="CustomerXPackModule.cs" />
+    <Compile Include="Instruments\InstrumentDefaultsSeeder.cs" />
     <Compile Include="Instruments\XInstruments.cs" />
     <Compile Include="Motion\XLeadshineOptions.cs" />
     <Compile Include="Motion\XManualLayout.cs" />
@@ -179,6 +180,10 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\DM.Calibration\DM.Calibration.csproj">
+      <Project>{84A5B8D3-1F6C-4717-9E34-B569659B2E88}</Project>
+      <Name>DM.Calibration</Name>
+    </ProjectReference>
     <ProjectReference Include="..\DM.Charts\DM.Charts.csproj">
       <Project>{D84CF74B-C4C3-48C3-9668-F7C5DFDAD649}</Project>
       <Name>DM.Charts</Name>
@@ -222,6 +227,10 @@
     <ProjectReference Include="..\DM.UI\DM.UI.csproj">
       <Project>{f8e6927b-bb1e-4455-aeb5-3e8717ece028}</Project>
       <Name>DM.UI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DM.Vision.VisionMaster\DM.Vision.VisionMaster.csproj">
+      <Project>{135E305A-4560-4AFD-A58D-111C6F6B2B90}</Project>
+      <Name>DM.Vision.VisionMaster</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

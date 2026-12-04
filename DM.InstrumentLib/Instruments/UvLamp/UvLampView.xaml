@@ -1,0 +1,174 @@
+﻿<UserControl
+    x:Class="DM.InstrumentLib.Instruments.UvLamp.UvLampView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:DM.InstrumentLib.Instruments.UvLamp"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    d:DesignHeight="250"
+    d:DesignWidth="400"
+    mc:Ignorable="d">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/DM.UI;component/Themes/Themes.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <Style x:Key="CardStyle" TargetType="Border">
+                <Setter Property="Background" Value="White" />
+                <Setter Property="BorderBrush" Value="#DDDDDD" />
+                <Setter Property="BorderThickness" Value="1" />
+                <Setter Property="CornerRadius" Value="4" />
+                <Setter Property="Padding" Value="6" />
+            </Style>
+
+            <Style x:Key="BoolLamp" TargetType="Ellipse">
+                <Setter Property="Width" Value="14" />
+                <Setter Property="Height" Value="14" />
+                <Setter Property="Stroke" Value="#666" />
+                <Setter Property="StrokeThickness" Value="1" />
+                <Setter Property="Fill" Value="#D74C3C" />
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding}" Value="True">
+                        <Setter Property="Fill" Value="#25C05A" />
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <Grid Margin="6">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!--  设备状态  -->
+        <Border Style="{StaticResource CardStyle}">
+            <DockPanel LastChildFill="False">
+                <TextBlock
+                    VerticalAlignment="Center"
+                    FontSize="14"
+                    FontWeight="Bold"
+                    Text="UV 灯" />
+                <TextBlock
+                    Margin="12,0,0,0"
+                    VerticalAlignment="Center"
+                    Text="{Binding PortName, StringFormat=串口: {0}}" />
+                <TextBlock
+                    Margin="10,0,0,0"
+                    VerticalAlignment="Center"
+                    Text="{Binding AvailableChannelCount, StringFormat=通道: {0}}" />
+                <TextBlock
+                    Margin="10,0,0,0"
+                    VerticalAlignment="Center"
+                    Text="连接:" />
+                <Ellipse
+                    Margin="5,0,0,0"
+                    DataContext="{Binding IsConnected}"
+                    Style="{StaticResource BoolLamp}" />
+            </DockPanel>
+        </Border>
+
+        <!--  通道 + 强度  -->
+        <Border
+            Grid.Row="1"
+            Margin="0,6,0,0"
+            Style="{StaticResource CardStyle}">
+            <StackPanel>
+                <DockPanel Margin="0,4,0,0" LastChildFill="False">
+                    <TextBlock
+                        VerticalAlignment="Center"
+                        FontWeight="SemiBold"
+                        Text="通道控制" />
+
+                    <CheckBox
+                        Margin="14,0,0,0"
+                        VerticalAlignment="Center"
+                        Content="CH1"
+                        IsChecked="{Binding Channels[0].IsSelected}" />
+                    <CheckBox
+                        Margin="12,0,0,0"
+                        VerticalAlignment="Center"
+                        Content="CH2"
+                        IsChecked="{Binding Channels[1].IsSelected}" />
+                    <CheckBox
+                        Margin="12,0,0,0"
+                        VerticalAlignment="Center"
+                        Content="CH3"
+                        IsChecked="{Binding Channels[2].IsSelected}" />
+                    <CheckBox
+                        Margin="12,0,0,0"
+                        VerticalAlignment="Center"
+                        Content="CH4"
+                        IsChecked="{Binding Channels[3].IsSelected}" />
+                </DockPanel>
+
+                <Separator Margin="0,8" Background="LightGray" />
+
+                <DockPanel Margin="0,4,0,0" LastChildFill="False">
+                    <TextBlock
+                        VerticalAlignment="Center"
+                        FontWeight="SemiBold"
+                        Text="强度设定" />
+
+                    <Slider
+                        Width="180"
+                        Margin="14,0,0,0"
+                        VerticalAlignment="Center"
+                        IsMoveToPointEnabled="True"
+                        IsSnapToTickEnabled="True"
+                        Maximum="100"
+                        Minimum="0"
+                        TickFrequency="1"
+                        Value="{Binding SetValue, Mode=TwoWay}" />
+
+                    <TextBlock
+                        Margin="10,0,0,0"
+                        VerticalAlignment="Center"
+                        Text="{Binding SetValue, StringFormat=当前设定: {0}}" />
+
+                    <Button
+                        Width="90"
+                        Margin="12,0,0,0"
+                        Command="{Binding ApplyIntensityCommand}"
+                        Content="应用强度"
+                        Style="{StaticResource LabViewButton}" />
+                </DockPanel>
+
+                <Separator Margin="0,8" Background="LightGray" />
+
+                <WrapPanel Margin="0,4,0,0">
+                    <Button
+                        Width="80"
+                        Margin="0,0,6,0"
+                        Command="{Binding SelectAllCommand}"
+                        Content="全选"
+                        Style="{StaticResource LabViewButton}" />
+                    <Button
+                        Width="80"
+                        Margin="0,0,6,0"
+                        Command="{Binding ClearAllCommand}"
+                        Content="全不选"
+                        Style="{StaticResource LabViewButton}" />
+                    <Button
+                        Width="90"
+                        Margin="0,0,6,0"
+                        Command="{Binding ApplyChannelsCommand}"
+                        Content="打开通道"
+                        Style="{StaticResource LabViewButton}" />
+                    <Button
+                        Width="90"
+                        Command="{Binding TurnOffAllCommand}"
+                        Content="全部关闭"
+                        Style="{StaticResource LabViewButton}" />
+                </WrapPanel>
+
+                <TextBlock
+                    Margin="0,6,0,0"
+                    Foreground="#B23A48"
+                    Text="{Binding StatusMessage}" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

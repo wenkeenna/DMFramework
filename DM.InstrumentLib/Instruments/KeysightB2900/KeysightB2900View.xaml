@@ -15,7 +15,7 @@
                         <Button Content="打开" Command="{Binding ConnectCommand}" Width="60" Margin="6,0,4,0"/>
                         <Button Content="关闭" Command="{Binding DisconnectCommand}" Width="60"/>
                     </StackPanel>
-                    <TextBox Text="{Binding ResourceAddress}" Height="24" VerticalContentAlignment="Center"/>
+                    <TextBox Text="{Binding Smu.Resource}" IsReadOnly="True" />
                 </DockPanel>
                 <DockPanel>
                     <CheckBox Content="启用联动" IsChecked="{Binding Smu.EnableInterlock}" DockPanel.Dock="Right"/>

@@ -2,6 +2,7 @@
 using Customer.X.Pack.DockLayout;
 using Customer.X.Pack.Instruments;
 using Customer.X.Pack.Motion;
+using DM.Calibration;
 using DM.Charts;
 using DM.Core.Charts;
 using DM.Core.Common;
@@ -13,6 +14,7 @@ using DM.Motion.Sequence;
 using DM.Process.Module;
 using DM.Shell;
 using DM.TrayMap.Modules;
+using DM.Vision.VisionMaster;
 using Prism.Ioc;
 using Prism.Modularity;
 using System;
@@ -36,8 +38,13 @@ namespace Customer.X.Pack
         {
             catalog.AddModule<MotionModule>();
             catalog.AddModule<LeadshineMotionModule>();     // 雷赛驱动，待实现
+
+            catalog.AddModule<VisionModule>();              // 海康视觉（设备类）
+
             catalog.AddModule<ProcessModule>();
             catalog.AddModule<TrayMapModule>();
+
+            catalog.AddModule<CalibrationModule>();         // 标定（依赖 运动 + 视觉）
 
             catalog.AddModule<CustomerXPackModule>();
 
@@ -69,12 +76,6 @@ namespace Customer.X.Pack
             r.RegisterSingleton<ISequenceProfile, XSequenceProfile>();
 
             r.RegisterSingleton<XInstruments>();
-
-            // ───── 压力传感器 ─────
-            //r.RegisterSingleton<DM.InstrumentLib.Instruments.PressureSensor.PressureMonitorService>();
-            //r.RegisterSingleton<DM.InstrumentLib.Core.IPressureMonitor>(
-            //    c => c.Resolve<DM.InstrumentLib.Instruments.PressureSensor.PressureMonitorService>());
-            //r.RegisterSingleton<DM.InstrumentLib.Instruments.PressureSensor.PressureStatusViewModel>();
 
             r.RegisterSingleton<IChartProfile, XChartProfile>();
 

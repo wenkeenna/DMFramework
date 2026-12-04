@@ -82,6 +82,10 @@
     <Reference Include="PresentationFramework" />
   </ItemGroup>
   <ItemGroup>
+    <Page Include="Instruments\Dc65\Dc65View.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="Instruments\Keithley2400\Keithley2400View.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
@@ -90,12 +94,22 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
+    <Compile Include="Core\IDc65LampService.cs" />
     <Compile Include="Core\IInstrumentInterlock.cs" />
     <Compile Include="Core\IInstrumentService.cs" />
     <Compile Include="Core\InstrumentOptions.cs" />
     <Compile Include="Core\InstrumentServiceBase.cs" />
     <Compile Include="Core\IPressureMonitor.cs" />
     <Compile Include="Core\ISmuService.cs" />
+    <Compile Include="Core\ITcm1031Service.cs" />
+    <Compile Include="Core\IUvLampService.cs" />
+    <Compile Include="Core\LampChannelItem.cs" />
+    <Compile Include="Instruments\Dc65\Dc65Driver.cs" />
+    <Compile Include="Instruments\Dc65\Dc65Service.cs" />
+    <Compile Include="Instruments\Dc65\Dc65View.xaml.cs">
+      <DependentUpon>Dc65View.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Instruments\Dc65\Dc65ViewModel.cs" />
     <Compile Include="Instruments\Keithley2400\IKeithley2400Service.cs" />
     <Compile Include="Instruments\Keithley2400\Keithley2400Driver.cs" />
     <Compile Include="Instruments\Keithley2400\Keithley2400Service.cs" />
@@ -114,6 +128,14 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
+    <Page Include="Instruments\Tcm1031\Tcm1031View.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Instruments\UvLamp\UvLampView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Instruments\PressureSensor\PressureMonitorService.cs" />
@@ -124,6 +146,18 @@
     <Compile Include="Instruments\PressureSensor\PressureStatusViewModel.cs" />
     <Compile Include="Instruments\PressureSensor\SDK\Ad8622Client.cs" />
     <Compile Include="Instruments\PressureSensor\SDK\PCIE8622_64.cs" />
+    <Compile Include="Instruments\Tcm1031\Tcm1031Driver.cs" />
+    <Compile Include="Instruments\Tcm1031\Tcm1031Service.cs" />
+    <Compile Include="Instruments\Tcm1031\Tcm1031View.xaml.cs">
+      <DependentUpon>Tcm1031View.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Instruments\Tcm1031\Tcm1031ViewModel.cs" />
+    <Compile Include="Instruments\UvLamp\UvLampDriver.cs" />
+    <Compile Include="Instruments\UvLamp\UvLampService.cs" />
+    <Compile Include="Instruments\UvLamp\UvLampView.xaml.cs">
+      <DependentUpon>UvLampView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Instruments\UvLamp\UvLampViewModel.cs" />
     <Compile Include="Properties\AssemblyInfo.cs">
       <SubType>Code</SubType>
     </Compile>

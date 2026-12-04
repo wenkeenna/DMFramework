@@ -1,0 +1,148 @@
+﻿<UserControl
+    x:Class="DM.InstrumentLib.Instruments.Tcm1031.Tcm1031View"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:DM.InstrumentLib.Instruments.Tcm1031"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    d:DesignHeight="250"
+    d:DesignWidth="400"
+    mc:Ignorable="d">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/DM.UI;component/Themes/Themes.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <Style x:Key="BoolLamp" TargetType="Ellipse">
+                <Setter Property="Width" Value="14" />
+                <Setter Property="Height" Value="14" />
+                <Setter Property="Stroke" Value="#666" />
+                <Setter Property="StrokeThickness" Value="1" />
+                <Setter Property="Fill" Value="#D74C3C" />
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding}" Value="True">
+                        <Setter Property="Fill" Value="#25C05A" />
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
+        <Grid Margin="6">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <!--  标题栏  -->
+            <Border
+                Padding="6"
+                Background="White"
+                BorderBrush="#DDD"
+                BorderThickness="1"
+                CornerRadius="2">
+                <DockPanel LastChildFill="False">
+                    <Border Padding="6,2" Background="Green">
+                        <TextBlock
+                            FontSize="13"
+                            FontWeight="Bold"
+                            Foreground="White"
+                            Text="温控仪" />
+                    </Border>
+
+                    <TextBlock
+                        Margin="12,0,4,0"
+                        VerticalAlignment="Center"
+                        Text="目标:" />
+                    <TextBox
+                        Width="80"
+                        VerticalContentAlignment="Center"
+                        Text="{Binding SetTemp, UpdateSourceTrigger=LostFocus}" />
+                    <TextBlock
+                        Margin="4,0,0,0"
+                        VerticalAlignment="Center"
+                        Text="℃" />
+
+                    <TextBlock
+                        Margin="16,0,4,0"
+                        VerticalAlignment="Center"
+                        Text="{Binding TargetTemp, StringFormat=当前设定 {0:F1}℃}" />
+
+                    <Ellipse
+                        Margin="10,0,0,0"
+                        DataContext="{Binding IsConnected}"
+                        Style="{StaticResource BoolLamp}" />
+                </DockPanel>
+            </Border>
+
+            <!--  温度大字  -->
+            <Border
+                Grid.Row="1"
+                Margin="0,6,0,0"
+                Padding="8"
+                Background="White"
+                BorderBrush="#DDD"
+                BorderThickness="1"
+                CornerRadius="2">
+                <StackPanel>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock
+                            Grid.Column="0"
+                            Margin="0,0,12,0"
+                            HorizontalAlignment="Right"
+                            FontSize="64"
+                            FontWeight="SemiBold"
+                            Foreground="{Binding CurrentTempColor}"
+                            Text="{Binding CurrentTemp, StringFormat=F2}" />
+
+                        <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                            <TextBlock
+                                HorizontalAlignment="Left"
+                                FontSize="14"
+                                Text="{Binding WorkStatusText}" />
+                            <TextBlock
+                                FontSize="24"
+                                FontWeight="SemiBold"
+                                Text="℃" />
+                        </StackPanel>
+                    </Grid>
+
+                    <Separator Margin="0,8" />
+
+                    <DockPanel HorizontalAlignment="Center" LastChildFill="False">
+                        <Button
+                            Width="90"
+                            Height="30"
+                            Margin="5"
+                            Command="{Binding StartCmd}"
+                            Content="启动温控"
+                            IsEnabled="{Binding IsCanStart}"
+                            Style="{StaticResource LabViewButton}" />
+                        <Button
+                            Width="90"
+                            Height="30"
+                            Margin="5"
+                            Command="{Binding StopCmd}"
+                            Content="停止温控"
+                            IsEnabled="{Binding IsCanStop}"
+                            Style="{StaticResource LabViewButton}" />
+                        <Button
+                            Width="110"
+                            Height="30"
+                            Margin="5"
+                            Command="{Binding SetTempCmd}"
+                            Content="更新目标温度"
+                            Style="{StaticResource LabViewButton}" />
+                    </DockPanel>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

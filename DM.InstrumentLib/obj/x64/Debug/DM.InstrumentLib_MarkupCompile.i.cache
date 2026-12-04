@@ -10,11 +10,11 @@ none
 false
 DEBUG;TRACE
 
-3374255577
+6881395616
 
-261994073951
+42-1676114429
 20541036824
-Instruments\Keithley2400\Keithley2400View.xaml;Instruments\KeysightB2900\KeysightB2900View.xaml;Instruments\PressureSensor\PressureStatusView.xaml;
+Instruments\Dc65\Dc65View.xaml;Instruments\Keithley2400\Keithley2400View.xaml;Instruments\KeysightB2900\KeysightB2900View.xaml;Instruments\PressureSensor\PressureStatusView.xaml;Instruments\Tcm1031\Tcm1031View.xaml;Instruments\UvLamp\UvLampView.xaml;
 
-True
+False
 

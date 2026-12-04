@@ -1,6 +1,10 @@
 ﻿using DM.Core.Common;
+using DM.Core.Data;
 using DM.InstrumentLib.Core;
+using DM.InstrumentLib.Instruments.Dc65;
 using DM.InstrumentLib.Instruments.Keithley2400;
+using DM.InstrumentLib.Instruments.Tcm1031;
+using DM.InstrumentLib.Instruments.UvLamp;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -16,33 +20,38 @@ namespace Customer.X.Pack.Instruments
     {
         public IKeithley2400Service SmuA { get; }
         public IKeithley2400Service SmuB { get; }
+        public IDc65LampService Dc65 { get; }
+        public ITcm1031Service Tcm { get; }
+        public IUvLampService UvLamp { get; }
 
-        public string SmuAAddress { get; }
-        public string SmuBAddress { get; }
-
-        public XInstruments(IMachineConfig machine)
+        public XInstruments(IDataContainer data)
         {
-            SmuAAddress = Port(machine, "SMU_A", "COM4:9600");
-            SmuBAddress = Port(machine, "SMU_B", "COM5:9600");
+            SmuA = new Keithley2400Service("SMU_A", Port(data, "Instrument.SMU_A.Port", "COM4:9600"));
+            SmuB = new Keithley2400Service("SMU_B", Port(data, "Instrument.SMU_B.Port", "COM5:9600"));
 
-            // 每台一个实例，id 必须唯一（设备中心的键）
-            SmuA = new Keithley2400Service("SMU_A", SmuAAddress);
-            SmuB = new Keithley2400Service("SMU_B", SmuBAddress);
+            Dc65 = new Dc65Service("DC65", Port(data, "Instrument.DC65.Port", "COM8"), 4);
+            Tcm = new Tcm1031Service("TCM", Port(data, "Instrument.TCM.Port", "COM6"));
+            UvLamp = new UvLampService("UV", Port(data, "Instrument.UV.Port", "COM7"), 4);
         }
 
-        /// <summary>交给 DeviceHub 登记的全部设备。</summary>
         public IEnumerable<IInstrumentService> All
         {
-            get { yield return SmuA; yield return SmuB; }
+            get
+            {
+                yield return SmuA;
+                yield return SmuB;
+                yield return Dc65;
+                yield return Tcm;
+                yield return UvLamp;
+            }
         }
 
-        // ───── 读 machine.json 的端口配置 ─────
-        private sealed class PortOptions { public string Port { get; set; } = ""; }
-
-        private static string Port(IMachineConfig machine, string section, string fallback)
+        private static string Port(IDataContainer data, string key, string fallback)
         {
-            var o = machine.Get<PortOptions>(section);
-            return string.IsNullOrWhiteSpace(o.Port) ? fallback : o.Port;
+            string v;
+            return data != null && data.TryGet<string>(key, out v) && !string.IsNullOrWhiteSpace(v)
+                ? v.Trim()
+                : fallback;
         }
     }
 }

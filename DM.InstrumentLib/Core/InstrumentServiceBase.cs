@@ -41,6 +41,9 @@ namespace DM.InstrumentLib.Core
         /// <summary>连接地址（项目在构造时传入）。</summary>
         protected string ResourceName { get; }
 
+        /// <summary>连接地址（界面显示用）。</summary>
+        public string Resource => ResourceName;
+
         /// <summary>连接成功后自动轮询的间隔；0 = 不自动轮询。</summary>
         public int PollMsOnConnect { get; set; } = 200;
 

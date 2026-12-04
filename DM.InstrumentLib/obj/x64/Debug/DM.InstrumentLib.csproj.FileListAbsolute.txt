@@ -32,3 +32,9 @@ C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.Instrument
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\obj\x64\Debug\DM.Instr.B85A34EE.Up2Date
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\obj\x64\Debug\DM.InstrumentLib.dll
 C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\obj\x64\Debug\DM.InstrumentLib.pdb
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\obj\x64\Debug\Instruments\Dc65\Dc65View.g.cs
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\obj\x64\Debug\Instruments\Tcm1031\Tcm1031View.g.cs
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\obj\x64\Debug\Instruments\UvLamp\UvLampView.g.cs
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\obj\x64\Debug\Instruments\Dc65\Dc65View.baml
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\obj\x64\Debug\Instruments\Tcm1031\Tcm1031View.baml
+C:\Users\Administrator\Downloads\DMFramework-main\DMFramework-main\DM.InstrumentLib\obj\x64\Debug\Instruments\UvLamp\UvLampView.baml

@@ -43,6 +43,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DM.Charts", "DM.Charts\DM.C
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DM.TrayMap", "DM.TrayMap\DM.TrayMap.csproj", "{75B25530-52DC-402B-9851-A876FA2F7A8C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DM.Calibration", "DM.Calibration\DM.Calibration.csproj", "{84A5B8D3-1F6C-4717-9E34-B569659B2E88}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DM.Vision.VisionMaster", "DM.Vision.VisionMaster\DM.Vision.VisionMaster.csproj", "{135E305A-4560-4AFD-A58D-111C6F6B2B90}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -211,6 +215,22 @@ Global
 		{75B25530-52DC-402B-9851-A876FA2F7A8C}.Release|Any CPU.Build.0 = Release|Any CPU
 		{75B25530-52DC-402B-9851-A876FA2F7A8C}.Release|x64.ActiveCfg = Release|Any CPU
 		{75B25530-52DC-402B-9851-A876FA2F7A8C}.Release|x64.Build.0 = Release|Any CPU
+		{84A5B8D3-1F6C-4717-9E34-B569659B2E88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84A5B8D3-1F6C-4717-9E34-B569659B2E88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84A5B8D3-1F6C-4717-9E34-B569659B2E88}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{84A5B8D3-1F6C-4717-9E34-B569659B2E88}.Debug|x64.Build.0 = Debug|Any CPU
+		{84A5B8D3-1F6C-4717-9E34-B569659B2E88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84A5B8D3-1F6C-4717-9E34-B569659B2E88}.Release|Any CPU.Build.0 = Release|Any CPU
+		{84A5B8D3-1F6C-4717-9E34-B569659B2E88}.Release|x64.ActiveCfg = Release|Any CPU
+		{84A5B8D3-1F6C-4717-9E34-B569659B2E88}.Release|x64.Build.0 = Release|Any CPU
+		{135E305A-4560-4AFD-A58D-111C6F6B2B90}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{135E305A-4560-4AFD-A58D-111C6F6B2B90}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{135E305A-4560-4AFD-A58D-111C6F6B2B90}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{135E305A-4560-4AFD-A58D-111C6F6B2B90}.Debug|x64.Build.0 = Debug|Any CPU
+		{135E305A-4560-4AFD-A58D-111C6F6B2B90}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{135E305A-4560-4AFD-A58D-111C6F6B2B90}.Release|Any CPU.Build.0 = Release|Any CPU
+		{135E305A-4560-4AFD-A58D-111C6F6B2B90}.Release|x64.ActiveCfg = Release|Any CPU
+		{135E305A-4560-4AFD-A58D-111C6F6B2B90}.Release|x64.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
